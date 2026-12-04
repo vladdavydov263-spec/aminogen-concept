@@ -214,3 +214,24 @@ node server.js
 - `GET /api/track?ref=&email=` — серверный эндпоинт (только при совпадении email, без утечки данных).
 - Магазин: добавлен аксессуар «Бактеріостатична вода 2,5 мл × 10» (690 ₴, демо), фильтр «Аксесуари».
 - Полоса безопасности вверху всех лендингов + плавающая кнопка Telegram.
+
+## SEO та індексація (додано 04.12)
+
+- `robots.txt` — дозволяє обхід, посилається на sitemap.
+- `sitemap.xml` — 27 URL з canonical-адресами домену.
+- `og-cover.png` (1200×630) — картка для соцмереж і месенджерів.
+- `favicon.ico`, `apple-touch-icon.png` — іконки для старих браузерів і iOS.
+- `404.html` — власна сторінка помилки з навігацією (GitHub Pages підхоплює автоматично).
+- На всіх сторінках: `canonical`, `og:url`, `og:image`, `twitter:card`;
+  на чотирьох мовних групах (головна, pro, shop, care) — `hreflang` + `x-default`.
+- Заглушки фото для демо-картки: `care/assets/results/demo/before.jpg` і `after.jpg`.
+
+**Індексація вимкнена** (`noindex, nofollow`) — поки в тексті 28 плейсхолдерів і форми в демо-режимі.
+Перед запуском:
+
+```bash
+python3 tools/set_indexing.py on    # index, follow
+python3 tools/set_indexing.py off   # повернути noindex
+```
+
+Після цього додати домен у Google Search Console і надіслати `https://aminogen.health/sitemap.xml`.
