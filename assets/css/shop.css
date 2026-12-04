@@ -247,7 +247,7 @@ body.shop { background: #fff; }
 
 .quiz-step { display: none; animation: rise .28s var(--ease) both; }
 .quiz-step.is-active { display: block; }
-.quiz-step h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.03em; margin-bottom: 8px; }
+.quiz-step h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.03em; margin-bottom: 8px; }
 .quiz-step p.quiz-sub { font-size: .9375rem; color: var(--muted); margin-bottom: 26px; }
 
 .quiz-options { display: grid; gap: 10px; }
