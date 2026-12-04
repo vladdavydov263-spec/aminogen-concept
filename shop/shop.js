@@ -20,38 +20,34 @@
       emptyShort: 'Ваш кошик порожній.',
       meta: '10 × 3 мл · COA на партію',
       dec: 'Зменшити кількість', inc: 'Збільшити кількість', remove: 'Видалити',
-      free: 'Безкоштовно', emptyCart: 'Кошик порожній',
-      placing: 'Оформлюємо…', place: 'Підтвердити замовлення',
+      free: 'Безкоштовно',
       itemForms: [' позиція', ' позиції', ' позицій'],
       perPack: 'за упаковку'
     },
     en: {
-      empty: 'Your cart is empty.<br>Choose an option in the catalogue to start an order.',
+      empty: 'Your cart is empty.<br>Choose an option in the catalogue to preview your cart.',
       emptyShort: 'Your cart is empty.',
       meta: '10 × 3 ml · COA per lot',
       dec: 'Decrease quantity', inc: 'Increase quantity', remove: 'Remove',
-      free: 'Free', emptyCart: 'Cart is empty',
-      placing: 'Placing order…', place: 'Place order',
+      free: 'Free',
       itemForms: [' item', ' items', ' items'],
       perPack: 'per pack'
     },
     de: {
-      empty: 'Ihr Warenkorb ist leer.<br>Wählen Sie eine Option im Katalog, um zu bestellen.',
+      empty: 'Ihr Warenkorb ist leer.<br>Wählen Sie eine Option im Katalog für die Warenkorbvorschau.',
       emptyShort: 'Ihr Warenkorb ist leer.',
       meta: '10 × 3 ml · COA pro Charge',
       dec: 'Menge verringern', inc: 'Menge erhöhen', remove: 'Entfernen',
-      free: 'Kostenlos', emptyCart: 'Warenkorb ist leer',
-      placing: 'Bestellung wird aufgegeben…', place: 'Bestellung aufgeben',
+      free: 'Kostenlos',
       itemForms: [' Position', ' Positionen', ' Positionen'],
       perPack: 'pro Packung'
     },
     es: {
-      empty: 'Su carrito está vacío.<br>Elija una opción en el catálogo para empezar el pedido.',
+      empty: 'Su carrito está vacío.<br>Elija una opción en el catálogo para ver la cesta.',
       emptyShort: 'Su carrito está vacío.',
       meta: '10 × 3 ml · COA por lote',
       dec: 'Reducir cantidad', inc: 'Aumentar cantidad', remove: 'Eliminar',
-      free: 'Gratis', emptyCart: 'El carrito está vacío',
-      placing: 'Procesando el pedido…', place: 'Confirmar pedido',
+      free: 'Gratis',
       itemForms: [' artículo', ' artículos', ' artículos'],
       perPack: 'por paquete'
     }
@@ -59,7 +55,6 @@
   if (!T) {
     T = { empty: 'Ваш кошик порожній.', emptyShort: 'Ваш кошик порожній.', meta: '10 × 3 мл · COA на партію',
           dec: 'Зменшити кількість', inc: 'Збільшити кількість', remove: 'Видалити', free: 'Безкоштовно',
-          emptyCart: 'Кошик порожній', placing: 'Оформлюємо…', place: 'Підтвердити замовлення',
           itemForms: [' позиція', ' позиції', ' позицій'],
       perPack: 'за упаковку' };
   }
@@ -277,81 +272,11 @@
     });
   });
 
-  /* ---------------- checkout ---------------- */
-  var form = document.getElementById('checkoutForm');
-  if (form) {
-    var submitBtn = document.querySelector('button[form="checkoutForm"]') || form.querySelector('button[type="submit"]');
-    if (count() === 0) {
-      if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = T.emptyCart; }
-      var emptyNote = document.getElementById('checkoutEmpty');
-      if (emptyNote) emptyNote.style.display = 'block';
-    }
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (count() === 0) return;
-
-      var payload = {
-        items: Object.keys(cart).map(function (id) { return { id: id, qty: cart[id] }; }),
-        payment: (form.querySelector('input[name="pay"]:checked') || {}).value || 'card',
-        customer: {
-          first: form.querySelector('#c-first').value,
-          last: form.querySelector('#c-last').value,
-          email: form.querySelector('#c-email').value,
-          phone: form.querySelector('#c-phone').value,
-          country: form.querySelector('#c-country').value,
-          city: form.querySelector('#c-city').value,
-          zip: form.querySelector('#c-zip').value,
-          address: form.querySelector('#c-address').value,
-          notes: form.querySelector('#c-notes').value
-        }
-      };
-
-      if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = T.placing; }
-
-      fetch('/api/order', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      })
-        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
-        .then(function (res) {
-          if (!res.ok) throw new Error((res.data && res.data.fields || []).join(', ') || 'rejected');
-          finish(res.data.ref, true);
-        })
-        .catch(function () {
-          finish('DEMO-' + new Date().getFullYear() + '-' + String(Math.floor(1000 + Math.random() * 9000)), false);
-        });
-    });
-
-    function finish(num, recorded) {
-      var success = document.getElementById('checkoutSuccess');
-      var grid = document.getElementById('checkoutGrid');
-      var emptyNote = document.getElementById('checkoutEmpty');
-      if (success) success.style.display = 'block';
-      if (grid) grid.style.display = 'none';
-      if (emptyNote) emptyNote.style.display = 'none';
-      var ref = document.getElementById('orderRef');
-      if (ref) ref.textContent = num;
-      var note = document.getElementById('orderNote');
-      if (note) {
-        note.textContent = recorded
-          ? 'Замовлення зафіксовано на сервері. Оплату не списано — платіжний провайдер підключається наступним кроком, до запуску.'
-          : 'Демо-режим: сервер недоступний, тому замовлення не зафіксовано. Запустіть `node server.js` у папці концепту для реального надсилання.';
-      }
-      cart = {};
-      save();
-      renderCount();
-      if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = T.place; }
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-  }
-
   /* ---------------- init ---------------- */
   renderCount();
   renderDrawer();
   renderSummary();
-  if (seed && Object.keys(cart).length && !document.getElementById('checkoutForm')) { openCart(); }
+  if (seed && Object.keys(cart).length && !document.querySelector('main.checkout')) { openCart(); }
 
   /* ---------------- catalog: dose switch per substance ---------------- */
   Array.prototype.forEach.call(document.querySelectorAll('.p-card'), function (card) {
