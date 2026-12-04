@@ -30,7 +30,7 @@ for lang in LANGS:
             path = href.split("#")[0].split("?")[0]
             if not path:
                 continue
-            target = (f.parent / path).resolve()
+            target = (ROOT / path.lstrip("/") if path.startswith("/") else f.parent / path).resolve()
             if not target.exists():
                 problems.append(f"[404] {rel} -> {href}")
 

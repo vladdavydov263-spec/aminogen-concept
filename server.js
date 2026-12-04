@@ -189,9 +189,9 @@ function crmAuth(url, req) {
 
 async function notify(record, kind) {
   let text;
-  if (kind === 'lead') {
-    text = `Нова анкета ${record.ref}: ${record.first} ${record.last}, ${record.country}, BMI ${record.bmi}, план ${record.planLabel}`;
-  } else if (kind === 'request') {
+  // Keep medical intake records out of external notifications.
+  if (kind === 'lead') return;
+  if (kind === 'request') {
     text = `Новий запит ${record.ref}: ${record.name}, ${record.contact}, ${record.interest} (${record.qty})`;
   } else {
     text = `Нове замовлення ${record.ref}: ${record.total} ₴, ${record.customer.email}`;
@@ -532,5 +532,5 @@ if (process.argv.includes('--dump')) {
 server.listen(PORT, HOST, () => {
   console.log(`AMINOGEN concept server → http://${HOST}:${PORT}`);
   console.log('  POST /api/intake · POST /api/order · GET /api/health');
-  console.log(`  CRM: http://${HOST}:${PORT}/crm?token=${CRM_TOKEN}`);
+  console.log('  CRM prototype is intended for local development.');
 });
