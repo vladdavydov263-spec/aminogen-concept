@@ -58,27 +58,8 @@
   <div class="wrap" style="max-width:640px;padding:56px 28px 90px">
     <p class="eyebrow">Замовлення</p>
     <h1 style="font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.03em;margin-bottom:12px">Відстежити замовлення</h1>
-    <p class="lede" style="margin-bottom:26px">
-      Введіть номер замовлення (він є в листі підтвердження) та email, на який його оформлено.
-    </p>
-
-    <form id="trackForm" style="display:grid;gap:14px">
-      <div class="form-row">
-        <label for="t-ref">Номер замовлення</label>
-        <input id="t-ref" name="ref" type="text" placeholder="ORD-2026-1234" style="height:46px;border:1px solid var(--line-strong);border-radius:8px;padding:0 12px;font:inherit">
-      </div>
-      <div class="form-row">
-        <label for="t-email">Email</label>
-        <input id="t-email" name="email" type="email" placeholder="you@example.com" style="height:46px;border:1px solid var(--line-strong);border-radius:8px;padding:0 12px;font:inherit">
-      </div>
-      <button class="btn btn-primary btn-lg" type="submit" style="justify-self:start">Показати статус</button>
-    </form>
-
-    <div id="trackResult" style="margin-top:24px"></div>
-
-    <p class="fine" style="margin-top:26px">
-      Якщо номер не знаходиться — напишіть нам, вкажіть email і дату замовлення, ми знайдемо вручну.
-    </p>
+    <p class="lede">Відстеження замовлень недоступне в демонстраційній версії.</p>
+    <a class="btn btn-ghost" href="shop/index.html">Переглянути каталог</a>
   </div>
 </main>
 
@@ -89,58 +70,5 @@
   </div>
 </footer>
 
-<script>
-(function () {
-  var form = document.getElementById('trackForm');
-  var out = document.getElementById('trackResult');
-
-  var LABELS = {
-    new: 'Отримано', reviewing: 'Перевіряємо', approved: 'Підтверджено',
-    shipped: 'Відправлено', done: 'Виконано', declined: 'Скасовано'
-  };
-
-  function esc(v) {
-    return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) {
-      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
-    });
-  }
-
-  /* prefill from ?ref=...&email=... (used in the order confirmation email) */
-  var params = new URLSearchParams(window.location.search);
-  if (params.get('ref')) document.getElementById('t-ref').value = params.get('ref');
-  if (params.get('email')) document.getElementById('t-email').value = params.get('email');
-  if (params.get('ref') && params.get('email')) {
-    window.setTimeout(function () { form.dispatchEvent(new Event('submit')); }, 150);
-  }
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var ref = document.getElementById('t-ref').value.trim();
-    var email = document.getElementById('t-email').value.trim();
-    if (!ref || !email) { out.innerHTML = '<p class="fine" style="color:#B42318">Заповніть обидва поля.</p>'; return; }
-
-    out.innerHTML = '<p class="fine">Шукаємо…</p>';
-
-    fetch('/api/track?ref=' + encodeURIComponent(ref) + '&email=' + encodeURIComponent(email))
-      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
-      .then(function (res) {
-        if (!res.ok) throw new Error('not_found');
-        var d = res.data;
-        var items = d.items.map(function (i) { return esc(i.name) + ' ' + esc(i.dose) + ' × ' + i.qty; }).join('<br>');
-        out.innerHTML =
-          '<div class="note">' +
-            '<strong>Замовлення ' + esc(d.ref) + '</strong>' +
-            '<p style="margin:8px 0 0">Статус: <b>' + (LABELS[d.status] || d.status) + '</b><br>' +
-            'Оформлено: ' + esc(d.createdAt.slice(0, 10)) + '<br>' +
-            'Сума: ' + d.total + ' ₴<br>' + items + '</p>' +
-          '</div>';
-      })
-      .catch(function () {
-        out.innerHTML = '<div class="note note-warn"><strong>Не знайшли</strong>' +
-          'Перевірте номер і email. Якщо замовлення оформлювали на іншу адресу — напишіть нам, знайдемо вручну.</div>';
-      });
-  });
-})();
-</script>
 </body>
 </html>
