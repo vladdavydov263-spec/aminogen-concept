@@ -146,7 +146,7 @@
 <footer class="site-footer">
   <div class="wrap footer-bottom">
     <p>© 2026 AMINOGEN. Усі продукти — лише для лабораторних досліджень; не призначено для людей або тварин.</p>
-    <p class="footer-meta">Концепт · демонстраційні ціни</p>
+    <p class="footer-meta">Ціни та наявність підтверджуються під час замовлення.</p>
   </div>
 </footer>
 
@@ -225,7 +225,7 @@
     var host = document.getElementById('doseOptions');
     host.innerHTML = comp.doses.map(function (d) {
       return '<button class="quiz-option" type="button" data-key="dose" data-value="' + d.id + '">' +
-        '<span><strong>' + comp.name + ' ' + d.label + '</strong><span>' + fmt(d.price) + ' за коробку (2 флакони)</span></span>' +
+        '<span><strong>' + comp.name + ' ' + d.label + '</strong><span>' + fmt(d.price) + ' за упаковку (2 флакони)</span></span>' +
         '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>';
     }).join('');
   }
@@ -247,7 +247,7 @@
     var total = dose.price * units;
 
     document.getElementById('resName').textContent = comp.name + ' ' + dose.label;
-    document.getElementById('resSub').textContent = comp.sub + ' · 2 флакони у коробці: порошок і вода';
+    document.getElementById('resSub').textContent = comp.sub + ' · 2 флакони в упаковці: порошок і вода';
 
     var priceEl = document.getElementById('resPrice');
     var noteEl = document.getElementById('resPriceNote');
@@ -256,7 +256,7 @@
       priceEl.textContent = 'Ціна за запитом';
       noteEl.textContent = 'Від 10 флаконів однієї позиції — оптові рівні, власна торгова марка та розподіл партій підтверджуються для кожного замовлення.';
     } else {
-      priceEl.innerHTML = fmt(total) + '<small>' + units + ' × 2 флакони · ' + fmt(dose.price) + ' за коробку</small>';
+      priceEl.innerHTML = fmt(total) + '<small>' + units + ' × 2 флакони · ' + fmt(dose.price) + ' за упаковку</small>';
       noteEl.textContent = total >= 5000 ? 'Для цього замовлення діє безкоштовна доставка.' : 'Доставка 200 ₴ — безкоштовно від 5 000 ₴.';
     }
 

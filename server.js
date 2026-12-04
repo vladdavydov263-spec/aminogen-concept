@@ -3,6 +3,7 @@
  * AMINOGEN concept server — static files + two endpoints.
  *
  *   POST /api/intake   medical intake (care programme)  -> data/intake.jsonl
+ *   POST /api/request  price / COA request              -> data/requests.jsonl
  *   POST /api/order    shop order                       -> data/orders.jsonl
  *   GET  /api/health   liveness
  *
@@ -45,8 +46,7 @@ const PRODUCTS = {
   'ret-10': { name: 'Retatrutide', dose: '10 mg', price: 3990 },
   'ret-20': { name: 'Retatrutide', dose: '20 mg', price: 6290 },
   'ret-40': { name: 'Retatrutide', dose: '40 mg', price: 10790 },
-  'mot-40': { name: 'Mots-C', dose: '40 mg', price: 5390 },
-  'bac-10': { name: 'Бактеріостатична вода', dose: '2.5 мл × 10', price: 690 }
+  'mot-40': { name: 'Mots-C', dose: '40 mg', price: 5390 }
 };
 const FREE_SHIPPING = 5000;
 const SHIPPING = 200;
@@ -188,9 +188,14 @@ function crmAuth(url, req) {
 }
 
 async function notify(record, kind) {
-  const text = kind === 'lead'
-    ? `Нова анкета ${record.ref}: ${record.first} ${record.last}, ${record.country}, BMI ${record.bmi}, план ${record.planLabel}`
-    : `Нове замовлення ${record.ref}: ${record.total} ₴, ${record.customer.email}`;
+  let text;
+  if (kind === 'lead') {
+    text = `Нова анкета ${record.ref}: ${record.first} ${record.last}, ${record.country}, BMI ${record.bmi}, план ${record.planLabel}`;
+  } else if (kind === 'request') {
+    text = `Новий запит ${record.ref}: ${record.name}, ${record.contact}, ${record.interest} (${record.qty})`;
+  } else {
+    text = `Нове замовлення ${record.ref}: ${record.total} ₴, ${record.customer.email}`;
+  }
 
   if (CRM_WEBHOOK) {
     fetch(CRM_WEBHOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' },
@@ -342,6 +347,38 @@ async function handleApi(req, res, url) {
     console.log(`[intake] ${record.ref} ${record.country} bmi=${record.bmi} plan=${plan}`);
     notify(record, 'lead');
     return json(res, 201, { ok: true, ref: record.ref, plan: record.planLabel, price: `${record.planPrice} ₴/місяць` });
+  }
+
+  if (req.method === 'POST' && url.pathname === '/api/request') {
+    let body;
+    try { body = await readBody(req); } catch (e) { return json(res, e.message === 'payload too large' ? 413 : 400, { ok: false, error: e.message }); }
+
+    const name = s(body.name).slice(0, 120);
+    const contact = s(body.contact).slice(0, 160);
+    const email = s(body.email).slice(0, 160);
+    const interest = s(body.interest).slice(0, 120);
+    const qty = s(body.qty).slice(0, 60);
+    const message = s(body.message).slice(0, 1000);
+    const ruo = body.ruo === true;
+
+    const errors = [];
+    if (name.length < 2) errors.push('name');
+    if (contact.length < 3) errors.push('contact');
+    if (!ruo) errors.push('ruo');
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) errors.push('email');
+    if (errors.length) return json(res, 422, { ok: false, error: 'validation_failed', fields: errors });
+
+    const record = {
+      ref: ref('RQ'),
+      createdAt: new Date().toISOString(),
+      name, contact, email, interest, qty, message,
+      ruo: true,
+      userAgent: String(req.headers['user-agent'] || '').slice(0, 200)
+    };
+    await appendRecord('requests.jsonl', record);
+    console.log(`[request] ${record.ref} ${record.contact} ${record.interest}`);
+    notify(record, 'request');
+    return json(res, 201, { ok: true, ref: record.ref });
   }
 
   if (req.method === 'POST' && url.pathname === '/api/order') {

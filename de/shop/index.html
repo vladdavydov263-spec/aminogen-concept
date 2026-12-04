@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>AMINOGEN — Shop für geprüfte Peptide mit Lieferung</title>
-<meta name="description" content="Bestellen Sie Forschungspeptide online: Analysezertifikat in jeder Schachtel, Lieferung mit Kühlkette in die Ukraine, Zahlung per Karte oder Überweisung.">
+<meta name="description" content="Bestellen Sie Forschungspeptide online: Analysezertifikat für jede Charge online per QR-Code, Lieferung in die Ukraine in 1–3 Tagen, Zahlung per Karte oder Überweisung.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310305C'/%3E%3Cpath d='M7 21c4.8-9 13.2-9 18 0' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M16 22.5v4' stroke='%23579CF5' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/css/styles.css">
 <link rel="stylesheet" href="../../assets/css/shop.css">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://aminogen.health/og-cover.png">
 <meta property="og:title" content="AMINOGEN — Shop für geprüfte Peptide mit Lieferung">
-<meta property="og:description" content="Bestellen Sie Forschungspeptide online: Analysezertifikat in jeder Schachtel, Lieferung mit Kühlkette in die Ukraine, Zahlung per Karte oder Überweisung.">
+<meta property="og:description" content="Bestellen Sie Forschungspeptide online: Analysezertifikat für jede Charge online per QR-Code, Lieferung in die Ukraine in 1–3 Tagen, Zahlung per Karte oder Überweisung.">
 <link rel="alternate" hreflang="de" href="https://aminogen.health/de/shop/">
 <link rel="alternate" hreflang="en" href="https://aminogen.health/en/shop/">
 <link rel="alternate" hreflang="es" href="https://aminogen.health/es/shop/">
@@ -31,10 +31,22 @@
 </head>
 <body class="shop">
 
+<div class="security-strip">
+  <div class="wrap">
+    <span class="made-in">
+      <span class="us-flag" aria-hidden="true"><svg viewBox="0 0 19 12"><rect width="19" height="12" fill="#fff"/><g fill="#B22234"><rect width="19" height="1.85"/><rect y="3.7" width="19" height="1.85"/><rect y="7.4" width="19" height="1.85"/></g><rect width="7.7" height="6.5" fill="#3C3B6E"/><g fill="#fff"><circle cx="1.6" cy="1.5" r=".42"/><circle cx="3.4" cy="1.5" r=".42"/><circle cx="5.2" cy="1.5" r=".42"/><circle cx="2.5" cy="3" r=".42"/><circle cx="4.3" cy="3" r=".42"/><circle cx="6.1" cy="3" r=".42"/><circle cx="1.6" cy="4.5" r=".42"/><circle cx="3.4" cy="4.5" r=".42"/><circle cx="5.2" cy="4.5" r=".42"/></g></svg></span>
+      <b>Made in USA</b>
+    </span>
+    <span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="M9 12l2 2 4-4"/></svg> Offizielle AMINOGEN-Website</span>
+    <span><a href="../../fakes.html" style="color:#C9D6E8;text-decoration:underline;text-underline-offset:2px">Vorsicht vor Klonseiten</a></span>
+    <span>Nur für Forschungszwecke</span>
+  </div>
+</div>
+
 <div class="promo">
   <div class="wrap promo-inner">
     <span class="promo-item"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/></svg> Kostenlose Lieferung ab 5 000 ₴</span>
-    <span class="promo-item"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg> Analysezertifikat in jeder Schachtel</span>
+    <span class="promo-item"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg> Analysezertifikat — online per QR</span>
     <span class="promo-item"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19"/></svg> Zahlung per Karte oder Überweisung</span>
   </div>
 </div>
@@ -49,7 +61,7 @@
       <span class="logo-sub">Peptide &amp; Molecular Science</span>
     </a>
 
-    <nav class="shop-nav" aria-label="Shop">
+    <nav class="shop-nav" id="nav" aria-label="Shop">
       <a href="#catalog">Katalog</a>
       <a href="../../shop/quiz.html">Auswahl</a>
       <a href="#how">So funktioniert’s</a>
@@ -62,8 +74,11 @@
     <div class="lang-switch" aria-label="Language"><a href="../../index.html" hreflang="uk">UA</a><a href="../../en/index.html" hreflang="en">EN</a><a href="../index.html" hreflang="de" class="is-active">DE</a><a href="../../es/index.html" hreflang="es">ES</a></div>
     <button class="cart-btn" type="button" data-open-cart aria-label="Warenkorb öffnen">
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
-      Warenkorb
+      <span class="cart-label">Warenkorb</span>
       <span class="cart-count" data-cart-count data-empty="true">0</span>
+    </button>
+    <button class="burger shop-burger" id="burger" aria-label="Menü" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
     </button>
   </div>
 </header>
@@ -77,9 +92,9 @@
         <p class="eyebrow"><span class="dot-live"></span>Forschungspeptide · Lieferung in die Ukraine</p>
         <h1>Geprüfte Reinheit.<br>Bis an Ihre Tür.</h1>
         <p class="lede">
-          Bestellen Sie Forschungspeptide online. Jeder Schachtel liegt ein Analysezertifikat für
-          deren Charge bei: Reinheit per HPLC, Identität per LC-MS, unabhängig geprüft in einem Labor
-          in Tschechien.
+          Bestellen Sie Forschungspeptide online. Für jede Schachtel gibt es das Analysezertifikat
+          ihrer Charge — online: Reinheit per HPLC, Identität per LC-MS, unabhängig geprüft in einem
+          Labor in Tschechien.
         </p>
         <div class="hero-cta">
           <a class="btn btn-primary btn-lg" href="#catalog">Zum Katalog</a>
@@ -87,8 +102,8 @@
         </div>
         <div class="hero-badges">
           <span class="hero-badge"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 14 4v4.4c0 3.4-2.4 5.4-6 6.6-3.6-1.2-6-3.2-6-6.6V4z"/><path d="M5.4 8.2 7.3 10l3.4-3.6"/></svg> COA für jede Charge</span>
-          <span class="hero-badge"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M3.5 5.5 8 2l4.5 3.5M3.5 12 8 15l4.5-3"/></svg> Kühlkette 2–8 °C</span>
-          <span class="hero-badge"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h9v7H2zM11 6.5h2l1.5 2V11H11"/></svg> 1–3 Werktage in der Ukraine</span>
+          <span class="hero-badge"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2h9v12H6z"/><path d="M3 5h3M3 8h3M3 11h3"/></svg> Zertifikat — online</span>
+          <span class="hero-badge"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h9v7H2zM11 6.5h2l1.5 2V11H11"/></svg> 1–3 Tage in der Ukraine</span>
         </div>
       </div>
 
@@ -99,129 +114,104 @@
     </div>
   </section>
 
-  <!-- ───────────────── CATALOG ───────────────── -->
+  <!-- ───────────────── KATALOG ───────────────── -->
   <section class="shop-section" id="catalog">
     <div class="wrap">
       <div class="shop-head">
         <div>
-          <h2>Wählen Sie Ihre Variante</h2>
-          <p>Sieben Varianten, ein Standard. In jeder Schachtel 2 Fläschchen: Pulver und Wasser.</p>
+          <h2>Drei Substanzen. Ein Standard.</h2>
+          <p>Wählen Sie die Dosierung in der Karte — Preis und Anzeige aktualisieren sich. Jede Packung enthält 2 Fläschchen: Pulver und Wasser.</p>
         </div>
         <div class="filters" role="tablist" aria-label="Katalogfilter">
-          <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">Alle <span>7</span></button>
-          <button class="chip" data-filter="metabolic" role="tab" aria-selected="false">Stoffwechsel <span>6</span></button>
+          <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">Alle <span>3</span></button>
+          <button class="chip" data-filter="metabolic" role="tab" aria-selected="false">Stoffwechsel <span>2</span></button>
           <button class="chip" data-filter="longevity" role="tab" aria-selected="false">Langlebigkeit <span>1</span></button>
         </div>
       </div>
 
       <div class="shop-grid">
         <article class="p-card" data-cat="metabolic">
-          <div class="p-media"><span class="p-flag">Geprüfte Charge</span><div class="p-art" aria-hidden="true"><svg viewBox="0 0 40 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="12" y="5" width="16" height="8" rx="2"/><path d="M14 13v39a6 6 0 0 0 6 6 6 6 0 0 0 6-6V13"/><path d="M14 33h12"/><path d="M18 49h4"/></svg><span class="p-dose-big">15 mg</span></div></div>
+          <div class="p-media"><span class="p-flag">Geprüfte Charge</span><div class="p-art" aria-hidden="true"><svg viewBox="0 0 40 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="12" y="5" width="16" height="8" rx="2"/><path d="M14 13v39a6 6 0 0 0 6 6 6 6 0 0 0 6-6V13"/><path d="M14 33h12"/><path d="M18 49h4"/></svg><span class="p-dose-big" data-art-dose>15 mg</span></div></div>
           <div class="p-body">
-            <p class="p-name">Tirzepatide 15 mg</p>
-            <p class="p-sub">2 Fläschchen: Pulver + Wasser zur Rekonstitution</p>
+            <p class="p-name" data-name>Tirzepatide 15 mg</p>
+            <p class="p-sub">Ein Molekül, 39 Aminosäuren · GIP / GLP-1</p>
+            <div class="dose-row">
+              <span>Dosierung</span>
+              <div class="dose-switch" role="group" aria-label="Dosierung Tirzepatide">
+                <button type="button" class="is-active" data-sku="tir-15" data-dose="15" data-price="3590" data-id="AG-TIR-015" aria-pressed="true">15</button>
+                <button type="button" data-sku="tir-20" data-dose="20" data-price="4490" data-id="AG-TIR-020" aria-pressed="false">20</button>
+                <button type="button" data-sku="tir-40" data-dose="40" data-price="7190" data-id="AG-TIR-040" aria-pressed="false">40</button>
+              </div>
+            </div>
             <div class="p-foot">
-              <p class="p-price">3 590 ₴<small>pro Schachtel</small></p>
+              <p class="p-price" data-price-out>3 590 ₴<small>pro Packung</small></p>
               <button class="p-add" type="button" data-add="tir-15">In den Warenkorb</button>
             </div>
+            <a class="p-detail" href="../../product.html?p=tirzepatide">Mehr zur Substanz und zu klinischen Daten <span aria-hidden="true">→</span></a>
           </div>
         </article>
 
         <article class="p-card" data-cat="metabolic">
-          <div class="p-media"><span class="p-flag">Geprüfte Charge</span><div class="p-art" aria-hidden="true"><svg viewBox="0 0 40 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="12" y="5" width="16" height="8" rx="2"/><path d="M14 13v39a6 6 0 0 0 6 6 6 6 0 0 0 6-6V13"/><path d="M14 33h12"/><path d="M18 49h4"/></svg><span class="p-dose-big">20 mg</span></div></div>
+          <div class="p-media"><span class="p-flag">Geprüfte Charge</span><div class="p-art" aria-hidden="true"><svg viewBox="0 0 40 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="12" y="5" width="16" height="8" rx="2"/><path d="M14 13v39a6 6 0 0 0 6 6 6 6 0 0 0 6-6V13"/><path d="M14 33h12"/><path d="M18 49h4"/></svg><span class="p-dose-big" data-art-dose>10 mg</span></div></div>
           <div class="p-body">
-            <p class="p-name">Tirzepatide 20 mg</p>
-            <p class="p-sub">2 Fläschchen: Pulver + Wasser zur Rekonstitution</p>
-            <div class="p-foot">
-              <p class="p-price">4 490 ₴<small>pro Schachtel</small></p>
-              <button class="p-add" type="button" data-add="tir-20">In den Warenkorb</button>
+            <p class="p-name" data-name>Retatrutide 10 mg</p>
+            <p class="p-sub">Dreifachagonist GIP / GLP-1 / Glukagon</p>
+            <div class="dose-row">
+              <span>Dosierung</span>
+              <div class="dose-switch" role="group" aria-label="Dosierung Retatrutide">
+                <button type="button" class="is-active" data-sku="ret-10" data-dose="10" data-price="3990" data-id="AG-RET-010" aria-pressed="true">10</button>
+                <button type="button" data-sku="ret-20" data-dose="20" data-price="6290" data-id="AG-RET-020" aria-pressed="false">20</button>
+                <button type="button" data-sku="ret-40" data-dose="40" data-price="10790" data-id="AG-RET-040" aria-pressed="false">40</button>
+              </div>
             </div>
-          </div>
-        </article>
-
-        <article class="p-card" data-cat="metabolic">
-          <div class="p-media"><span class="p-flag">Geprüfte Charge</span><div class="p-art" aria-hidden="true"><svg viewBox="0 0 40 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="12" y="5" width="16" height="8" rx="2"/><path d="M14 13v39a6 6 0 0 0 6 6 6 6 0 0 0 6-6V13"/><path d="M14 33h12"/><path d="M18 49h4"/></svg><span class="p-dose-big">40 mg</span></div></div>
-          <div class="p-body">
-            <p class="p-name">Tirzepatide 40 mg</p>
-            <p class="p-sub">2 Fläschchen: Pulver + Wasser zur Rekonstitution</p>
             <div class="p-foot">
-              <p class="p-price">7 190 ₴<small>pro Schachtel</small></p>
-              <button class="p-add" type="button" data-add="tir-40">In den Warenkorb</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="p-card" data-cat="metabolic">
-          <div class="p-media"><span class="p-flag">Geprüfte Charge</span><div class="p-art" aria-hidden="true"><svg viewBox="0 0 40 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="12" y="5" width="16" height="8" rx="2"/><path d="M14 13v39a6 6 0 0 0 6 6 6 6 0 0 0 6-6V13"/><path d="M14 33h12"/><path d="M18 49h4"/></svg><span class="p-dose-big">10 mg</span></div></div>
-          <div class="p-body">
-            <p class="p-name">Retatrutide 10 mg</p>
-            <p class="p-sub">2 Fläschchen: Pulver + Wasser zur Rekonstitution</p>
-            <div class="p-foot">
-              <p class="p-price">3 990 ₴<small>pro Schachtel</small></p>
+              <p class="p-price" data-price-out>3 990 ₴<small>pro Packung</small></p>
               <button class="p-add" type="button" data-add="ret-10">In den Warenkorb</button>
             </div>
+            <a class="p-detail" href="../../product.html?p=retatrutide">Mehr zur Substanz und zu Studien <span aria-hidden="true">→</span></a>
           </div>
         </article>
 
-        <article class="p-card" data-cat="metabolic">
-          <div class="p-media"><span class="p-flag">Geprüfte Charge</span><div class="p-art" aria-hidden="true"><svg viewBox="0 0 40 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="12" y="5" width="16" height="8" rx="2"/><path d="M14 13v39a6 6 0 0 0 6 6 6 6 0 0 0 6-6V13"/><path d="M14 33h12"/><path d="M18 49h4"/></svg><span class="p-dose-big">20 mg</span></div></div>
-          <div class="p-body">
-            <p class="p-name">Retatrutide 20 mg</p>
-            <p class="p-sub">2 Fläschchen: Pulver + Wasser zur Rekonstitution</p>
-            <div class="p-foot">
-              <p class="p-price">6 290 ₴<small>pro Schachtel</small></p>
-              <button class="p-add" type="button" data-add="ret-20">In den Warenkorb</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="p-card" data-cat="metabolic">
-          <div class="p-media"><span class="p-flag">Geprüfte Charge</span><div class="p-art" aria-hidden="true"><svg viewBox="0 0 40 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="12" y="5" width="16" height="8" rx="2"/><path d="M14 13v39a6 6 0 0 0 6 6 6 6 0 0 0 6-6V13"/><path d="M14 33h12"/><path d="M18 49h4"/></svg><span class="p-dose-big">40 mg</span></div></div>
-          <div class="p-body">
-            <p class="p-name">Retatrutide 40 mg</p>
-            <p class="p-sub">2 Fläschchen: Pulver + Wasser zur Rekonstitution</p>
-            <div class="p-foot">
-              <p class="p-price">10 790 ₴<small>pro Schachtel</small></p>
-              <button class="p-add" type="button" data-add="ret-40">In den Warenkorb</button>
-            </div>
-          </div>
-        </article>
-      </div>
         <article class="p-card" data-cat="longevity">
           <div class="p-media"><span class="p-flag">Geprüfte Charge</span><div class="p-art" aria-hidden="true"><svg viewBox="0 0 40 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="12" y="5" width="16" height="8" rx="2"/><path d="M14 13v39a6 6 0 0 0 6 6 6 6 0 0 0 6-6V13"/><path d="M14 33h12"/><path d="M18 49h4"/></svg><span class="p-dose-big">40 mg</span></div></div>
           <div class="p-body">
             <p class="p-name">Mots-C 40 mg</p>
-            <p class="p-sub">2 Fläschchen: Pulver + Wasser zur Rekonstitution</p>
+            <p class="p-sub">Mitochondriales Peptid, 16 Aminosäuren</p>
+            <div class="dose-row">
+              <span>Dosierung</span>
+              <span class="tag">40 mg</span>
+            </div>
             <div class="p-foot">
-              <p class="p-price">5 390 ₴<small>pro Schachtel</small></p>
+              <p class="p-price">5 390 ₴<small>pro Packung</small></p>
               <button class="p-add" type="button" data-add="mot-40">In den Warenkorb</button>
             </div>
+            <a class="p-detail" href="../../product.html?p=mots-c">Mehr zur Substanz <span aria-hidden="true">→</span></a>
           </div>
         </article>
-
-
+      </div>
 
       <p class="catalog-note" style="margin-top:26px">
-        Großhandels- und Eigenmarkenpreise sind ab 10 Fläschchen einer Position verfügbar — schreiben
-        Sie uns für ein Angebot. Alle Produkte werden ausschließlich für Laborforschung geliefert.
+        Der Preis gilt für eine Packung mit zwei Fläschchen. Das Analysezertifikat jeder Charge ist
+        online über QR-Code oder Chargennummer verfügbar; Papierkopien legen wir nicht bei.
+        Großhandelspreise — ab 10 Packungen einer Position.
       </p>
     </div>
   </section>
 
-  <!-- ───────────────── HOW IT WORKS ───────────────── -->
+  <!-- ───────────────── SO FUNKTIONIERT'S ───────────────── -->
   <section class="shop-section alt" id="how">
     <div class="wrap">
       <div class="shop-head">
         <div>
           <h2>So funktioniert die Bestellung</h2>
-          <p>Drei Schritte, kein Konto nötig.</p>
+          <p>Drei Schritte, transparente Bedingungen.</p>
         </div>
       </div>
       <div class="shop-steps">
         <article class="shop-step">
           <span class="step-no">01</span>
           <h3>Wählen Sie Ihre Variante</h3>
-          <p>Legen Sie die gewünschte Dosierung in den Warenkorb. In jeder Schachtel sind 2 Fläschchen: Pulver und Wasser zur Rekonstitution; die Chargennummer steht auf dem Etikett.</p>
+          <p>Legen Sie die gewünschte Dosierung in den Warenkorb. Jede Packung enthält 2 Fläschchen: Pulver und Wasser zur Rekonstitution; die Chargennummer steht auf dem Etikett.</p>
         </article>
         <article class="shop-step">
           <span class="step-no">02</span>
@@ -230,21 +220,21 @@
         </article>
         <article class="shop-step">
           <span class="step-no">03</span>
-          <h3>Lieferung mit Kühlkette</h3>
-          <p>Thermoisolierte Verpackung bei 2–8 °C mit Sendungsverfolgung. Das Analysezertifikat für Ihre Charge liegt in der Schachtel und ist online über den QR-Code abrufbar.</p>
+          <h3>Lieferung und Zertifikat</h3>
+          <p>„Nova Poshta“ mit Sendungsverfolgung, 1–3 Werktage. Das Analysezertifikat für Ihre Charge öffnet sich online über den QR-Code auf der Schachtel.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ───────────────── TRUST ───────────────── -->
+  <!-- ───────────────── VERTRAUEN ───────────────── -->
   <section class="shop-section">
     <div class="wrap">
       <div class="shop-trust">
         <div class="trust-card">
           <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5M9 8h4"/></svg>
-          <strong>Dokument in der Schachtel</strong>
-          <span>Das Analysezertifikat genau für diese Charge — ausgedruckt und der Bestellung beigelegt.</span>
+          <strong>Zertifikat online</strong>
+          <span>Das COA genau dieser Charge öffnet sich über den QR-Code oder die Chargennummer. Papierkopien legen wir nicht bei.</span>
         </div>
         <div class="trust-card">
           <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6.5L5 19a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 19l-5-9.5V3"/><path d="M7.5 15h9"/></svg>
@@ -253,8 +243,8 @@
         </div>
         <div class="trust-card">
           <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg>
-          <strong>Kühlkette</strong>
-          <span>Thermoisolierte Sendung mit Kühlelementen, 2–8 °C, Sendungsverfolgung bis zur Tür.</span>
+          <strong>Lieferung 1–3 Tage</strong>
+          <span>„Nova Poshta“ in der Ukraine mit Sendungsverfolgung. Die Verpackung ist neutral, ohne Branding.</span>
         </div>
         <div class="trust-card">
           <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4L5 21l1.2-3.6A8.4 8.4 0 1 1 21 11.5z"/></svg>
@@ -273,15 +263,15 @@
         <h2 style="margin-bottom:16px">Alles, was vor der ersten Bestellung meist gefragt wird.</h2>
         <p class="lede">
           Noch unsicher? Schreiben Sie uns die Chargennummer oder den Produktnamen, der Sie
-          interessiert — Fragen zur Dokumentation beantworten wir schneller als alle anderen.
+          interessiert — Fragen zum Zertifikat beantworten wir schneller als alle anderen.
         </p>
         <a class="btn btn-ghost" href="../index.html#request" style="margin-top:20px">Frage stellen</a>
       </div>
 
       <div class="faq">
         <details open>
-          <summary>Was genau ist in der Schachtel?</summary>
-          <p>Zwei Fläschchen: lyophilisiertes Pulver in der angegebenen Menge und bakteriostatisches Wasser zur Rekonstitution. Auf dem Etikett stehen Chargennummer und Produkt-ID, für die Charge liegt ein Analysezertifikat bei.</p>
+          <summary>Was genau ist in der Packung?</summary>
+          <p>Zwei Fläschchen: lyophilisiertes Pulver in der angegebenen Menge und bakteriostatisches Wasser zur Rekonstitution. Auf dem Etikett stehen Chargennummer und Produkt-ID; das Analysezertifikat für diese Charge ist online verfügbar.</p>
         </details>
         <details>
           <summary>Kann ich den Analysebericht vor der Bestellung sehen?</summary>
@@ -301,7 +291,7 @@
         </details>
         <details>
           <summary>Was tun, wenn die Sendung beschädigt ist?</summary>
-          <p>Fotografieren Sie die Verpackung und kontaktieren Sie uns innerhalb von 5 Werktagen. Entspricht die Charge oder die Dokumentation nicht Ihrer Bestellung, ersetzen wir die Ware oder stellen eine Gutschrift aus.</p>
+          <p>Fotografieren Sie die Verpackung und kontaktieren Sie uns innerhalb von 5 Werktagen. Entspricht die Charge oder das Zertifikat nicht Ihrer Bestellung, ersetzen wir die Ware oder stellen eine Gutschrift aus.</p>
         </details>
       </div>
     </div>
@@ -314,9 +304,18 @@
       <span class="logo-word">AMINOGEN</span>
       <p class="footer-tag">Peptide &amp; Molecular Science</p>
       <p class="footer-small">
-        Marke für Forschungsbedarf. Herstellung und analytische Prüfung erfolgen durch
-        Partnerunternehmen in den USA und Tschechien.
+        Amerikanische Forschungspeptide. Made in USA, unabhängige Prüfung in Tschechien,
+        Lieferung in die Ukraine.
       </p>
+      <div class="footer-contact">
+        <span>Kyjiw, Ukraine · Lieferung landesweit</span>
+        <a href="https://t.me/aminogen_ua" target="_blank" rel="noopener">Telegram: @aminogen_ua</a>
+        <a href="../index.html#request">Preisliste und Zertifikat anfragen</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://t.me/aminogen_ua" target="_blank" rel="noopener">Telegram-Kanal</a>
+        <a href="../../track.html">Meine Bestellungen</a>
+      </div>
     </div>
     <nav class="footer-col" aria-label="Shop">
       <p class="footer-title">Shop</p>
@@ -324,6 +323,7 @@
       <a href="../../shop/quiz.html">Auswahl</a>
       <a href="#how">So funktioniert’s</a>
       <a href="#faq">Lieferung</a>
+      <a href="../../track.html">Bestellung verfolgen</a>
       <a href="../../reviews.html">Kundenbewertungen</a>
     </nav>
     <nav class="footer-col" aria-label="Unternehmen">
@@ -336,7 +336,7 @@
     </nav>
     <nav class="footer-col" aria-label="Dokumente">
       <p class="footer-title">Dokumente</p>
-      <a href="../../product.html#panel-docs">Analysezertifikate</a>
+      <a href="../../coa.html">Analysezertifikate</a>
       <a href="../../policies.html#shipping">Lieferung und Rückgabe</a>
       <a href="../../policies.html#terms">Verkaufsbedingungen</a>
       <a href="../../policies.html#ruo">Forschungszweck</a>
@@ -351,11 +351,11 @@
 
   <div class="wrap footer-bottom">
     <p>© 2026 AMINOGEN. Alle Produkte nur für Laborforschung; nicht für Menschen oder Tiere.</p>
-    <p class="footer-meta">Konzept · Demopreise</p>
+    <p class="footer-meta">Preise und Verfügbarkeit werden bei der Bestellung bestätigt.</p>
   </div>
 </footer>
 
-<!-- cart -->
+<!-- Warenkorb -->
 <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
 <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Warenkorb">
   <div class="cart-head">
@@ -372,6 +372,11 @@
   </div>
 </aside>
 
+<script src="../../assets/js/main.js"></script>
 <script src="../../shop/shop.js"></script>
+<a class="float-contact" href="https://t.me/aminogen_ua" target="_blank" rel="noopener" aria-label="In Telegram schreiben">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.1 1.2 11.6c-1-.3-1-1 .2-1.5l19-7.3c.9-.3 1.7.2 1.5 1.5z"/></svg>
+  Telegram
+</a>
 </body>
 </html>

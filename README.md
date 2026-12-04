@@ -15,6 +15,7 @@ node server.js --dump   # показать сохранённые анкеты �
 | Эндпоинт | Что делает |
 |---|---|
 | `POST /api/intake` | принимает анкету программы, валидирует, считает BMI, пишет в `data/intake.jsonl`, возвращает номер `MC-…` |
+| `POST /api/request` | принимает анкету запроса прайса/сертификата, пишет в `data/requests.jsonl`, возвращает номер `RQ-…` |
 | `POST /api/order` | принимает заказ, **пересчитывает цены на сервере** (клиент не может подставить свою), пишет в `data/orders.jsonl`, возвращает `ORD-…` |
 | `GET /api/health` | проверка живости |
 
@@ -71,7 +72,7 @@ node server.js --dump   # показать сохранённые анкеты �
 | Hero | позиционирование «American manufacturing. European analytical control.» + упаковка как главный визуал |
 | Trust bar | четыре проверяемых обещания: HPLC+LC-MS, COA на партию, независимая лаборатория, холодовая цепь |
 | Batch verification | ввод номера партии → карточка отчёта. Демо-лоты: `LYTR-20260102`, `TIR015-24A001`, `NAD500-26B014`. Поддержан deep-link `?lot=...` — на него будет вести QR с коробки |
-| Catalog | 7 SKU из запроса поставщику, фильтры Metabolic / Longevity, цены по запросу |
+| Catalog | 3 вещества / 7 позиций, переключатель дозировки, фильтры Metabolic / Longevity, цены за упаковку |
 | Traceability | «How a vial earns its certificate» — 4 шага документной цепочки |
 | Quality | «What we publish — and what we don't claim» + состав типичного отчёта |
 | Manufacturing | Chemspec-API (US) и Janoshik (CZ) как два разных партнёра |
@@ -181,7 +182,7 @@ DNS у регистратора (Namecheap, Advanced DNS):
 HTTPS-сертификат GitHub выпускает сам после того, как DNS начнёт отдавать эти записи
 (обычно 15–60 минут, иногда до 24 часов).
 
-На Pages работают все страницы, но нет Node-сервера: `POST /api/order` и `POST /api/intake`
+На Pages работают все страницы, но нет Node-сервера: `POST /api/order`, `POST /api/request` и `POST /api/intake`
 вернут 404, и интерфейс сам перейдёт в демо-режим (покажет экран успеха с пометкой, что данные
 не сохранились). Для полноценной работы форм нужен хостинг с Node — Render, Railway, Fly.io
 или VPS: там запускается `node server.js` и подключается домен.

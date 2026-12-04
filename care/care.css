@@ -15,7 +15,7 @@ body.care main { flex: 1 0 auto; }
 
 /* ---------- promo ---------- */
 .care-promo { background: var(--care-dark); color: #CFE9E0; font-size: .75rem; }
-.care-promo .wrap { display: flex; align-items: center; justify-content: center; gap: 26px; min-height: 38px; padding: 8px 0; flex-wrap: wrap; }
+.care-promo .wrap { display: flex; align-items: center; justify-content: center; gap: 26px; min-height: 38px; padding: 8px 28px; flex-wrap: wrap; }
 .care-promo span { display: inline-flex; align-items: center; gap: 7px; }
 .care-promo .ico { width: 14px; height: 14px; color: #8FD5C2; }
 
@@ -186,7 +186,7 @@ body.care main { flex: 1 0 auto; }
   .care-hero { padding: 32px 0; }
   .care-steps, .care-trust, .care-plans { grid-template-columns: 1fr; }
   .intake-fields.two { grid-template-columns: 1fr; }
-  .care-promo .wrap { justify-content: flex-start; font-size: .6875rem; gap: 12px; }
+  .care-promo .wrap { justify-content: flex-start; font-size: .6875rem; gap: 12px; padding: 8px 20px; }
   .care-promo span:nth-child(2) { display: none; }
   .intake { padding: 28px 0 60px; }
 }
@@ -277,3 +277,30 @@ body.care .dot-live { background: var(--care); box-shadow: 0 0 0 4px rgba(14,110
 @media (max-width: 640px) { .calc-row, .calc-out { grid-template-columns: 1fr; } }
 
 .calc-out[hidden] { display: none; }
+
+/* ---------- mobile header fix (Dec 2026): content was wider than viewport ---------- */
+.care-header .header-inner { min-width: 0; }
+.cta-short { display: none; }
+@media (max-width: 960px) {
+  .care-header .burger { display: flex; }
+  .care-header .lang-switch { display: none; }
+  .care-nav.is-open {
+    display: flex; flex-direction: column; align-items: stretch; gap: 2px;
+    position: absolute; top: 72px; left: 0; right: 0;
+    background: #fff; border-bottom: 1px solid var(--line);
+    padding: 12px 20px 18px; box-shadow: var(--shadow-md); z-index: 70;
+  }
+  .care-nav.is-open a { padding: 12px 0; font-size: .9375rem; border-bottom: 1px solid var(--line); }
+}
+@media (max-width: 640px) {
+  .care-header .header-inner { height: 64px; gap: 8px; }
+  .care-header .logo-sub { display: none; }
+  .care-header .logo-word { font-size: 1.0625rem; }
+  .brand-tag { display: none; }
+  .care-header .header-actions { gap: 6px; }
+  .care-header .header-actions .btn { height: 40px; padding: 0 13px; font-size: .8125rem; }
+  .cta-long { display: none; }
+  .cta-short { display: inline; }
+  .care-nav.is-open { top: 64px; }
+  .care-promo .wrap { gap: 6px 10px; }
+}

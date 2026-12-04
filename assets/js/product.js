@@ -1,0 +1,212 @@
+/* AMINOGEN — data-driven product page (UA) */
+(function () {
+  'use strict';
+
+  var DATA = {
+    'tirzepatide': {
+      name: 'Tirzepatide',
+      category: 'Метаболічний пептид · подвійний агоніст GIP / GLP-1',
+      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода)',
+      description: 'Тирзепатид — одна синтетична молекула з 39 амінокислот, а не суміш пептидів GIP і GLP-1. Вона одночасно активує рецептори GIP і GLP-1, тому його називають подвійним агоністом. У клінічних дослідженнях ця дія впливає на апетит, спорожнення шлунка та глікемію.',
+      molecule: [
+        ['Одна молекула, не суміш', 'Тирзепатид складається з 39 амінокислот і є однією синтетичною молекулою. GIP і GLP-1 — це два рецептори, на які вона діє, а не два окремі пептиди у флаконі.'],
+        ['Подвійний механізм', 'Активація GIP і GLP-1 рецепторів впливає на насичення, моторику шлунка та інсулінову відповідь. Саме тому молекулу називають подвійним агоністом.'],
+        ['Що в упаковці', 'Один флакон ліофілізованого порошку з заявленою кількістю мг і один флакон бактеріостатичної води 2,5 мл для розведення. Номер партії та QR-код — на коробці.']
+      ],
+      doses: [
+        { mg: 15, sku: 'tir-15', price: 3590, id: 'AG-TIR-015' },
+        { mg: 20, sku: 'tir-20', price: 4490, id: 'AG-TIR-020' },
+        { mg: 40, sku: 'tir-40', price: 7190, id: 'AG-TIR-040' }
+      ],
+      clinical: {
+        title: 'До 22,5% маси тіла за 72 тижні',
+        intro: 'У дослідженні SURMOUNT-1 люди з ожирінням або надлишковою вагою без діабету отримували тирзепатид у дозах 5, 10 або 15 мг на тиждень. Середнє зниження маси тіла за 72 тижні залежало від дози.',
+        columns: ['Доза в дослідженні', 'Середнє зниження ваги'],
+        rows: [['5 мг', '16,0%'], ['10 мг', '21,4%'], ['15 мг', '22,5%']],
+        source: 'SURMOUNT-1, NEJM 2022 · 72 тижні · учасники з ожирінням або надлишковою вагою без діабету',
+        note: 'Це дані про препарат тирзепатид, а не про наш матеріал. Наш продукт продається лише для лабораторних досліджень і не призначений для введення людям. Цифри не є інструкцією із застосування чи рекомендацією дози.',
+        side: ['Нудота, блювання, діарея, запор — найчастіші ефекти в дослідженнях.', 'Повідомляли про запалення підшлункової залози та захворювання жовчного міхура; це рідкісні, але серйозні сигнали.', 'У частини учасників зменшувався апетит; дозу підбирали поступово під наглядом лікаря.', 'Довгострокова безпека поза дослідженнями для дослідницького матеріалу не встановлена.']
+      },
+      storage: [
+        'Ліофілізований порошок зберігайте в сухому темному місці, за температури 2–8 °C, якщо інше не зазначено на коробці.',
+        'Після розведення зберігайте флакон за 2–8 °C, не заморожуйте.',
+        'Тримайте флакон вертикально, кришку — цілою до використання.'
+      ]
+    },
+    'retatrutide': {
+      name: 'Retatrutide',
+      category: 'Метаболічний пептид · потрійний агоніст GIP / GLP-1 / глюкагону',
+      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода)',
+      description: 'Ретатрутид — одна синтетична молекула, що активує три рецептори: GIP, GLP-1 і глюкагону. Це не комбінація трьох пептидів, а одна молекула з потрійною дією; саме тому його називають потрійним агоністом.',
+      molecule: [
+        ['Одна молекула, три рецептори', 'Ретатрутид активує GIP, GLP-1 і рецептор глюкагону. У дослідженнях додаткова дія на глюкагоновий рецептор пов’язана з впливом на жирову тканину та енергетичний обмін.'],
+        ['Дослідницький статус', 'Молекула перебуває в клінічній розробці; у багатьох країнах вона не зареєстрована як лікарський засіб. Наш матеріал — дослідницький, не для застосування людьми.'],
+        ['Що в упаковці', 'Один флакон ліофілізованого порошку з заявленою кількістю мг і один флакон бактеріостатичної води 2,5 мл. Номер партії та QR-код — на коробці.']
+      ],
+      doses: [
+        { mg: 10, sku: 'ret-10', price: 3990, id: 'AG-RET-010' },
+        { mg: 20, sku: 'ret-20', price: 6290, id: 'AG-RET-020' },
+        { mg: 40, sku: 'ret-40', price: 10790, id: 'AG-RET-040' }
+      ],
+      clinical: {
+        title: 'До 24,2% маси тіла за 48 тижнів',
+        intro: 'У фазі 2 дослідження ретатрутиду люди з ожирінням або надлишковою вагою без діабету отримували 1, 4, 8 або 12 мг на тиждень. Середнє зниження маси тіла за 48 тижнів залежало від дози.',
+        columns: ['Доза в дослідженні', 'Середнє зниження ваги'],
+        rows: [['1 мг', '8,7%'], ['4 мг', '17,1%'], ['8 мг', '22,8%'], ['12 мг', '24,2%']],
+        source: 'Фаза 2, NEJM 2023 · 48 тижнів · учасники з ожирінням або надлишковою вагою без діабету',
+        note: 'Це дані клінічного дослідження молекули, а не нашого матеріалу. Наш продукт — лише для лабораторних досліджень, не для введення людям. Наведені цифри не є інструкцією чи рекомендацією дози.',
+        side: ['Нудота, діарея, блювання, запор — найчастіші ефекти у фазі 2.', 'Повідомляли про підвищення частоти серцевих скорочень і зміни в жовчному міхурі.', 'Довгострокові дані та профіль безпеки поза дослідженнями ще вивчаються.', 'Для дослідницького матеріалу безпека застосування людиною не встановлена.']
+      },
+      storage: [
+        'Ліофілізований порошок зберігайте в сухому темному місці, за температури 2–8 °C, якщо інше не зазначено на коробці.',
+        'Після розведення зберігайте флакон за 2–8 °C, не заморожуйте.',
+        'Тримайте флакон вертикально, кришку — цілою до використання.'
+      ]
+    },
+    'mots-c': {
+      name: 'Mots-C',
+      category: 'Мітохондріальний пептид · 16 амінокислот',
+      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода)',
+      description: 'Mots-C — мітохондріальний пептид із 16 амінокислот, який кодується мітохондріальною ДНК. У дослідженнях на клітинах і тваринах його пов’язують із регуляцією метаболізму та чутливістю до інсуліну; великих завершених клінічних досліджень ефективності в людей немає.',
+      molecule: [
+        ['Що це', 'Mots-C — короткий пептид, що утворюється в мітохондріях і бере участь у метаболічній сигналізації. Це не гормон і не лікарський засіб.'],
+        ['Що показують дослідження', 'Доклінічні роботи описують вплив на метаболізм і стресостійкість клітин. Людські дані обмежені, тому ми не робимо заяв про зниження ваги чи терапевтичний ефект.'],
+        ['Що в упаковці', 'Один флакон ліофілізованого порошку 40 мг і один флакон бактеріостатичної води 2,5 мл. Номер партії та QR-код — на коробці.']
+      ],
+      doses: [
+        { mg: 40, sku: 'mot-40', price: 5390, id: 'AG-MOT-040' }
+      ],
+      clinical: {
+        title: 'Дослідницький статус',
+        intro: 'Для Mots-C немає завершених великих клінічних досліджень ефективності в людей. Тому на цій сторінці немає таблиці зниження ваги — ми не переносимо доклінічні результати на людей.',
+        columns: ['Що відомо', 'Статус'],
+        rows: [['Доклінічні дослідження метаболізму', 'Є, на клітинах і тваринах'], ['Клінічні дослідження ефективності', 'Немає завершених великих'], ['Зареєстрований лікарський засіб', 'Ні'], ['Дані про зниження ваги в людей', 'Не встановлені']],
+        source: 'Огляд доклінічних публікацій; клінічні дані обмежені',
+        note: 'Наш продукт продається лише для лабораторних досліджень і не призначений для введення людям. Ми не заявляємо терапевтичний ефект і не наводимо схем дозування.',
+        side: ['Людські дані про безпеку обмежені.', 'Доклінічні дослідження не замінюють клінічних.', 'Не застосовуйте матеріал для самолікування.']
+      },
+      storage: [
+        'Ліофілізований порошок зберігайте в сухому темному місці, за температури 2–8 °C, якщо інше не зазначено на коробці.',
+        'Після розведення зберігайте флакон за 2–8 °C, не заморожуйте.',
+        'Тримайте флакон вертикально, кришку — цілою до використання.'
+      ]
+    }
+  };
+
+  var params = new URLSearchParams(window.location.search);
+  var slug = params.get('p') || 'tirzepatide';
+  if (!DATA[slug]) slug = 'tirzepatide';
+  var d = DATA[slug];
+  var doseParam = parseInt(params.get('dose'), 10);
+  var active = d.doses.filter(function (x) { return x.mg === doseParam; })[0] || d.doses[0];
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function money(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₴'; }
+
+  function renderDose() {
+    document.getElementById('pName').textContent = d.name + ' ' + active.mg + ' мг';
+    document.title = d.name + ' ' + active.mg + ' мг (' + active.id + ') — AMINOGEN';
+    document.getElementById('pId').textContent = active.id;
+    document.getElementById('pPrice').textContent = money(active.price);
+    document.getElementById('pCart').href = 'shop/index.html?cart=' + active.sku + ':1';
+    document.getElementById('pGalleryCaption').textContent = d.name + ' ' + active.mg + ' мг';
+    var showBox = slug === 'tirzepatide' && active.mg === 15;
+    var gmain = document.getElementById('galleryMain');
+    var gph = document.getElementById('galleryPlaceholder');
+    var gthumbs = document.getElementById('galleryThumbs');
+    if (gmain) gmain.hidden = !showBox;
+    if (gthumbs) gthumbs.hidden = !showBox;
+    if (gph) {
+      gph.hidden = showBox;
+      var phn = document.getElementById('phName');
+      if (phn) phn.textContent = d.name + ' ' + active.mg + ' мг';
+    }
+    document.getElementById('pCaptionId').textContent = active.id;
+    var sw = document.getElementById('doseSwitch');
+    if (sw) {
+      Array.prototype.forEach.call(sw.querySelectorAll('button'), function (b) {
+        var on = Number(b.getAttribute('data-mg')) === active.mg;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    var specId = document.querySelector('[data-spec-id]');
+    if (specId) specId.textContent = active.id;
+    var specDose = document.querySelector('[data-spec-dose]');
+    if (specDose) specDose.textContent = active.mg + ' мг у флаконі';
+  }
+
+  document.getElementById('pBreadcrumb').textContent = d.name;
+  document.getElementById('pCategory').textContent = d.category;
+  document.getElementById('pSub').textContent = d.sub;
+  document.getElementById('pMolecule').innerHTML = d.molecule.map(function (m) {
+    return '<h2>' + esc(m[0]) + '</h2><p>' + esc(m[1]) + '</p>';
+  }).join('');
+  document.getElementById('pCoverage').innerHTML = d.description ? '<p>' + esc(d.description) + '</p>' : '';
+
+  var sw = document.getElementById('doseSwitch');
+  sw.innerHTML = d.doses.map(function (x) {
+    return '<button type="button" data-mg="' + x.mg + '" aria-pressed="false">' + x.mg + '</button>';
+  }).join('');
+  sw.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-mg]');
+    if (!b) return;
+    var mg = Number(b.getAttribute('data-mg'));
+    active = d.doses.filter(function (x) { return x.mg === mg; })[0] || active;
+    renderDose();
+  });
+
+  var cl = d.clinical;
+  document.getElementById('pClinicalTitle').textContent = cl.title;
+  document.getElementById('pClinicalIntro').textContent = cl.intro;
+  document.getElementById('pClinicalTable').innerHTML =
+    '<caption>' + esc(d.name) + ' · клінічні дані</caption>' +
+    '<thead><tr><th>' + esc(cl.columns[0]) + '</th><th>' + esc(cl.columns[1]) + '</th></tr></thead>' +
+    '<tbody>' + cl.rows.map(function (r) {
+      return '<tr><td class="dose-cell">' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td></tr>';
+    }).join('') + '</tbody>';
+  document.getElementById('pClinicalSource').textContent = cl.source;
+  document.getElementById('pClinicalNote').textContent = cl.note;
+  document.getElementById('pSide').innerHTML = cl.side.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+
+  document.getElementById('pSpecBody').innerHTML =
+    '<tr><th scope="row">Ідентифікатор продукту</th><td data-spec-id>' + active.id + '</td></tr>' +
+    '<tr><th scope="row">Сполука</th><td>' + esc(d.name) + '</td></tr>' +
+    '<tr><th scope="row">Дозування</th><td data-spec-dose>' + active.mg + ' мг у флаконі</td></tr>' +
+    '<tr><th scope="row">Упаковка</th><td>2 флакони: порошок + вода 2,5 мл</td></tr>' +
+    '<tr><th scope="row">Форма</th><td>Ліофілізований порошок для відновлення</td></tr>' +
+    '<tr><th scope="row">Чистота</th><td>HPLC-UV, для кожної партії (див. COA)</td></tr>' +
+    '<tr><th scope="row">Ідентичність</th><td>LC-MS, для кожної партії</td></tr>' +
+    '<tr><th scope="row">Лабораторія</th><td>Janoshik Analytical, Чехія</td></tr>' +
+    '<tr><th scope="row">Регуляторний статус</th><td>Не є лікарським засобом · лише для досліджень</td></tr>';
+
+  document.getElementById('pStorage').innerHTML = d.storage.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+
+  renderDose();
+
+  // tabs
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs .tab'));
+  function activate(tab) {
+    var id = tab.getAttribute('aria-controls');
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.tab-panel'), function (p) {
+      var on = p.id === id;
+      p.classList.toggle('is-active', on);
+      if (on) p.removeAttribute('hidden'); else p.setAttribute('hidden', '');
+    });
+  }
+  tabs.forEach(function (t) { t.addEventListener('click', function () { activate(t); }); });
+
+  // in-page links to tabs
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tab]'), function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('data-tab');
+      var tab = tabs.filter(function (t) { return t.getAttribute('aria-controls') === id; })[0];
+      if (tab) { e.preventDefault(); activate(tab); tab.focus(); }
+    });
+  });
+})();

@@ -52,7 +52,7 @@
       <span class="brand-tag">Care</span>
     </a>
 
-    <nav class="care-nav" aria-label="Programa">
+    <nav class="care-nav" id="nav" aria-label="Programa">
       <a href="#how">Cómo funciona</a>
       <a href="#pricing">Precios</a>
       <a href="../../care/results.html">Resultados</a>
@@ -63,8 +63,9 @@
 
     <div class="lang-switch" aria-label="Language"><a href="../../index.html" hreflang="uk">UA</a><a href="../../en/index.html" hreflang="en">EN</a><a href="../../de/index.html" hreflang="de">DE</a><a href="../index.html" hreflang="es" class="is-active">ES</a></div>
       <div class="header-actions">
-      <a class="btn btn-primary" href="../../care/start.html">Comprobar si es apto</a>
-    </div>
+        <a class="btn btn-primary" href="../../care/start.html"><span class="cta-long">Comprobar si es apto</span><span class="cta-short">Empezar</span></a>
+        <button class="burger" id="burger" aria-label="Menú" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+      </div>
   </div>
 </header>
 
@@ -349,5 +350,6 @@
   </div>
 </footer>
 
+<script src="../../assets/js/main.js"></script>
 </body>
 </html>

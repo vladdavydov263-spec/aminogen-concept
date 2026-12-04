@@ -10,7 +10,7 @@ body.shop { background: #fff; }
   background: var(--ink); color: #D7E2F2;
   font-size: .75rem; letter-spacing: .01em;
 }
-.promo-inner { display: flex; align-items: center; justify-content: center; gap: 26px; min-height: 38px; padding: 8px 0; flex-wrap: wrap; }
+.promo-inner { display: flex; align-items: center; justify-content: center; gap: 26px; min-height: 38px; padding: 8px 28px; flex-wrap: wrap; }
 .promo-item { display: inline-flex; align-items: center; gap: 7px; }
 .promo-item .ico { width: 14px; height: 14px; color: #7FA9E8; }
 
@@ -221,7 +221,7 @@ body.shop { background: #fff; }
   .shop-header .header-inner { height: 64px; }
   .shop-grid { grid-template-columns: 1fr; }
   .shop-steps, .shop-trust { grid-template-columns: 1fr; }
-  .promo-inner { gap: 12px; font-size: .6875rem; justify-content: flex-start; }
+  .promo-inner { gap: 12px; font-size: .6875rem; justify-content: flex-start; padding: 8px 20px; }
   .promo-item:nth-child(2), .promo-item:nth-child(3) { display: none; }
   .shop-head { flex-direction: column; align-items: flex-start; gap: 16px; }
   .shop-head h2 { font-size: 1.6rem; }
@@ -279,3 +279,35 @@ body.shop { background: #fff; }
 /* keep the footer at the bottom on short pages */
 body.shop { min-height: 100vh; display: flex; flex-direction: column; }
 body.shop main { flex: 1 0 auto; }
+
+/* ---------- December 2026: one card per substance ---------- */
+.p-card .dose-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 0; border-top: 1px solid var(--line); }
+.p-card .dose-row > span { font-size: .75rem; color: var(--muted); }
+.p-card .dose-switch button { padding: 5px 9px; }
+.p-detail { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 12px; padding-top: 11px; border-top: 1px solid var(--line); font-size: .78rem; font-weight: 550; color: var(--blue); }
+.p-detail:hover { color: var(--blue-dark); }
+.p-card .p-price small { display: block; }
+.p-card .tag { white-space: nowrap; }
+
+/* mobile header: the old layout pushed the cart off-screen */
+@media (max-width: 960px) {
+  .shop-burger { display: flex; }
+  .shop-nav.is-open {
+    display: flex; flex-direction: column; align-items: stretch; gap: 2px;
+    position: absolute; top: 72px; left: 0; right: 0;
+    background: #fff; border-bottom: 1px solid var(--line);
+    padding: 12px 20px 18px; box-shadow: var(--shadow-md); z-index: 70;
+  }
+  .shop-nav.is-open a { padding: 12px 0; font-size: .9375rem; border-bottom: 1px solid var(--line); }
+  .shop-header .lang-switch { display: none; }
+}
+@media (max-width: 640px) {
+  .shop-header .header-inner { gap: 8px; }
+  .shop-header .logo-sub { display: none; }
+  .shop-header .logo-word { font-size: 1.0625rem; }
+  .shop-header .cart-btn { width: 44px; height: 42px; padding: 0; justify-content: center; gap: 0; position: relative; }
+  .shop-header .cart-label { display: none; }
+  .shop-header .cart-count { position: absolute; top: -6px; right: -6px; min-width: 18px; height: 18px; font-size: .625rem; }
+  .shop-header .shop-burger { width: 42px; height: 42px; flex: none; }
+  .shop-nav.is-open { top: 64px; }
+}

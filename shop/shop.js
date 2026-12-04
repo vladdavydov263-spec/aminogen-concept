@@ -9,8 +9,7 @@
     'ret-10': { name: 'Retatrutide', dose: '10 mg', price: 3990, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
     'ret-20': { name: 'Retatrutide', dose: '20 mg', price: 6290, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
     'ret-40': { name: 'Retatrutide', dose: '40 mg', price: 10790, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
-    'mot-40': { name: 'Mots-C', dose: '40 mg', price: 5390, img: '../assets/img/box-front.jpg', cat: 'longevity' },
-    'bac-10': { name: 'Бактеріостатична вода', dose: '2.5 мл × 10', price: 690, img: '../assets/img/box-back.jpg', cat: 'accessory' }
+    'mot-40': { name: 'Mots-C', dose: '40 mg', price: 5390, img: '../assets/img/box-front.jpg', cat: 'longevity' }
   };
 
   /* ---------------- locale strings (cart UI) ---------------- */
@@ -23,7 +22,8 @@
       dec: 'Зменшити кількість', inc: 'Збільшити кількість', remove: 'Видалити',
       free: 'Безкоштовно', emptyCart: 'Кошик порожній',
       placing: 'Оформлюємо…', place: 'Підтвердити замовлення',
-      itemForms: [' позиція', ' позиції', ' позицій']
+      itemForms: [' позиція', ' позиції', ' позицій'],
+      perPack: 'за упаковку'
     },
     en: {
       empty: 'Your cart is empty.<br>Choose an option in the catalogue to start an order.',
@@ -32,7 +32,8 @@
       dec: 'Decrease quantity', inc: 'Increase quantity', remove: 'Remove',
       free: 'Free', emptyCart: 'Cart is empty',
       placing: 'Placing order…', place: 'Place order',
-      itemForms: [' item', ' items', ' items']
+      itemForms: [' item', ' items', ' items'],
+      perPack: 'per pack'
     },
     de: {
       empty: 'Ihr Warenkorb ist leer.<br>Wählen Sie eine Option im Katalog, um zu bestellen.',
@@ -41,7 +42,8 @@
       dec: 'Menge verringern', inc: 'Menge erhöhen', remove: 'Entfernen',
       free: 'Kostenlos', emptyCart: 'Warenkorb ist leer',
       placing: 'Bestellung wird aufgegeben…', place: 'Bestellung aufgeben',
-      itemForms: [' Position', ' Positionen', ' Positionen']
+      itemForms: [' Position', ' Positionen', ' Positionen'],
+      perPack: 'pro Packung'
     },
     es: {
       empty: 'Su carrito está vacío.<br>Elija una opción en el catálogo para empezar el pedido.',
@@ -50,16 +52,19 @@
       dec: 'Reducir cantidad', inc: 'Aumentar cantidad', remove: 'Eliminar',
       free: 'Gratis', emptyCart: 'El carrito está vacío',
       placing: 'Procesando el pedido…', place: 'Confirmar pedido',
-      itemForms: [' artículo', ' artículos', ' artículos']
+      itemForms: [' artículo', ' artículos', ' artículos'],
+      perPack: 'por paquete'
     }
   }[LANG] || null;
   if (!T) {
     T = { empty: 'Ваш кошик порожній.', emptyShort: 'Ваш кошик порожній.', meta: '10 × 3 мл · COA на партію',
           dec: 'Зменшити кількість', inc: 'Збільшити кількість', remove: 'Видалити', free: 'Безкоштовно',
           emptyCart: 'Кошик порожній', placing: 'Оформлюємо…', place: 'Підтвердити замовлення',
-          itemForms: [' позиція', ' позиції', ' позицій'] };
+          itemForms: [' позиція', ' позиції', ' позицій'],
+      perPack: 'за упаковку' };
   }
 
+  var UNIT = { uk: 'мг', en: 'mg', de: 'mg', es: 'mg' }[LANG] || 'мг';
   var FREE_SHIPPING = 5000;
   var SHIPPING = 200;
   var KEY = 'aminogen_cart_v1';
@@ -347,4 +352,34 @@
   renderDrawer();
   renderSummary();
   if (seed && Object.keys(cart).length && !document.getElementById('checkoutForm')) { openCart(); }
+
+  /* ---------------- catalog: dose switch per substance ---------------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.p-card'), function (card) {
+    var sw = card.querySelector('.dose-switch');
+    if (!sw) return;
+    sw.addEventListener('click', function (e) {
+      var btn = e.target.closest('button[data-sku]');
+      if (!btn) return;
+      Array.prototype.forEach.call(sw.querySelectorAll('button'), function (b) {
+        var on = b === btn;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      var id = btn.getAttribute('data-sku');
+      var dose = btn.getAttribute('data-dose');
+      var price = parseInt(btn.getAttribute('data-price'), 10) || 0;
+      var nameEl = card.querySelector('[data-name]');
+      if (nameEl) {
+        var base = nameEl.getAttribute('data-base') || nameEl.textContent.replace(/\s+\d+\s*(мг|mg)$/i, '');
+        nameEl.setAttribute('data-base', base);
+        nameEl.textContent = base + ' ' + dose + ' ' + UNIT;
+      }
+      var priceEl = card.querySelector('[data-price-out]');
+      if (priceEl) priceEl.innerHTML = String(price).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₴<small>' + T.perPack + '</small>';
+      var art = card.querySelector('[data-art-dose]');
+      if (art) art.textContent = dose + ' ' + UNIT;
+      var addBtn = card.querySelector('[data-add]');
+      if (addBtn) addBtn.setAttribute('data-add', id);
+    });
+  });
 })();

@@ -116,7 +116,8 @@
     <div class="wrap">
       <div class="review-grid">
 
-        <article class="review-card is-sample">
+        <article class="review-card is-sample has-photo">
+          <div class="review-photo is-empty">Фото клієнта з'явиться тут після згоди на публікацію</div>
           <div class="review-top">
             <div class="review-avatar" aria-hidden="true">A. K.</div>
             <div>
@@ -205,7 +206,10 @@
           Додайте номер замовлення й номер партії з коробки. Ми підтвердимо замовлення,
           попросимо дозвіл на публікацію й розмістимо ваш текст на цій сторінці без змін.
         </p>
-        <a class="btn btn-primary btn-lg" href="index.html#request">Надіслати відгук</a>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary btn-lg" href="https://t.me/aminogen_ua" target="_blank" rel="noopener">Надіслати в Telegram</a>
+          <a class="btn btn-ghost btn-lg" href="index.html#request">Форма запиту</a>
+        </div>
       </div>
       <div class="prose">
         <h2 style="margin-top:0">Що ми просимо</h2>
@@ -229,31 +233,36 @@
     <div class="footer-brand">
       <span class="logo-word">AMINOGEN</span>
       <p class="footer-tag">Peptide &amp; Molecular Science</p>
-      <p class="footer-small">
-        Бренд товарів для досліджень. Виробництво й аналітичне тестування виконують партнерські
-        потужності у США та Чехії.
-      </p>
+      <p class="footer-small">Американські пептиди дослідницького ґатунку. Виробництво — США, незалежний аналіз — Чехія, доставка — Україна.</p>
+      <div class="footer-contact">
+        <span>Київ, Україна · доставка по всій країні</span>
+        <a href="https://t.me/aminogen_ua" target="_blank" rel="noopener">Telegram: @aminogen_ua</a>
+        <a href="index.html#request">Запит на прайс і сертифікат</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://t.me/aminogen_ua" target="_blank" rel="noopener">Telegram-канал</a>
+        <a href="track.html">Мої замовлення</a>
+      </div>
     </div>
     <nav class="footer-col" aria-label="Каталог">
       <p class="footer-title">Каталог</p>
-      <a href="product.html">Tirzepatide</a>
-      <a href="index.html#catalog">Retatrutide</a>
-      <a href="index.html#catalog">NAD+</a>
-      <a href="index.html#catalog">Epithalon</a>
+      <a href="product.html?p=tirzepatide">Tirzepatide</a>
+      <a href="product.html?p=retatrutide">Retatrutide</a>
+      <a href="product.html?p=mots-c">Mots-C</a>
     </nav>
     <nav class="footer-col" aria-label="Компанія">
       <p class="footer-title">Компанія</p>
       <a href="about.html">Про нас</a>
+      <a href="pro.html">Для лікарів</a>
       <a href="index.html#manufacturing">Виробництво</a>
       <a href="index.html#quality">Якість</a>
       <a href="reviews.html">Відгуки клієнтів</a>
     </nav>
     <nav class="footer-col" aria-label="Документи">
-      <p class="footer-title">Документи</p>
-      <a href="index.html#quality">Сертифікат аналізу</a>
-      <a href="product.html#panel-docs">Сертифікати аналізу</a>
+      <p class="footer-title">Сертифікати й умови</p>
+      <a href="coa.html">Сертифікати аналізу</a>
       <a href="policies.html#shipping">Доставка та повернення</a>
-      <a href="policies.html#terms">Умови й конфіденційність</a>
+      <a href="policies.html#terms">Умови та конфіденційність</a>
     </nav>
   </div>
   <div class="wrap footer-ruo">
@@ -262,10 +271,9 @@
       <p>Усі продукти призначені виключно для лабораторних досліджень та аналітичних цілей. Не призначено для використання людьми або тваринами, для інʼєкцій, ковтання, діагностики, лікування чи профілактики будь-яких захворювань. Не є лікарським засобом. Продається лише кваліфікованим дослідникам.</p>
     </details>
   </div>
-
   <div class="wrap footer-bottom">
     <p>© 2026 AMINOGEN. Усі продукти — лише для лабораторних досліджень; не призначені для людей або тварин.</p>
-    <p class="footer-meta">Концепт · демонстраційні дані</p>
+    <p class="footer-meta">Відгуки публікуються лише з письмової згоди клієнта.</p>
   </div>
 </footer>
 

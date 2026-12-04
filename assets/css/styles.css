@@ -821,7 +821,7 @@ section[id], .tab-panel, .docs-copy { scroll-margin-top: 92px; }
 
 /* ---------- security strip (official site / counterfeit warning) ---------- */
 .security-strip { background: #0E1626; color: #AEBBCD; font-size: .6875rem; letter-spacing: .02em; }
-.security-strip .wrap { display: flex; align-items: center; justify-content: center; gap: 22px; min-height: 30px; padding: 6px 0; flex-wrap: wrap; text-align: center; }
+.security-strip .wrap { display: flex; align-items: center; justify-content: center; gap: 22px; min-height: 30px; padding: 6px 28px; flex-wrap: wrap; text-align: center; }
 .security-strip span { display: inline-flex; align-items: center; gap: 6px; }
 .security-strip span + span::before { content: "·"; color: #55657A; margin-right: 16px; }
 .security-strip .ico { width: 12px; height: 12px; color: #E0B44A; }
@@ -838,3 +838,141 @@ section[id], .tab-panel, .docs-copy { scroll-margin-top: 92px; }
 .float-contact:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(10, 26, 47, .28); }
 .float-contact svg { width: 18px; height: 18px; }
 @media (max-width: 640px) { .float-contact { right: 12px; bottom: 12px; height: 40px; padding: 0 13px; font-size: .75rem; } }
+
+/* ============================================================
+   AMINOGEN — правки (грудень 2026)
+   ============================================================ */
+
+/* ---------- US flag / made in USA ---------- */
+.us-flag { display: inline-flex; width: 17px; height: 11px; border-radius: 1.5px; overflow: hidden; flex: none; box-shadow: 0 0 0 1px rgba(255,255,255,.18); }
+.us-flag svg { width: 100%; height: 100%; display: block; }
+.made-in { color: #D7E2F2; }
+.made-in b { color: #fff; font-weight: 650; letter-spacing: .04em; }
+@media (max-width: 640px) {
+  .security-strip { font-size: .625rem; }
+  .security-strip .wrap { gap: 6px 12px; padding: 7px 20px; }
+  .security-strip span + span::before { display: none; }
+  .security-strip span + span::before { margin-right: 10px; }
+}
+
+/* ---------- hero: replace old cold-chain fact ---------- */
+.hero-facts strong .unit { font-size: .8125rem; font-weight: 550; letter-spacing: 0; color: var(--muted); margin-left: 2px; }
+
+/* ---------- clinical evidence band ---------- */
+.clinical { padding: 0 0 8px; }
+.clinical-inner {
+  display: grid; grid-template-columns: 1.02fr .98fr; gap: 48px; align-items: center;
+  border: 1px solid var(--line); border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, #F8FAFE, #FFFFFF 60%);
+  padding: 34px 38px; box-shadow: var(--shadow-sm);
+}
+.clinical .eyebrow { color: var(--blue); }
+.clinical h2 { font-size: clamp(1.5rem, 2.6vw, 2.15rem); letter-spacing: -.03em; margin: 8px 0 12px; }
+.clinical p { font-size: .875rem; line-height: 1.65; color: var(--muted); max-width: 56ch; }
+.clinical .fine { font-size: .75rem; color: var(--muted-2); margin-top: 12px; max-width: 60ch; }
+.clinical-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.clinical-table caption { text-align: left; font-size: .6875rem; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); padding-bottom: 10px; }
+.clinical-table th { font-size: .6875rem; font-weight: 650; letter-spacing: .06em; text-transform: uppercase; color: var(--muted-2); text-align: left; padding: 0 0 8px; border-bottom: 1px solid var(--line-strong); }
+.clinical-table th:last-child, .clinical-table td:last-child { text-align: right; }
+.clinical-table td { font-size: .9063rem; color: var(--ink); padding: 11px 0; border-bottom: 1px solid var(--line); }
+.clinical-table tr:last-child td { border-bottom: 0; }
+.clinical-table td:last-child { font-weight: 650; color: var(--ink); }
+.clinical-table .dose-cell { font-weight: 550; }
+.clinical-table .dose-cell span { font-size: .75rem; color: var(--muted); font-weight: 400; }
+.clinical-badge { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: .6875rem; color: var(--ok); font-weight: 600; }
+.clinical-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--ok); }
+@media (max-width: 960px) {
+  .clinical-inner { grid-template-columns: 1fr; gap: 24px; padding: 26px 22px; }
+}
+
+/* ---------- catalog: one card per substance + dose switch ---------- */
+.dose-switch { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--mist); }
+.dose-switch button {
+  border: 0; background: transparent; cursor: pointer; padding: 5px 10px; border-radius: 999px;
+  font-size: .75rem; font-weight: 600; color: var(--muted); transition: background .15s var(--ease), color .15s var(--ease);
+}
+.dose-switch button:hover { color: var(--ink); }
+.dose-switch button.is-active { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(10,26,47,.12); }
+.dose-switch button:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
+.product .dose-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0; border-top: 1px solid var(--line); margin-bottom: 4px; }
+.product .dose-row > span { font-size: .75rem; color: var(--muted); }
+.product-price { font-size: 1.25rem; font-weight: 650; letter-spacing: -.025em; line-height: 1.1; }
+.product-price small { display: block; font-size: .6875rem; font-weight: 400; color: var(--muted-2); letter-spacing: 0; margin-top: 3px; }
+.product-actions { display: flex; gap: 8px; margin-top: 12px; }
+.product-actions .btn { flex: 1 1 auto; height: 40px; padding: 0 12px; font-size: .8125rem; }
+.product-actions .btn-ghost { flex: 0 0 auto; }
+.product .product-art { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.product .product-art .vial { width: 38px; height: 58px; color: var(--navy); opacity: .38; }
+.product .product-art .art-dose { font-size: 1.75rem; font-weight: 650; letter-spacing: -.04em; color: var(--navy); line-height: 1; }
+.product .product-art .art-dose small { font-size: .75rem; font-weight: 500; color: var(--muted); letter-spacing: 0; margin-left: 3px; }
+@media (max-width: 960px) { .product-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .product-grid { grid-template-columns: 1fr; } }
+
+/* ---------- reviews: photo layout ---------- */
+.review-photo { width: 100%; aspect-ratio: 16 / 7; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: var(--mist); margin-bottom: 14px; }
+.review-photo img { width: 100%; height: 100%; object-fit: cover; }
+.review-photo.is-empty { display: grid; place-items: center; color: var(--muted-2); font-size: .75rem; text-align: center; padding: 16px; border-style: dashed; }
+.review-card.has-photo { padding-top: 14px; }
+
+/* ---------- contacts in footer ---------- */
+.footer-contact { display: grid; gap: 6px; margin-top: 14px; font-size: .78125rem; line-height: 1.5; color: #9FB2CA; }
+.footer-contact a { color: #D2DEEC; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(210,222,236,.35); }
+.footer-contact a:hover { color: #fff; }
+.footer-social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.footer-social a { display: inline-flex; align-items: center; gap: 6px; font-size: .75rem; color: #D2DEEC; border: 1px solid rgba(255,255,255,.16); border-radius: 999px; padding: 5px 11px; }
+.footer-social a:hover { border-color: rgba(255,255,255,.35); color: #fff; }
+
+/* ---------- generic page overflow guards ---------- */
+html, body { max-width: 100%; }
+.header-inner, .shop-header .header-inner, .care-header .header-inner { min-width: 0; }
+.logo, .brand-care { min-width: 0; }
+.logo-word { white-space: nowrap; }
+
+/* ---------- request form additions ---------- */
+.request-contact { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.request-contact .btn svg { width: 17px; height: 17px; }
+.request-contact .fine { margin: 0; }
+.form-consent { padding-top: 2px; }
+.check-line { display: flex; align-items: flex-start; gap: 10px; font-size: .78125rem; line-height: 1.55; color: var(--muted); text-transform: none; letter-spacing: 0; font-weight: 400; }
+.check-line input { width: 16px; height: 16px; margin: 2px 0 0; accent-color: var(--navy); flex: none; }
+.check-line a { text-decoration: underline; }
+.request-form .form-ok { grid-column: 1 / -1; }
+
+/* ---------- product page: dose switch in buy box ---------- */
+.product-info .dose-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); margin: 2px 0 14px; }
+.product-info .dose-row > span { font-size: .78125rem; color: var(--muted); }
+.product-info .dose-switch button { padding: 6px 13px; font-size: .8125rem; }
+.product-page .gallery-main figcaption { max-width: 100%; }
+.product-page .clinical-table { margin-top: 4px; }
+.product-page [data-tab] { cursor: pointer; }
+
+/* ---------- COA table ---------- */
+.spec-table thead th { text-align: left; font-size: .6875rem; font-weight: 650; letter-spacing: .06em; text-transform: uppercase; color: var(--muted-2); padding: 0 14px 10px 0; border-bottom: 1px solid var(--line-strong); }
+.spec-table thead th:last-child { padding-right: 0; }
+.spec-table thead + tbody tr:first-child th, .spec-table thead + tbody tr:first-child td { border-top: 0; }
+.spec-table td { vertical-align: top; }
+
+/* ---------- COA page responsive ---------- */
+.coa-grid { grid-template-columns: repeat(3, 1fr); }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-scroll .spec-table { min-width: 640px; }
+@media (max-width: 960px) { .coa-grid { grid-template-columns: 1fr; } .coa-grid .trust-item { border-right: 0; padding-left: 0; border-bottom: 1px solid var(--line); } .coa-grid .trust-item:last-child { border-bottom: 0; } }
+
+/* ---------- product gallery placeholder (no fake packaging for other doses) ---------- */
+.gallery-placeholder {
+  aspect-ratio: 1280 / 853; border: 1px dashed var(--line-strong); border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, #F7FAFE, #EDF3FB); display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 28px;
+}
+.gallery-placeholder svg { width: 54px; height: 86px; color: var(--navy); opacity: .35; }
+.gallery-placeholder strong { font-size: 1.125rem; letter-spacing: -.02em; }
+.gallery-placeholder span { font-size: .78125rem; line-height: 1.55; color: var(--muted); max-width: 36ch; }
+.gallery-main [hidden], .gallery-thumbs[hidden] { display: none !important; }
+.table-hint { display: none; }
+@media (max-width: 640px) { .table-hint { display: block; } }
+
+/* consent text is a sentence, not a field label */
+.form-row label.check-line { text-transform: none; letter-spacing: 0; font-weight: 400; font-size: .78125rem; line-height: 1.55; color: var(--muted); }
+
+/* empty review photo slot should read as a slot, not a broken image */
+.review-photo.is-empty { aspect-ratio: auto; min-height: 86px; display: flex; align-items: center; justify-content: center; font-size: .72rem; line-height: 1.45; color: var(--muted-2); background: #F7FAFE; }
