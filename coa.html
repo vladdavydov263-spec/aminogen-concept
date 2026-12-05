@@ -51,27 +51,21 @@
     <div class="wrap verify-grid">
       <div class="verify-copy">
         <p class="eyebrow eyebrow-light">Сертифікати якості</p>
-        <h2>Перевірте партію до покупки.</h2>
+        <h2>Пошук запису за номером партії.</h2>
         <p class="lede lede-light">
-          Введіть номер партії з коробки — покажемо чистоту за HPLC, ідентичність за LC-MS,
-          вміст і лабораторію, яка проводила аналіз. Сертифікат прив’язаний до партії, а не до бренду.
+          Введіть номер партії з коробки, щоб дізнатися, чи є публічний запис.
         </p>
         <p class="fine">
-          Публічні записи з’являються після випуску партії. Якщо для вашої партії запису немає,
-          напишіть — надішлемо PDF. Ми не публікуємо сертифікати інших брендів і чужі партії.
+          Підтверджені записи про партії ще не опубліковані.
         </p>
       </div>
       <div class="verify-panel">
         <form class="verify-form" id="verifyForm">
           <label for="lot">Номер партії</label>
           <div class="field-row">
-            <input id="lot" name="lot" type="text" placeholder="Наприклад, LYTR-20260102" autocomplete="off">
+            <input id="lot" name="lot" type="text" required autocomplete="off">
             <button class="btn btn-primary" type="submit">Перевірити</button>
           </div>
-          <p class="hint" id="lotHint">Зразки для демонстрації:
-            <button type="button" class="link-demo" data-lot="LYTR-20260102">LYTR-20260102</button> ·
-            <button type="button" class="link-demo" data-lot="TIR015-24A001">TIR015-24A001</button>
-          </p>
         </form>
         <div class="report" id="report" aria-live="polite"></div>
       </div>
@@ -104,37 +98,11 @@
     </div>
   </section>
 
-  <section class="section" style="padding:0 0 80px">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">Демонстраційні записи</p>
-          <h2>Як виглядає запис партії.</h2>
-        </div>
-        <p class="section-aside">Це зразки структури, а не сертифікати реальних проданих партій. Реальні записи додаються після атестації.</p>
-      </div>
-      <div class="table-scroll">
-      <table class="spec-table">
-        <thead>
-          <tr><th scope="col">Партія</th><th scope="col">Продукт</th><th scope="col">Чистота</th><th scope="col">Вміст</th><th scope="col">Лабораторія</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>LYTR-20260102</td><td>Tirzepatide 15 мг</td><td>99,905%</td><td>15,06 мг</td><td>Janoshik, CZ</td></tr>
-          <tr><td>TIR015-24A001</td><td>Tirzepatide 15 мг</td><td>99,612%</td><td>15,06 мг</td><td>Janoshik, CZ</td></tr>
-          <tr><td>RET10-25C014</td><td>Retatrutide 10 мг</td><td>99,438%</td><td>10,12 мг</td><td>Janoshik, CZ</td></tr>
-        </tbody>
-      </table>
-      </div>
-      <p class="fine table-hint">↔ Гортайте таблицю горизонтально, щоб побачити чистоту, вміст і лабораторію.</p>
-      <p class="fine" style="margin-top:12px">Зразки записів для демонстрації формату. Не є підтвердженням якості конкретної проданої партії.</p>
-    </div>
-  </section>
-
   <section class="request" style="padding:64px 0">
     <div class="wrap" style="text-align:center;max-width:720px;margin:0 auto">
-      <h2 style="margin-bottom:12px">Потрібен сертифікат для вашої партії?</h2>
-      <p class="lede" style="margin:0 auto 24px">Напишіть номер партії або номер замовлення — надішлемо PDF і відповімо на запитання про метод.</p>
-      <a class="btn btn-primary btn-lg" href="index.html#request">Запросити сертифікат</a>
+      <h2 style="margin-bottom:12px">Помітили проблему на сторінці?</h2>
+      <p class="lede" style="margin:0 auto 24px">Скористайтеся формою зворотного зв’язку.</p>
+      <a class="btn btn-primary btn-lg" href="index.html#request">Повідомити про проблему</a>
     </div>
   </section>
 </main>
@@ -166,7 +134,7 @@
     <nav class="footer-col" aria-label="Документи">
       <p class="footer-title">Сертифікати й умови</p>
       <a href="coa.html">Сертифікати аналізу</a>
-      <a href="policies.html#terms">Умови демоверсії</a>
+      <a href="policies.html#terms">Умови сайту</a>
     </nav>
   </div>
   <div class="wrap footer-ruo">

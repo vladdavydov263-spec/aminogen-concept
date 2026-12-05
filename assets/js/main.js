@@ -3,111 +3,29 @@
   'use strict';
   document.documentElement.classList.add('js');
 
-  /* ---------------- demo lot data (sample only) ---------------- */
-  var LOTS = {
-    'LYTR-20260102': {
-      product: 'Tirzepatide 15 mg',
-      id: 'AG-TIR-015',
-      purity: '99,905%',
-      content: '15,06 мг / флакон',
-      identity: 'Підтверджено (LC-MS)',
-      lab: 'Janoshik Analytical, CZ',
-      report: 'J-26-0412',
-      date: '04/2026',
-      demo: true
-    },
-    'TIR015-24A001': {
-      product: 'Tirzepatide 15 mg',
-      id: 'AG-TIR-015',
-      purity: '99,612%',
-      content: '15,06 мг / флакон',
-      identity: 'Підтверджено (LC-MS)',
-      lab: 'Janoshik Analytical, CZ',
-      report: 'J-25-1877',
-      date: '11/2025',
-      demo: true
-    },
-    'RET10-25C014': {
-      product: 'Retatrutide 10 mg',
-      id: 'AG-RET-010',
-      purity: '99,438%',
-      content: '10,12 мг / флакон',
-      identity: 'Підтверджено (LC-MS)',
-      lab: 'Janoshik Analytical, CZ',
-      report: 'J-25-2204',
-      date: '12/2025',
-      demo: true
-    }
-  };
   var LANG2 = (document.documentElement.lang || 'uk').slice(0, 2);
   var PER_PACK = { uk: 'за упаковку', en: 'per pack', de: 'pro Packung', es: 'por paquete' }[LANG2] || 'за упаковку';
   var UNIT = { uk: 'мг', en: 'mg', de: 'mg', es: 'mg' }[LANG2] || 'мг';
-  var CHEVRON = '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
-  var WARN = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4.5M12 17.2v.1"/></svg>';
-
   var form = document.getElementById('verifyForm');
   var report = document.getElementById('report');
   var lotInput = document.getElementById('lot');
 
-  function esc(s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
-      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
-    });
-  }
-
   function renderReport(raw) {
     var lot = raw.trim().toUpperCase();
-    if (!lot) { report.innerHTML = ''; return; }
-    var d = LOTS[lot];
-    var hint = document.getElementById('lotHint');
-    if (hint) { hint.style.display = d ? 'none' : ''; }
-    if (!d) {
-      report.innerHTML =
-        '<div class="report-empty">' + WARN +
-        '<p>Для партії <strong>' + esc(lot) + '</strong> публічного запису ще немає. ' +
-        'Напишіть нам — надішлемо сертифікат саме для цієї партії. ' +
-        '<a href="index.html#request" style="color:#A8C6F5">Запросити сертифікат</a>.</p></div>';
-      return;
-    }
-    report.innerHTML =
-      '<div class="report-card">' +
-        '<div class="report-head">' +
-          '<span class="report-name">' + esc(d.product) + '</span>' +
-          '<span class="report-status">' + (d.demo ? 'Зразок запису' : 'Партія перевірена') + '</span>' +
-        '</div>' +
-        '<dl class="report-rows">' +
-          '<div><dt>ID продукту</dt><dd>' + esc(d.id) + '</dd></div>' +
-          '<div><dt>Номер партії</dt><dd>' + esc(lot) + '</dd></div>' +
-          '<div><dt>Чистота (HPLC)</dt><dd>' + esc(d.purity) + '</dd></div>' +
-          '<div><dt>Вміст</dt><dd>' + esc(d.content) + '</dd></div>' +
-          '<div><dt>Ідентичність</dt><dd>' + esc(d.identity) + '</dd></div>' +
-          '<div><dt>Лабораторія</dt><dd>' + esc(d.lab) + '</dd></div>' +
-        '</dl>' +
-        '<div class="report-foot">' +
-          '<a href="index.html#request">Запросити PDF сертифіката ' + CHEVRON + '</a>' +
-          '<span>Звіт ' + esc(d.report) + ' · ' + esc(d.date) + '</span>' +
-        '</div>' +
-      '</div>';
+    report.textContent = lot ? 'Для партії ' + lot + ' публічного запису ще немає.' : '';
   }
 
-  if (form && report) {
+  if (form && report && lotInput) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       renderReport(lotInput.value);
     });
+
     var preset = new URLSearchParams(window.location.search).get('lot');
     if (preset) {
       lotInput.value = preset;
       renderReport(preset);
     }
-
-    Array.prototype.forEach.call(document.querySelectorAll('.link-demo'), function (btn) {
-      btn.addEventListener('click', function () {
-        lotInput.value = btn.getAttribute('data-lot');
-        renderReport(lotInput.value);
-        lotInput.focus();
-      });
-    });
   }
 
   /* ---------------- catalog filters ---------------- */
