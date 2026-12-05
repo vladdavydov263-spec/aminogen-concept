@@ -980,3 +980,33 @@ html, body { max-width: 100%; }
 
 /* empty review photo slot should read as a slot, not a broken image */
 .review-photo.is-empty { aspect-ratio: auto; min-height: 86px; display: flex; align-items: center; justify-content: center; font-size: .72rem; line-height: 1.45; color: var(--muted-2); background: #F7FAFE; }
+
+.hero-rotation .hero-rotation-next {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: var(--mist);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .55s ease, visibility 0s .55s;
+}
+.hero-rotation.is-next .hero-rotation-next {
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+.hero-rotation-toggle {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: .75rem;
+  cursor: pointer;
+}
