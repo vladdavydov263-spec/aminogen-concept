@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Дякуємо за заявку — AMINOGEN</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <style>
+    .confirmation {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 28px 20px;
+      background: radial-gradient(ellipse at 50% 20%, #e8f1ff, var(--mist) 70%);
+    }
+    .confirmation-card {
+      display: grid;
+      justify-items: center;
+      gap: 20px;
+      width: min(100%, 620px);
+      padding: clamp(24px, 7vw, 56px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fff;
+      text-align: center;
+    }
+    .confirmation-card .logo { margin-bottom: 6px; }
+    .confirmation-card .logo-arc { width: 96px; }
+    .confirmation-card h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); }
+    .confirmation-card p { margin: 0; max-width: 37ch; color: var(--muted); }
+    .confirmation-icon {
+      display: grid;
+      place-items: center;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: #e7f6ef;
+      color: #176444;
+    }
+    .confirmation-icon .ico { width: 30px; height: 30px; }
+  </style>
+</head>
+<body>
+  <main class="confirmation">
+    <article class="confirmation-card" aria-labelledby="confirmation-title">
+      <a class="logo" href="/" aria-label="AMINOGEN — на головну">
+        <svg class="logo-arc" viewBox="0 0 120 16" aria-hidden="true">
+          <path d="M4 14C17 3 103 3 116 14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-word">AMINOGEN</span>
+      </a>
+      <span class="confirmation-icon" aria-hidden="true">
+        <svg class="ico" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>
+      </span>
+      <h1 id="confirmation-title">Дякуємо за заявку</h1>
+      <p>Команда AMINOGEN зв’яжеться з вами за вказаним контактом.</p>
+      <a class="btn btn-primary" href="/">Повернутися на головну</a>
+    </article>
+  </main>
+</body>
+</html>
