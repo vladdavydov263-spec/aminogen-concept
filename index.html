@@ -575,13 +575,25 @@
             Написати в Telegram
           </a>
       </div>
-      <iframe
-        title="Залишити заявку AMINOGEN"
-        src="https://docs.google.com/forms/d/e/1FAIpQLSeRGgWIqOnCi6lwtM6f0FFQZMH7HPNpn67jtoYA1NO-ePuBQw/viewform?embedded=true&amp;hl=uk"
-        style="display: block; width: 100%; border: 0;"
-        height="710"
-        loading="lazy"
-        referrerpolicy="no-referrer"></iframe>
+      <form class="request-form" method="post" action="https://docs.google.com/forms/d/e/1FAIpQLSeRGgWIqOnCi6lwtM6f0FFQZMH7HPNpn67jtoYA1NO-ePuBQw/formResponse" aria-labelledby="inquiry-title">
+        <h2 class="form-row-full" id="inquiry-title">Залишити заявку</h2>
+        <div class="form-row">
+          <label for="inquiry-name">Ваше ім’я</label>
+          <input id="inquiry-name" name="entry.321801762" type="text" autocomplete="given-name" maxlength="100" required>
+        </div>
+        <div class="form-row">
+          <label for="inquiry-contact">Телефон, email або Telegram</label>
+          <input id="inquiry-contact" name="entry.955446065" type="text" maxlength="150" required>
+        </div>
+        <div class="form-row form-row-full">
+          <label for="inquiry-message">Повідомлення (необов’язково)</label>
+          <textarea id="inquiry-message" name="entry.651765568" rows="3" maxlength="1000"></textarea>
+        </div>
+        <div class="form-foot form-row-full">
+          <button class="btn btn-primary" type="submit">Надіслати заявку</button>
+          <a class="fine" href="policies.html#privacy">Як ми обробляємо дані</a>
+        </div>
+      </form>
     </div>
   </section>
 
