@@ -45,7 +45,14 @@
       ],
       doses: [
         { mg: 10, sku: 'ret-10', price: 3990, id: 'AG-RET-010' },
-        { mg: 20, sku: 'ret-20', price: 6290, id: 'AG-RET-020' },
+        {
+          mg: 20, sku: 'ret-20', price: 6290, id: 'AG-RET-020',
+          report: {
+            url: 'assets/docs/retatrutide-20-report-141.pdf',
+            lab: 'PepTegrity',
+            details: 'Звіт № 141 · партія № 77042.'
+          }
+        },
         { mg: 40, sku: 'ret-40', price: 10790, id: 'AG-RET-040' }
       ],
       clinical: {
@@ -74,7 +81,14 @@
         ['Що в упаковці', 'Один флакон ліофілізованого порошку 40 мг і один флакон бактеріостатичної води 2,5 мл. Номер партії та QR-код — на коробці.']
       ],
       doses: [
-        { mg: 40, sku: 'mot-40', price: 5390, id: 'AG-MOT-040' }
+        {
+          mg: 40, sku: 'mot-40', price: 5390, id: 'AG-MOT-040',
+          report: {
+            url: 'assets/docs/mots-c-40-f5b5xl4x.pdf',
+            lab: 'Verifi Labs',
+            details: 'Звіт F5B5XL4X · зразок PNYA. Номер партії у звіті не зазначено.'
+          }
+        }
       ],
       clinical: {
         title: 'Дослідницький статус',
@@ -134,6 +148,23 @@
     if (specId) specId.textContent = active.id;
     var specDose = document.querySelector('[data-spec-dose]');
     if (specDose) specDose.textContent = active.mg + ' мг у флаконі';
+
+    var report = active.report;
+    var reportPanel = document.getElementById('pReport');
+    reportPanel.hidden = !report;
+    document.getElementById('pNoReport').hidden = Boolean(report);
+    if (report) {
+      document.getElementById('pReportTitle').textContent = d.name + ' ' + active.mg + ' мг · ' + report.lab;
+      document.getElementById('pReportDetails').textContent = report.details;
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('[data-report-link]'), function (link) {
+      if (report) link.href = report.url;
+      else link.removeAttribute('href');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-report-lab]'), function (label) {
+      label.textContent = report ? report.lab : 'Див. звіт';
+    });
+    document.getElementById('pQuickReport').hidden = !report;
   }
 
   document.getElementById('pBreadcrumb').textContent = d.name;
@@ -177,7 +208,7 @@
     '<tr><th scope="row">Форма</th><td>Ліофілізований порошок для відновлення</td></tr>' +
     '<tr><th scope="row">Чистота</th><td>HPLC-UV, для кожної партії (див. COA)</td></tr>' +
     '<tr><th scope="row">Ідентичність</th><td>LC-MS, для кожної партії</td></tr>' +
-    '<tr><th scope="row">Лабораторія</th><td>Janoshik Analytical, Чехія</td></tr>' +
+    '<tr><th scope="row">Лабораторія</th><td data-report-lab>Див. звіт</td></tr>' +
     '<tr><th scope="row">Регуляторний статус</th><td>Не є лікарським засобом · лише для досліджень</td></tr>';
 
   document.getElementById('pStorage').innerHTML = d.storage.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');

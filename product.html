@@ -137,11 +137,14 @@
             </ul>
           </div>
 
+          <p id="pQuickReport" hidden>
+            <a class="link-arrow" data-report-link target="_blank" rel="noopener">Переглянути звіт аналізу (PDF)</a>
+          </p>
           <dl class="key-list">
             <div><dt>В упаковці</dt><dd>2 флакони</dd></div>
             <div><dt>Форма</dt><dd>Ліофілізат</dd></div>
             <div><dt>Чистота</dt><dd>HPLC, для кожної партії</dd></div>
-            <div><dt>Лабораторія</dt><dd>Janoshik, CZ</dd></div>
+            <div><dt>Лабораторія</dt><dd data-report-lab>Див. звіт</dd></div>
             <div><dt>Зберігання</dt><dd>2–8 °C до відновлення</dd></div>
           </dl>
         </div>
@@ -203,16 +206,19 @@
       </div>
 
       <div class="tab-panel" id="panel-docs" role="tabpanel" hidden>
-        <div class="doc-card">
-          <div class="doc-card-main">
-            <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5M9 8h4"/></svg>
-            <div>
-              <h3>Сертифікат аналізу — онлайн</h3>
-              <p>Чистота HPLC-UV, ідентичність LC-MS і вміст для конкретної партії. Сертифікат відкривається за QR-кодом на коробці або за номером партії — паперові копії в посилку не вкладаємо.</p>
+        <div id="pReport" hidden>
+          <div class="doc-card">
+            <div class="doc-card-main">
+              <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5M9 8h4"/></svg>
+              <div>
+                <h3 id="pReportTitle"></h3>
+                <p id="pReportDetails"></p>
+              </div>
             </div>
+            <a class="btn btn-primary" data-report-link target="_blank" rel="noopener">Переглянути звіт аналізу (PDF)</a>
           </div>
-          <a class="btn btn-primary" href="coa.html">Відкрити сертифікати</a>
         </div>
+        <p id="pNoReport">Для цього варіанта PDF-звіт ще не опубліковано.</p>
         <div class="doc-card">
           <div class="doc-card-main">
             <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
@@ -333,6 +339,6 @@
 </footer>
 
 <script src="assets/js/main.js"></script>
-<script src="assets/js/product.js"></script>
+<script src="assets/js/product.js?v=2"></script>
 </body>
 </html>
