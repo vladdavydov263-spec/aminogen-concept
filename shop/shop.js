@@ -5,10 +5,8 @@
   var PRODUCTS = {
     'tir-15': { name: 'Tirzepatide', dose: '15 mg', price: 3590, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
     'tir-20': { name: 'Tirzepatide', dose: '20 mg', price: 4490, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
-    'tir-40': { name: 'Tirzepatide', dose: '40 mg', price: 7190, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
     'ret-10': { name: 'Retatrutide', dose: '10 mg', price: 3990, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
     'ret-20': { name: 'Retatrutide', dose: '20 mg', price: 6290, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
-    'ret-40': { name: 'Retatrutide', dose: '40 mg', price: 10790, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
     'mot-40': { name: 'Mots-C', dose: '40 mg', price: 5390, img: '../assets/img/box-front.jpg', cat: 'longevity' }
   };
 
@@ -70,6 +68,12 @@
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {}
   }
+
+  var unavailable = Object.keys(cart).filter(function (id) {
+    return !Object.prototype.hasOwnProperty.call(PRODUCTS, id);
+  });
+  unavailable.forEach(function (id) { delete cart[id]; });
+  if (unavailable.length) save();
 
   /* ---------------- deep link: /shop/?cart=tir-15:2,ret-20:1 ---------------- */
   var params = new URLSearchParams(window.location.search);

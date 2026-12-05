@@ -16,7 +16,6 @@
       doses: [
         { mg: 15, sku: 'tir-15', price: 3590, id: 'AG-TIR-015' },
         { mg: 20, sku: 'tir-20', price: 4490, id: 'AG-TIR-020' },
-        { mg: 40, sku: 'tir-40', price: 7190, id: 'AG-TIR-040' }
       ],
       clinical: {
         title: 'SURMOUNT‑1: оцінка ефективності за 72 тижні',
@@ -53,7 +52,6 @@
             details: 'Звіт № 141 · партія № 77042.'
           }
         },
-        { mg: 40, sku: 'ret-40', price: 10790, id: 'AG-RET-040' }
       ],
       clinical: {
         title: 'До 24,2% маси тіла за 48 тижнів',

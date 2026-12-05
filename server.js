@@ -42,10 +42,8 @@ const TG_CHAT = process.env.TELEGRAM_CHAT_ID || '';
 const PRODUCTS = {
   'tir-15': { name: 'Tirzepatide', dose: '15 mg', price: 3590 },
   'tir-20': { name: 'Tirzepatide', dose: '20 mg', price: 4490 },
-  'tir-40': { name: 'Tirzepatide', dose: '40 mg', price: 7190 },
   'ret-10': { name: 'Retatrutide', dose: '10 mg', price: 3990 },
   'ret-20': { name: 'Retatrutide', dose: '20 mg', price: 6290 },
-  'ret-40': { name: 'Retatrutide', dose: '40 mg', price: 10790 },
   'mot-40': { name: 'Mots-C', dose: '40 mg', price: 5390 }
 };
 const FREE_SHIPPING = 5000;
