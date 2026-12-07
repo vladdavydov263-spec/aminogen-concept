@@ -143,8 +143,10 @@
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
       var price = parseInt(btn.getAttribute('data-price'), 10) || 0;
+      var oldPrice = parseInt(btn.getAttribute('data-old-price'), 10) || 0;
+      var fmt = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₴'; };
       var priceEl = card.querySelector('[data-price-out]');
-      if (priceEl) priceEl.innerHTML = String(price).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₴<small>' + PER_PACK + '</small>';
+      if (priceEl) priceEl.innerHTML = (oldPrice ? '<span class="price-old">' + fmt(oldPrice) + '</span>' : '') + '<span class="price-new">' + fmt(price) + '</span><small>' + PER_PACK + '</small>';
       var idEl = card.querySelector('[data-id]');
       if (idEl) idEl.textContent = btn.getAttribute('data-id') || idEl.textContent;
       var art = card.querySelector('[data-art-dose]');

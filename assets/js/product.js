@@ -14,8 +14,8 @@
         ['Що в упаковці', 'Один флакон ліофілізованого порошку з заявленою кількістю мг і один флакон бактеріостатичної води 2,5 мл для розведення. Номер партії та QR-код — на коробці.']
       ],
       doses: [
-        { mg: 15, sku: 'tir-15', price: 3590, id: 'AG-TIR-015' },
-        { mg: 20, sku: 'tir-20', price: 4490, id: 'AG-TIR-020' },
+        { mg: 15, label: '15 мг', sku: 'tir-15', price: 5799, oldPrice: 7732, id: 'AG-TIR-015' },
+        { mg: 10, label: '10 мг', sku: 'tir-10', price: 3999, oldPrice: 5332, id: 'AG-TIR-010' }
       ],
       clinical: {
         title: 'SURMOUNT‑1: оцінка ефективності за 72 тижні',
@@ -43,15 +43,14 @@
         ['Що в упаковці', 'Один флакон ліофілізованого порошку з заявленою кількістю мг і один флакон бактеріостатичної води 2,5 мл. Номер партії та QR-код — на коробці.']
       ],
       doses: [
-        { mg: 10, sku: 'ret-10', price: 3990, id: 'AG-RET-010' },
         {
-          mg: 20, sku: 'ret-20', price: 6290, id: 'AG-RET-020',
+          mg: 20, label: '20 мг', sku: 'ret-20', price: 5799, oldPrice: 7732, id: 'AG-RET-020',
           report: {
             url: 'assets/docs/retatrutide-20-report-141.pdf',
             lab: 'PepTegrity',
             details: 'Звіт № 141 · партія № 77042.'
           }
-        },
+        }
       ],
       clinical: {
         title: 'До 24,2% маси тіла за 48 тижнів',
@@ -80,7 +79,7 @@
       ],
       doses: [
         {
-          mg: 40, sku: 'mot-40', price: 5390, id: 'AG-MOT-040',
+          mg: 40, label: '40 мг', sku: 'mot-40', price: 6299, oldPrice: 8399, id: 'AG-MOT-040',
           report: {
             url: 'assets/docs/mots-c-40-f5b5xl4x.pdf',
             lab: 'Verifi Labs',
@@ -93,6 +92,34 @@
         intro: 'Для Mots-C немає завершених великих клінічних досліджень ефективності в людей. Тому на цій сторінці немає таблиці зниження ваги — ми не переносимо доклінічні результати на людей.',
         columns: ['Що відомо', 'Статус'],
         rows: [['Доклінічні дослідження метаболізму', 'Є, на клітинах і тваринах'], ['Клінічні дослідження ефективності', 'Немає завершених великих'], ['Зареєстрований лікарський засіб', 'Ні'], ['Дані про зниження ваги в людей', 'Не встановлені']],
+        source: 'Огляд доклінічних публікацій; клінічні дані обмежені',
+        note: 'Наш продукт продається лише для лабораторних досліджень і не призначений для введення людям. Ми не заявляємо терапевтичний ефект і не наводимо схем дозування.',
+        side: ['Людські дані про безпеку обмежені.', 'Доклінічні дослідження не замінюють клінічних.', 'Не застосовуйте матеріал для самолікування.']
+      },
+      storage: [
+        'Ліофілізований порошок зберігайте в сухому темному місці, за температури 2–8 °C, якщо інше не зазначено на коробці.',
+        'Після розведення зберігайте флакон за 2–8 °C, не заморожуйте.',
+        'Тримайте флакон вертикально, кришку — цілою до використання.'
+      ]
+    },
+    'bpc-tb': {
+      name: 'BPC-157 + TB-500',
+      category: 'Пептидний комплекс · BPC-157 + TB-500',
+      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода)',
+      description: 'BPC-157 — синтетичний пептид із 15 амінокислот; TB-500 — фрагмент тимозину бета-4. У дослідженнях на тваринах комплекс вивчали в контексті відновлення тканин; великих завершених клінічних досліджень ефективності в людей немає.',
+      molecule: [
+        ['Дві молекули в одному комплексі', 'BPC-157 (15 амінокислот) і TB-500 — різні пептиди; у цій позиції вони по 15 мг. Це не одна молекула, а дослідницький комплекс.'],
+        ['Дослідницький статус', 'Доклінічні роботи описують вплив на відновлення тканин у тварин. Людські дані обмежені; ми не заявляємо терапевтичний ефект.'],
+        ['Що в упаковці', 'Два флакони: ліофілізований комплекс 15+15 мг і бактеріостатична вода 2,5 мл. Номер партії та QR-код — на коробці.']
+      ],
+      doses: [
+        { mg: 15, label: '15+15 мг', sku: 'bpc-tb-15', price: 6299, oldPrice: 8399, id: 'AG-BPC-TB-1515' }
+      ],
+      clinical: {
+        title: 'Дослідницький статус',
+        intro: 'Для комплексу BPC-157 + TB-500 немає завершених великих клінічних досліджень ефективності в людей. Доклінічні дані не переносимо на людей.',
+        columns: ['Що відомо', 'Статус'],
+        rows: [['Доклінічні дослідження відновлення тканин', 'Є, на тваринах'], ['Клінічні дослідження ефективності', 'Немає завершених великих'], ['Зареєстрований лікарський засіб', 'Ні'], ['Дані про ефект у людей', 'Не встановлені']],
         source: 'Огляд доклінічних публікацій; клінічні дані обмежені',
         note: 'Наш продукт продається лише для лабораторних досліджень і не призначений для введення людям. Ми не заявляємо терапевтичний ефект і не наводимо схем дозування.',
         side: ['Людські дані про безпеку обмежені.', 'Доклінічні дослідження не замінюють клінічних.', 'Не застосовуйте матеріал для самолікування.']
@@ -116,12 +143,13 @@
   function money(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₴'; }
 
   function renderDose() {
-    document.getElementById('pName').textContent = d.name + ' ' + active.mg + ' мг';
-    document.title = d.name + ' ' + active.mg + ' мг (' + active.id + ') — AMINOGEN';
+    var label = active.label || (active.mg + ' мг');
+    document.getElementById('pName').textContent = d.name + ' ' + label;
+    document.title = d.name + ' ' + label + ' (' + active.id + ') — AMINOGEN';
     document.getElementById('pId').textContent = active.id;
-    document.getElementById('pPrice').textContent = money(active.price);
+    document.getElementById('pPrice').innerHTML = (active.oldPrice ? '<span class="price-old">' + money(active.oldPrice) + '</span>' : '') + '<span class="price-new">' + money(active.price) + '</span>';
     document.getElementById('pCart').href = 'shop/index.html?cart=' + active.sku + ':1';
-    document.getElementById('pGalleryCaption').textContent = d.name + ' ' + active.mg + ' мг';
+    document.getElementById('pGalleryCaption').textContent = d.name + ' ' + label;
     var showBox = slug === 'tirzepatide' && active.mg === 15;
     var gmain = document.getElementById('galleryMain');
     var gph = document.getElementById('galleryPlaceholder');
@@ -131,7 +159,7 @@
     if (gph) {
       gph.hidden = showBox;
       var phn = document.getElementById('phName');
-      if (phn) phn.textContent = d.name + ' ' + active.mg + ' мг';
+      if (phn) phn.textContent = d.name + ' ' + label;
     }
     document.getElementById('pCaptionId').textContent = active.id;
     var sw = document.getElementById('doseSwitch');
@@ -145,14 +173,14 @@
     var specId = document.querySelector('[data-spec-id]');
     if (specId) specId.textContent = active.id;
     var specDose = document.querySelector('[data-spec-dose]');
-    if (specDose) specDose.textContent = active.mg + ' мг у флаконі';
+    if (specDose) specDose.textContent = label + ' у флаконі';
 
     var report = active.report;
     var reportPanel = document.getElementById('pReport');
     reportPanel.hidden = !report;
     document.getElementById('pNoReport').hidden = Boolean(report);
     if (report) {
-      document.getElementById('pReportTitle').textContent = d.name + ' ' + active.mg + ' мг · ' + report.lab;
+      document.getElementById('pReportTitle').textContent = d.name + ' ' + label + ' · ' + report.lab;
       document.getElementById('pReportDetails').textContent = report.details;
     }
     Array.prototype.forEach.call(document.querySelectorAll('[data-report-link]'), function (link) {
@@ -175,7 +203,8 @@
 
   var sw = document.getElementById('doseSwitch');
   sw.innerHTML = d.doses.map(function (x) {
-    return '<button type="button" data-mg="' + x.mg + '" aria-pressed="false">' + x.mg + '</button>';
+    var short = (x.label || (x.mg + ' мг')).replace(' мг', '');
+    return '<button type="button" data-mg="' + x.mg + '" aria-pressed="false">' + short + '</button>';
   }).join('');
   sw.addEventListener('click', function (e) {
     var b = e.target.closest('button[data-mg]');
@@ -201,7 +230,7 @@
   document.getElementById('pSpecBody').innerHTML =
     '<tr><th scope="row">Ідентифікатор продукту</th><td data-spec-id>' + active.id + '</td></tr>' +
     '<tr><th scope="row">Сполука</th><td>' + esc(d.name) + '</td></tr>' +
-    '<tr><th scope="row">Дозування</th><td data-spec-dose>' + active.mg + ' мг у флаконі</td></tr>' +
+    '<tr><th scope="row">Дозування</th><td data-spec-dose>' + (active.label || (active.mg + ' мг')) + ' у флаконі</td></tr>' +
     '<tr><th scope="row">Упаковка</th><td>2 флакони: порошок + вода 2,5 мл</td></tr>' +
     '<tr><th scope="row">Форма</th><td>Ліофілізований порошок для відновлення</td></tr>' +
     '<tr><th scope="row">Чистота</th><td>HPLC-UV, для кожної партії (див. COA)</td></tr>' +

@@ -1010,3 +1010,23 @@ html, body { max-width: 100%; }
   font-size: .75rem;
   cursor: pointer;
 }
+
+/* ---------- December 2026 sale prices + four-card catalog ---------- */
+.price-old { text-decoration: line-through; text-decoration-thickness: 1px; color: var(--muted-2); font-weight: 500; margin-right: 7px; }
+.price-new { color: var(--blue-dark); font-weight: 700; }
+.product-price .price-old, .p-price .price-old { font-size: .8em; }
+.product-price .price-new, .p-price .price-new { font-size: 1em; }
+.buy-price .price-old { font-size: .52em; display: block; margin: 0 0 2px; font-weight: 550; }
+.buy-price .price-new { display: block; }
+.tag-sale { color: #B42318; background: #FDECEC; }
+.art-dose-sm { font-size: 1.25rem !important; letter-spacing: -.03em; }
+.product-grid { grid-template-columns: repeat(4, 1fr); }
+@media (min-width: 961px) and (max-width: 1100px) { .product-grid { grid-template-columns: repeat(2, 1fr); } }
+
+/* keep header within viewport on 1024/1200 tablets (long ES/DE CTAs) */
+@media (max-width: 1279px) {
+  .header-actions .btn.hide-sm { display: none; }
+}
+
+/* uniform catalog media for the 4-card sale grid */
+.product figure img { aspect-ratio: 3 / 2; object-fit: cover; object-position: center; }

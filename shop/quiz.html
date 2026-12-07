@@ -75,7 +75,11 @@
           <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
         <button class="quiz-option" type="button" data-key="area" data-value="longevity">
-          <span><strong>Довголіття / клітинні дослідження</strong><span>Коферменти й тетрапептиди</span></span>
+          <span><strong>Довголіття / клітинні дослідження</strong><span>Мітохондріальні пептиди</span></span>
+          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </button>
+        <button class="quiz-option" type="button" data-key="area" data-value="recovery">
+          <span><strong>Відновлення тканин</strong><span>BPC-157 + TB-500</span></span>
           <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
       </div>
@@ -175,17 +179,21 @@
   var COMPOUNDS = {
     metabolic: [
       { id: 'tir', name: 'Tirzepatide', sub: 'Подвійний агоніст рецепторів GIP / GLP-1', doses: [
-        { id: 'tir-15', label: '15 мг', price: 3590 },
-        { id: 'tir-20', label: '20 мг', price: 4490 }
+        { id: 'tir-10', label: '10 мг', price: 3999, oldPrice: 5332 },
+        { id: 'tir-15', label: '15 мг', price: 5799, oldPrice: 7732 }
       ]},
       { id: 'ret', name: 'Retatrutide', sub: 'Потрійний агоніст рецепторів GIP / GLP-1 / глюкагону', doses: [
-        { id: 'ret-10', label: '10 мг', price: 3990 },
-        { id: 'ret-20', label: '20 мг', price: 6290 }
+        { id: 'ret-20', label: '20 мг', price: 5799, oldPrice: 7732 }
       ]}
     ],
     longevity: [
       { id: 'mot', name: 'Mots-C', sub: 'Мітохондріальний пептид (16 амінокислот)', doses: [
-        { id: 'mot-40', label: '40 мг', price: 5390 }
+        { id: 'mot-40', label: '40 мг', price: 6299, oldPrice: 8399 }
+      ]}
+    ],
+    recovery: [
+      { id: 'bpc', name: 'BPC-157 + TB-500', sub: 'Пептидний комплекс для досліджень відновлення', doses: [
+        { id: 'bpc-tb-15', label: '15+15 мг', price: 6299, oldPrice: 8399 }
       ]}
     ]
   };
@@ -224,7 +232,7 @@
     var host = document.getElementById('doseOptions');
     host.innerHTML = comp.doses.map(function (d) {
       return '<button class="quiz-option" type="button" data-key="dose" data-value="' + d.id + '">' +
-        '<span><strong>' + comp.name + ' ' + d.label + '</strong><span>' + fmt(d.price) + ' за упаковку (2 флакони)</span></span>' +
+        '<span><strong>' + comp.name + ' ' + d.label + '</strong><span><s>' + fmt(d.oldPrice) + '</s> ' + fmt(d.price) + ' за упаковку (2 флакони)</span></span>' +
         '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>';
     }).join('');
   }
@@ -255,15 +263,15 @@
       priceEl.textContent = 'Ціна за запитом';
       noteEl.textContent = 'Від 10 флаконів однієї позиції — оптові рівні, власна торгова марка та розподіл партій підтверджуються для кожного замовлення.';
     } else {
-      priceEl.innerHTML = fmt(total) + '<small>' + units + ' × 2 флакони · ' + fmt(dose.price) + ' за упаковку</small>';
+      priceEl.innerHTML = (dose.oldPrice ? '<span class="price-old">' + fmt(dose.oldPrice * units) + '</span>' : '') + '<span class="price-new">' + fmt(total) + '</span><small>' + units + ' × 2 флакони · ' + fmt(dose.price) + ' за упаковку</small>';
       noteEl.textContent = total >= 5000 ? 'Для цього замовлення діє безкоштовна доставка.' : 'Доставка 200 ₴ — безкоштовно від 5 000 ₴.';
     }
 
     document.getElementById('resSummary').innerHTML =
-      '<div><dt>Напрям досліджень</dt><dd>' + (state.area === 'metabolic' ? 'Метаболізм' : 'Довголіття') + '</dd></div>' +
+      '<div><dt>Напрям досліджень</dt><dd>' + ({ metabolic: 'Метаболізм', longevity: 'Довголіття', recovery: 'Відновлення' }[state.area] || 'Дослідження') + '</dd></div>' +
       '<div><dt>Сполука</dt><dd>' + comp.name + '</dd></div>' +
       '<div><dt>Варіант</dt><dd>' + dose.label + ' · 2 флакони</dd></div>' +
-      '<div><dt>Кількість</dt><dd>' + (qty === 'wholesale' ? '10+ коробок' : units + (units === 1 ? ' коробка' : ' коробок')) + '</dd></div>';
+      '<div><dt>Кількість</dt><dd>' + (qty === 'wholesale' ? '10+ упаковок' : units + (units === 1 ? ' упаковка' : ' упаковок')) + '</dd></div>';
 
     var actions = document.getElementById('resActions');
     if (qty === 'wholesale') {
@@ -273,7 +281,7 @@
     } else {
       actions.innerHTML =
         '<a class="btn btn-primary btn-lg" href="index.html?cart=' + dose.id + ':' + units + '">Додати в кошик</a>' +
-        '<a class="btn btn-ghost btn-lg" href="index.html#catalog">Переглянути всі девʼять</a>';
+        '<a class="btn btn-ghost btn-lg" href="index.html#catalog">Усі позиції</a>';
     }
   }
 
