@@ -3,11 +3,11 @@
   'use strict';
 
   var PRODUCTS = {
-    'tir-10': { name: 'Tirzepatide', dose: '10 mg', price: 3999, oldPrice: 5332, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
-    'tir-15': { name: 'Tirzepatide', dose: '15 mg', price: 5799, oldPrice: 7732, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
-    'ret-20': { name: 'Retatrutide', dose: '20 mg', price: 5799, oldPrice: 7732, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
-    'mot-40': { name: 'Mots-C', dose: '40 mg', price: 6299, oldPrice: 8399, img: '../assets/img/box-front.jpg', cat: 'longevity' },
-    'bpc-tb-15': { name: 'BPC-157 + TB-500', dose: '15+15 mg', price: 6299, oldPrice: 8399, img: '../assets/img/box-front.jpg', cat: 'recovery' }
+    'tir-10': { name: 'Tirzepatide', dose: '10 mg', price: 89, oldPrice: 112, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
+    'tir-15': { name: 'Tirzepatide', dose: '15 mg', price: 125, oldPrice: 157, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
+    'ret-20': { name: 'Retatrutide', dose: '20 mg', price: 129, oldPrice: 162, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
+    'mot-40': { name: 'Mots-C', dose: '40 mg', price: 139, oldPrice: 173, img: '../assets/img/box-front.jpg', cat: 'longevity' },
+    'bpc-tb-15': { name: 'BPC-157 + TB-500', dose: '15+15 mg', price: 129, oldPrice: 161, img: '../assets/img/box-front.jpg', cat: 'recovery' }
   };
 
   /* ---------------- locale strings (cart UI) ---------------- */
@@ -58,8 +58,8 @@
   }
 
   var UNIT = { uk: 'мг', en: 'mg', de: 'mg', es: 'mg' }[LANG] || 'мг';
-  var FREE_SHIPPING = 5000;
-  var SHIPPING = 200;
+  var FREE_SHIPPING = 150;
+  var SHIPPING = 10;
   var KEY = 'aminogen_cart_v1';
 
   var cart = {};
@@ -100,7 +100,7 @@
   }
 
   function money(n) {
-    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₴';
+    return '$' + String(n);
   }
 
   function count() {
@@ -304,7 +304,7 @@
         nameEl.setAttribute('data-base', base);
         nameEl.textContent = base + ' ' + dose + ' ' + UNIT;
       }
-      var fmt = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₴'; };
+      var fmt = function (n) { return '$' + String(n); };
       var priceEl = card.querySelector('[data-price-out]');
       if (priceEl) priceEl.innerHTML = (oldPrice ? '<span class="price-old">' + fmt(oldPrice) + '</span>' : '') + '<span class="price-new">' + fmt(price) + '</span><small>' + T.perPack + '</small>';
       var art = card.querySelector('[data-art-dose]');

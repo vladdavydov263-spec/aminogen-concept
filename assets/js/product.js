@@ -14,8 +14,8 @@
         ['Що в упаковці', 'Один флакон ліофілізованого порошку з заявленою кількістю мг і один флакон бактеріостатичної води 2,5 мл для розведення. Номер партії та QR-код — на коробці.']
       ],
       doses: [
-        { mg: 15, label: '15 мг', sku: 'tir-15', price: 5799, oldPrice: 7732, id: 'AG-TIR-015' },
-        { mg: 10, label: '10 мг', sku: 'tir-10', price: 3999, oldPrice: 5332, id: 'AG-TIR-010' }
+        { mg: 15, label: '15 мг', sku: 'tir-15', price: 125, oldPrice: 157, id: 'AG-TIR-015' },
+        { mg: 10, label: '10 мг', sku: 'tir-10', price: 89, oldPrice: 112, id: 'AG-TIR-010' }
       ],
       clinical: {
         title: 'SURMOUNT‑1: оцінка ефективності за 72 тижні',
@@ -44,7 +44,7 @@
       ],
       doses: [
         {
-          mg: 20, label: '20 мг', sku: 'ret-20', price: 5799, oldPrice: 7732, id: 'AG-RET-020',
+          mg: 20, label: '20 мг', sku: 'ret-20', price: 129, oldPrice: 162, id: 'AG-RET-020',
           report: {
             url: 'assets/docs/retatrutide-20-report-141.pdf',
             lab: 'PepTegrity',
@@ -79,7 +79,7 @@
       ],
       doses: [
         {
-          mg: 40, label: '40 мг', sku: 'mot-40', price: 6299, oldPrice: 8399, id: 'AG-MOT-040',
+          mg: 40, label: '40 мг', sku: 'mot-40', price: 139, oldPrice: 173, id: 'AG-MOT-040',
           report: {
             url: 'assets/docs/mots-c-40-f5b5xl4x.pdf',
             lab: 'Verifi Labs',
@@ -113,7 +113,7 @@
         ['Що в упаковці', 'Два флакони: ліофілізований комплекс 15+15 мг і бактеріостатична вода 2,5 мл. Номер партії та QR-код — на коробці.']
       ],
       doses: [
-        { mg: 15, label: '15+15 мг', sku: 'bpc-tb-15', price: 6299, oldPrice: 8399, id: 'AG-BPC-TB-1515' }
+        { mg: 15, label: '15+15 мг', sku: 'bpc-tb-15', price: 129, oldPrice: 161, id: 'AG-BPC-TB-1515' }
       ],
       clinical: {
         title: 'Дослідницький статус',
@@ -140,7 +140,7 @@
   var active = d.doses.filter(function (x) { return x.mg === doseParam; })[0] || d.doses[0];
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function money(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₴'; }
+  function money(n) { return '$' + String(n); }
 
   function renderDose() {
     var label = active.label || (active.mg + ' мг');

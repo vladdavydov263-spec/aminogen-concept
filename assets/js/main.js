@@ -144,7 +144,7 @@
       });
       var price = parseInt(btn.getAttribute('data-price'), 10) || 0;
       var oldPrice = parseInt(btn.getAttribute('data-old-price'), 10) || 0;
-      var fmt = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₴'; };
+      var fmt = function (n) { return '$' + String(n); };
       var priceEl = card.querySelector('[data-price-out]');
       if (priceEl) priceEl.innerHTML = (oldPrice ? '<span class="price-old">' + fmt(oldPrice) + '</span>' : '') + '<span class="price-new">' + fmt(price) + '</span><small>' + PER_PACK + '</small>';
       var idEl = card.querySelector('[data-id]');

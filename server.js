@@ -40,14 +40,14 @@ const TG_CHAT = process.env.TELEGRAM_CHAT_ID || '';
 
 /* prices live on the server so the client cannot invent them */
 const PRODUCTS = {
-  'tir-10': { name: 'Tirzepatide', dose: '10 mg', price: 3999 },
-  'tir-15': { name: 'Tirzepatide', dose: '15 mg', price: 5799 },
-  'ret-20': { name: 'Retatrutide', dose: '20 mg', price: 5799 },
-  'mot-40': { name: 'Mots-C', dose: '40 mg', price: 6299 },
-  'bpc-tb-15': { name: 'BPC-157 + TB-500', dose: '15+15 mg', price: 6299 }
+  'tir-10': { name: 'Tirzepatide', dose: '10 mg', price: 89 },
+  'tir-15': { name: 'Tirzepatide', dose: '15 mg', price: 125 },
+  'ret-20': { name: 'Retatrutide', dose: '20 mg', price: 129 },
+  'mot-40': { name: 'Mots-C', dose: '40 mg', price: 139 },
+  'bpc-tb-15': { name: 'BPC-157 + TB-500', dose: '15+15 mg', price: 129 }
 };
-const FREE_SHIPPING = 5000;
-const SHIPPING = 200;
+const FREE_SHIPPING = 150;
+const SHIPPING = 10;
 
 const PLANS = {
   monthly: { label: 'Щомісячно', price: 8500 },
@@ -192,7 +192,7 @@ async function notify(record, kind) {
   if (kind === 'request') {
     text = `Новий запит ${record.ref}: ${record.name}, ${record.contact}, ${record.interest} (${record.qty})`;
   } else {
-    text = `Нове замовлення ${record.ref}: ${record.total} ₴, ${record.customer.email}`;
+    text = `Нове замовлення ${record.ref}: $${record.total}, ${record.customer.email}`;
   }
 
   if (CRM_WEBHOOK) {
@@ -236,7 +236,7 @@ function crmPage(leads, orders, statuses) {
       <td><strong>${esc(o.customer.first)} ${esc(o.customer.last)}</strong><br><span class="tiny">${esc(o.customer.email)} · ${esc(o.customer.phone)}</span></td>
       <td>${esc(o.customer.city)}<br><span class="tiny">${esc(o.customer.address)}</span></td>
       <td>${o.items.map((i) => `${esc(i.name)} ${esc(i.dose)} × ${i.qty}`).join('<br>')}</td>
-      <td><strong>${o.total} ₴</strong><br><span class="tiny">${esc(o.payment)}</span></td>
+      <td><strong>$${o.total}</strong><br><span class="tiny">${esc(o.payment)}</span></td>
       <td>${statusSelect(o.ref, st)}</td>
       <td><input class="note" data-ref="${esc(o.ref)}" value="${esc((statuses[o.ref] || {}).note || '')}" placeholder="нотатка"></td>
     </tr>`;
@@ -409,7 +409,7 @@ async function handleApi(req, res, url) {
     };
 
     await appendRecord('orders.jsonl', record);
-    console.log(`[order] ${record.ref} ${lines.length} line(s) total=${total} UAH`);
+    console.log(`[order] ${record.ref} ${lines.length} line(s) total=$${total} USD`);
     notify(record, 'order');
     return json(res, 201, { ok: true, ref: record.ref, subtotal, shipping, total });
   }
