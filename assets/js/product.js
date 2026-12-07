@@ -14,8 +14,8 @@
         ['Що в упаковці', 'Один флакон ліофілізованого порошку з заявленою кількістю мг і один флакон бактеріостатичної води 2,5 мл для розведення. Номер партії та QR-код — на коробці.']
       ],
       doses: [
-        { mg: 15, label: '15 мг', sku: 'tir-15', price: 125, oldPrice: 157, id: 'AG-TIR-015' },
-        { mg: 10, label: '10 мг', sku: 'tir-10', price: 89, oldPrice: 112, id: 'AG-TIR-010' }
+        { mg: 15, label: '15 мг', sku: 'tir-15', price: 125, oldPrice: 157, id: 'AG-TIR-015', img: 'assets/img/tirzepatide-15.jpg' },
+        { mg: 10, label: '10 мг', sku: 'tir-10', price: 89, oldPrice: 112, id: 'AG-TIR-010', img: 'assets/img/tirzepatide-10.jpg' }
       ],
       clinical: {
         title: 'SURMOUNT‑1: оцінка ефективності за 72 тижні',
@@ -44,7 +44,7 @@
       ],
       doses: [
         {
-          mg: 20, label: '20 мг', sku: 'ret-20', price: 129, oldPrice: 162, id: 'AG-RET-020',
+          mg: 20, label: '20 мг', sku: 'ret-20', price: 129, oldPrice: 162, id: 'AG-RET-020', img: 'assets/img/retatrutide-20.jpg',
           report: {
             url: 'assets/docs/retatrutide-20-report-141.pdf',
             lab: 'PepTegrity',
@@ -79,7 +79,7 @@
       ],
       doses: [
         {
-          mg: 40, label: '40 мг', sku: 'mot-40', price: 139, oldPrice: 173, id: 'AG-MOT-040',
+          mg: 40, label: '40 мг', sku: 'mot-40', price: 139, oldPrice: 173, id: 'AG-MOT-040', img: 'assets/img/mots-c-40.jpg',
           report: {
             url: 'assets/docs/mots-c-40-f5b5xl4x.pdf',
             lab: 'Verifi Labs',
@@ -113,7 +113,7 @@
         ['Що в упаковці', 'Два флакони: ліофілізований комплекс 15+15 мг і бактеріостатична вода 2,5 мл. Номер партії та QR-код — на коробці.']
       ],
       doses: [
-        { mg: 15, label: '15+15 мг', sku: 'bpc-tb-15', price: 129, oldPrice: 161, id: 'AG-BPC-TB-1515' }
+        { mg: 15, label: '15+15 мг', sku: 'bpc-tb-15', price: 129, oldPrice: 161, id: 'AG-BPC-TB-1515', img: 'assets/img/bpc-tb-1515.jpg' }
       ],
       clinical: {
         title: 'Дослідницький статус',
@@ -150,16 +150,32 @@
     document.getElementById('pPrice').innerHTML = (active.oldPrice ? '<span class="price-old">' + money(active.oldPrice) + '</span>' : '') + '<span class="price-new">' + money(active.price) + '</span>';
     document.getElementById('pCart').href = 'shop/index.html?cart=' + active.sku + ':1';
     document.getElementById('pGalleryCaption').textContent = d.name + ' ' + label;
-    var showBox = slug === 'tirzepatide' && active.mg === 15;
     var gmain = document.getElementById('galleryMain');
     var gph = document.getElementById('galleryPlaceholder');
     var gthumbs = document.getElementById('galleryThumbs');
-    if (gmain) gmain.hidden = !showBox;
-    if (gthumbs) gthumbs.hidden = !showBox;
+    var img = active.img;
+    if (gmain) {
+      if (img) {
+        gmain.src = img;
+        gmain.alt = d.name + ' ' + label;
+        gmain.hidden = false;
+      } else {
+        gmain.hidden = true;
+      }
+    }
     if (gph) {
-      gph.hidden = showBox;
+      gph.hidden = Boolean(img);
       var phn = document.getElementById('phName');
       if (phn) phn.textContent = d.name + ' ' + label;
+    }
+    if (gthumbs) {
+      gthumbs.hidden = !img;
+      var firstThumb = gthumbs.querySelector('button');
+      if (firstThumb && img) {
+        firstThumb.setAttribute('data-full', img);
+        var ti = firstThumb.querySelector('img');
+        if (ti) { ti.src = img; ti.alt = d.name + ' ' + label; }
+      }
     }
     document.getElementById('pCaptionId').textContent = active.id;
     var sw = document.getElementById('doseSwitch');
