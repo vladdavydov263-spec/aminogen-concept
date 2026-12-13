@@ -1078,12 +1078,6 @@ html, body { max-width: 100%; }
 .compare-notes .segment h3 { font-size: 1.0625rem; }
 .compare-notes .segment p { font-size: .8438rem; }
 
-.sources { display: grid; gap: 12px; margin-top: 18px; counter-reset: src; }
-.sources li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; font-size: .8125rem; line-height: 1.6; color: var(--muted); padding-bottom: 12px; border-bottom: 1px solid var(--line); }
-.sources li:last-child { border-bottom: 0; }
-.sources li::before { counter-increment: src; content: counter(src); font-weight: 700; color: var(--blue); font-size: .75rem; }
-.sources a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
-.sources strong { color: var(--ink-2); font-weight: 600; }
 
 @media (max-width: 900px) {
   .compare-figures { grid-template-columns: 1fr; }
