@@ -4,6 +4,7 @@
 
   var DATA = {
     'tirzepatide': {
+      compare: true,
       name: 'Tirzepatide',
       category: 'Метаболічний пептид · подвійний агоніст GIP / GLP-1',
       sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода)',
@@ -33,6 +34,7 @@
       ]
     },
     'retatrutide': {
+      compare: true,
       name: 'Retatrutide',
       category: 'Метаболічний пептид · потрійний агоніст GIP / GLP-1 / глюкагону',
       sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода)',
@@ -240,6 +242,8 @@
       return '<tr><td class="dose-cell">' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td></tr>';
     }).join('') + '</tbody>';
   document.getElementById('pClinicalSource').textContent = cl.source;
+  var cmpLink = document.getElementById('pCompare');
+  if (cmpLink) cmpLink.hidden = !d.compare;
   document.getElementById('pClinicalNote').textContent = cl.note;
   document.getElementById('pSide').innerHTML = cl.side.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
 
