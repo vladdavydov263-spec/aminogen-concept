@@ -1440,9 +1440,3 @@ html, body { max-width: 100%; }
     display: inline-flex; align-self: flex-start; margin-top: 18px;
   }
 }
-
-
-/* Keep room for the logo in the desktop header */
-@media (max-width: 1340px) {
-  .header-actions .btn.hide-sm { display: none; }
-}
