@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <linearGradient id="line" x1="0" y1="900" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5C9BE0" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#74ABE6" stop-opacity=".5"/>
+      <stop offset=".76" stop-color="#B9D7FF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#B9D7FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1110 330) rotate(124) scale(620 500)">
+      <stop stop-color="#3F7FC7" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#3F7FC7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#glow)"/>
+  <g stroke="url(#line)" stroke-width="1">
+    <path d="M-120 940C240 808 480 822 716 674c196-122 326-316 458-454 92-98 214-152 388-176"/>
+    <path d="M-120 912C234 784 472 792 700 648c198-124 329-318 452-444 92-92 206-136 368-158"/>
+    <path d="M-120 884C226 760 464 762 684 622c200-126 334-316 448-432 90-88 200-126 350-142"/>
+    <path d="M-120 856C218 736 456 732 668 596c202-128 338-312 444-420 88-84 192-118 332-132"/>
+    <path d="M-120 828C210 712 448 702 652 570c204-130 342-308 440-408 86-80 184-110 314-122"/>
+    <path d="M-120 800C202 688 440 672 636 544c206-132 346-304 436-396 84-76 176-102 296-112"/>
+    <path d="M-120 772C194 664 432 642 620 518c208-134 350-300 432-384 82-72 168-94 278-102"/>
+    <path d="M-120 744C186 640 424 612 604 492c210-136 354-296 428-372 80-68 160-86 260-92"/>
+    <path d="M-120 716C178 616 416 582 588 466c212-138 358-292 424-360 78-64 152-78 242-82"/>
+    <path d="M-120 688C170 592 408 552 572 440c214-140 362-288 420-348 76-60 144-70 224-72"/>
+  </g>
+  <g stroke="url(#line)" stroke-width=".8" opacity=".55">
+    <path d="M40 940C336 798 604 722 808 584c172-116 292-272 402-400 44-52 96-92 172-124"/>
+    <path d="M40 904C328 772 590 690 800 556c176-112 300-264 406-384 44-48 94-84 162-112"/>
+    <path d="M40 868C320 746 576 658 792 528c180-108 308-256 410-368 44-44 92-76 152-100"/>
+    <path d="M40 832C312 720 562 626 784 500c184-104 316-248 414-352 44-40 90-68 142-88"/>
+    <path d="M40 796C304 694 548 594 776 472c188-100 324-240 418-336 42-36 86-60 132-76"/>
+  </g>
+</svg>

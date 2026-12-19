@@ -16,12 +16,12 @@
 }
 
 .age-gate::backdrop {
-  background: radial-gradient(ellipse at 50% 20%, #edf4ff 0%, #dce8f8 65%, #cedeef 100%);
+  background: radial-gradient(ellipse at 50% 20%, #16324f 0%, #0a2138 58%, #04101c 100%);
 }
 
 .age-gate-card {
   padding: clamp(24px, 7vw, 42px);
-  border-top: 4px solid var(--blue);
+  border-top: 4px solid var(--sky-bright);
 }
 
 .age-gate-brand {
@@ -43,3 +43,5 @@
 .age-gate-actions { display: grid; gap: 10px; margin-top: 26px; }
 .age-gate-actions[hidden] { display: none; }
 .age-gate-actions .btn { width: 100%; min-height: 46px; }
+
+.age-gate h1:focus { outline: none; }

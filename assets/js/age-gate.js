@@ -9,7 +9,7 @@
   }
 
   var copy = {
-    uk: ['Вам виповнилося 18 років?', 'Матеріали AMINOGEN призначені лише для лабораторних досліджень. Сайт доступний відвідувачам віком від 18 років.', 'Так, мені є 18', 'Мені ще немає 18', 'Доступ до сайту обмежено', 'Відвідувати сайт AMINOGEN можна з 18 років.'],
+    uk: ['Вам виповнилося 18 років?', 'Сайт AMINOGEN доступний відвідувачам віком від 18 років.', 'Так, мені є 18', 'Мені ще немає 18', 'Доступ до сайту обмежено', 'Відвідувати сайт AMINOGEN можна з 18 років.'],
     en: ['Are you 18 or older?', 'AMINOGEN materials are for laboratory research only. This site is for visitors aged 18 and over.', 'Yes, I’m 18 or older', 'I’m under 18', 'Access restricted', 'You must be at least 18 to visit AMINOGEN.'],
     de: ['Sind Sie mindestens 18 Jahre alt?', 'AMINOGEN-Materialien sind ausschließlich für die Laborforschung bestimmt. Diese Website ist ab 18 Jahren zugänglich.', 'Ja, ich bin mindestens 18', 'Ich bin unter 18', 'Zugang beschränkt', 'AMINOGEN ist erst ab 18 Jahren zugänglich.'],
     es: ['¿Tienes 18 años o más?', 'Los materiales de AMINOGEN son solo para investigación de laboratorio. Este sitio está dirigido a mayores de edad, a partir de los 18 años.', 'Sí, tengo 18 años o más', 'Tengo menos de 18 años', 'Acceso restringido', 'Para visitar AMINOGEN debes tener al menos 18 años.']

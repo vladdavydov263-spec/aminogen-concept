@@ -8,7 +8,7 @@
 |---|---|
 | AMINOGEN | AMINOGEN (не перекладати) |
 | AMINOGEN Care | AMINOGEN Care (не перекладати) |
-| Peptide & Molecular Science | Peptide & Molecular Science (залишити як підпис лого) |
+| Lab USA Research Sciences | Lab USA Research Sciences (залишити як підпис лого) |
 | Research use only | Лише для дослідницьких цілей / Тільки для лабораторних досліджень |
 | For laboratory research only | Тільки для лабораторних досліджень |
 | Not for human or veterinary use | Не призначено для людей або тварин |
