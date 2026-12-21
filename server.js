@@ -41,10 +41,10 @@ const TG_CHAT = process.env.TELEGRAM_CHAT_ID || '';
 /* prices live on the server so the client cannot invent them */
 const PRODUCTS = {
   'tir-10': { name: 'Tirzepatide', dose: '10 mg', price: 89 },
-  'tir-15': { name: 'Tirzepatide', dose: '15 mg', price: 125 },
+  'tir-15': { name: 'Tirzepatide', dose: '15 mg', price: 119 },
   'ret-20': { name: 'Retatrutide', dose: '20 mg', price: 129 },
   'mot-40': { name: 'Mots-C', dose: '40 mg', price: 139 },
-  'bpc-tb-15': { name: 'BPC-157 + TB-500', dose: '15+15 mg', price: 129 }
+  'bpc-tb-15': { name: 'BPC-157 + TB-500', dose: '15+15 mg', price: 119 }
 };
 const FREE_SHIPPING = 150;
 const SHIPPING = 10;

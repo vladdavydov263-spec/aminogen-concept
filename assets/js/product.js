@@ -15,7 +15,7 @@
         ['Що в упаковці', 'Один флакон ліофілізованого порошку з заявленою кількістю мг і один флакон бактеріостатичної води 2,5 мл для розведення. Номер партії та QR-код — на коробці.']
       ],
       doses: [
-        { mg: 15, label: '15 мг', sku: 'tir-15', price: 125, oldPrice: 157, id: 'AG-TIR-015', img: 'assets/img/tirzepatide-15.jpg' },
+        { mg: 15, label: '15 мг', sku: 'tir-15', price: 119, oldPrice: 157, id: 'AG-TIR-015', img: 'assets/img/tirzepatide-15.jpg' },
         { mg: 10, label: '10 мг', sku: 'tir-10', price: 89, oldPrice: 112, id: 'AG-TIR-010', img: 'assets/img/tirzepatide-10.jpg' }
       ],
       clinical: {
@@ -115,7 +115,7 @@
         ['Що в упаковці', 'Два флакони: ліофілізований комплекс 15+15 мг і бактеріостатична вода 2,5 мл. Номер партії та QR-код — на коробці.']
       ],
       doses: [
-        { mg: 15, label: '15+15 мг', sku: 'bpc-tb-15', price: 129, oldPrice: 161, id: 'AG-BPC-TB-1515', img: 'assets/img/bpc-tb-1515.jpg?v=20261219-bpc', wide: true }
+        { mg: 15, label: '15+15 мг', sku: 'bpc-tb-15', price: 119, oldPrice: 161, id: 'AG-BPC-TB-1515', img: 'assets/img/bpc-tb-1515.jpg?v=20261219-bpc', wide: true }
       ],
       clinical: {
         title: 'Дослідницький статус',
