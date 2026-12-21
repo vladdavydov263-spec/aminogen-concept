@@ -1537,3 +1537,61 @@ html, body { max-width: 100%; }
     display: inline-flex; align-self: flex-start; margin-top: 18px;
   }
 }
+
+/* ---------- reconstitution / syringe section ---------- */
+.recon { padding: 112px 0; background: var(--paper); }
+.recon-grid { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, .92fr); gap: 72px; align-items: center; }
+.recon h2 { max-width: 12ch; margin: 16px 0 22px; }
+.recon h2 em { display: block; font-style: italic; font-weight: 600; color: var(--accent); letter-spacing: -.025em; }
+.recon .lede { max-width: 52ch; margin-bottom: 26px; }
+.recon-formulas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 24px; }
+.recon-formulas > div { padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: #FBFDFF; }
+.recon-formulas dt { font-family: var(--font-display); font-size: .95rem; font-weight: 600; letter-spacing: -.015em; color: var(--ink); white-space: nowrap; }
+.recon-formulas dd { margin-top: 4px; font-size: .75rem; line-height: 1.4; color: var(--muted); }
+.recon-note { max-width: 56ch; margin: 0 0 26px; padding-left: 16px; border-left: 2px solid var(--line-strong); font-size: .8125rem; line-height: 1.6; color: var(--muted); }
+.recon-note strong { color: var(--ink); font-weight: 600; }
+.recon-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.recon-actions .btn { flex: 0 0 auto; }
+.recon-meta { margin-top: 20px; font-size: .6875rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted-2); }
+.recon-visual {
+  position: relative; isolation: isolate; overflow: hidden; padding: 22px;
+  border: 1px solid #D9E6F3; border-radius: 28px;
+  background:
+    radial-gradient(circle at 86% 6%, rgba(60, 127, 190, .16) 0, rgba(60, 127, 190, 0) 38%),
+    linear-gradient(150deg, #FAFCFF 0%, #EAF2FB 100%);
+  box-shadow: 0 26px 70px rgba(7, 27, 48, .08);
+}
+.recon-visual::before {
+  content: ""; position: absolute; z-index: -1; top: -150px; right: -100px;
+  width: 310px; height: 310px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(115, 169, 232, .24) 0, rgba(115, 169, 232, 0) 70%);
+}
+.recon-visual-label { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; font-size: .6875rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted-2); }
+.recon-badge { display: inline-flex; flex: none; align-items: center; height: 24px; padding: 0 10px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--blue); letter-spacing: .08em; }
+.recon-vials { overflow: hidden; border: 1px solid rgba(255, 255, 255, .9); border-radius: 20px; background: #E7EFF7; box-shadow: 0 18px 44px rgba(7, 27, 48, .14); }
+.recon-vials img { width: 100%; height: auto; aspect-ratio: 689 / 570; object-fit: cover; }
+.recon-syringe { width: 100%; height: auto; margin-top: 8px; }
+.recon-readout { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin-top: 2px; font-size: .75rem; line-height: 1.4; color: var(--muted); }
+.recon-readout strong { font-size: .8125rem; font-weight: 700; color: var(--ink); }
+
+@media (max-width: 960px) {
+  .recon { padding: 88px 0; }
+  .recon-grid { grid-template-columns: 1fr; gap: 44px; }
+  .recon-copy { max-width: 700px; }
+  .recon h2 { max-width: none; }
+  .recon-visual { max-width: 640px; margin: 0 auto; width: 100%; }
+}
+@media (max-width: 640px) {
+  .recon { padding: 72px 0; }
+  .recon-grid { gap: 34px; }
+  .recon-formulas { grid-template-columns: 1fr; gap: 8px; }
+  .recon-formulas > div { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; padding: 12px 14px; }
+  .recon-formulas dd { margin-top: 0; text-align: right; }
+  .recon-actions .btn { flex: 1 1 100%; }
+  .recon-meta { margin-top: 16px; font-size: .625rem; letter-spacing: .11em; }
+  .recon-visual { padding: 16px; border-radius: 22px; }
+  .recon-visual-label { font-size: .625rem; letter-spacing: .1em; }
+  .recon-vials { border-radius: 16px; }
+  .recon-syringe { margin-top: 4px; }
+  .recon-readout { gap: 4px 12px; font-size: .6875rem; }
+}
