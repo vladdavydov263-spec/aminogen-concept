@@ -7,16 +7,16 @@
       compare: true,
       name: 'Tirzepatide',
       category: 'Метаболічний пептид · подвійний агоніст GIP / GLP-1',
-      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода)',
+      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода 3 мл)',
       description: 'Тирзепатид — одна синтетична молекула з 39 амінокислот, а не суміш пептидів GIP і GLP-1. Вона одночасно активує рецептори GIP і GLP-1, тому його називають подвійним агоністом. У клінічних дослідженнях ця дія впливає на апетит, спорожнення шлунка та глікемію.',
       molecule: [
         ['Одна молекула, не суміш', 'Тирзепатид складається з 39 амінокислот і є однією синтетичною молекулою. GIP і GLP-1 — це два рецептори, на які вона діє, а не два окремі пептиди у флаконі.'],
         ['Подвійний механізм', 'Активація GIP і GLP-1 рецепторів впливає на насичення, моторику шлунка та інсулінову відповідь. Саме тому молекулу називають подвійним агоністом.'],
-        ['Що в упаковці', 'Один флакон ліофілізованого порошку з заявленою кількістю мг і один флакон бактеріостатичної води 2,5 мл для розведення. Номер партії та QR-код — на коробці.']
+        ['Що в упаковці', 'Один флакон ліофілізованого порошку з заявленою кількістю мг і один флакон бактеріостатичної води 3 мл для розведення. Номер партії та QR-код — на коробці.']
       ],
       doses: [
-        { mg: 15, label: '15 мг', sku: 'tir-15', price: 119, oldPrice: 157, id: 'AG-TIR-015', img: 'assets/img/tirzepatide-15.jpg' },
-        { mg: 10, label: '10 мг', sku: 'tir-10', price: 89, oldPrice: 112, id: 'AG-TIR-010', img: 'assets/img/tirzepatide-10.jpg' }
+        { mg: 15, label: '15 мг', sku: 'tir-15', price: 119, oldPrice: 157, id: 'AG-TIR-015', img: 'assets/img/tirzepatide-15.jpg?v=20261222-3ml', wide: true },
+        { mg: 10, label: '10 мг', sku: 'tir-10', price: 89, oldPrice: 112, id: 'AG-TIR-010', img: 'assets/img/tirzepatide-10.jpg?v=20261222-3ml', wide: true }
       ],
       clinical: {
         title: 'SURMOUNT‑1: до −24 кг за 72 тижні',
@@ -37,16 +37,16 @@
       compare: true,
       name: 'Retatrutide',
       category: 'Метаболічний пептид · потрійний агоніст GIP / GLP-1 / глюкагону',
-      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода)',
+      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода 3 мл)',
       description: 'Ретатрутид — одна синтетична молекула, що активує три рецептори: GIP, GLP-1 і глюкагону. Це не комбінація трьох пептидів, а одна молекула з потрійною дією; саме тому його називають потрійним агоністом.',
       molecule: [
         ['Одна молекула, три рецептори', 'Ретатрутид активує GIP, GLP-1 і рецептор глюкагону. У дослідженнях додаткова дія на глюкагоновий рецептор пов’язана з впливом на жирову тканину та енергетичний обмін.'],
         ['Дослідницький статус', 'Молекула перебуває в клінічній розробці; у багатьох країнах вона не зареєстрована як лікарський засіб. Наш матеріал — дослідницький, не для застосування людьми.'],
-        ['Що в упаковці', 'Один флакон ліофілізованого порошку з заявленою кількістю мг і один флакон бактеріостатичної води 2,5 мл. Номер партії та QR-код — на коробці.']
+        ['Що в упаковці', 'Один флакон ліофілізованого порошку з заявленою кількістю мг і один флакон бактеріостатичної води 3 мл. Номер партії та QR-код — на коробці.']
       ],
       doses: [
         {
-          mg: 20, label: '20 мг', sku: 'ret-20', price: 129, oldPrice: 162, id: 'AG-RET-020', img: 'assets/img/retatrutide-20.jpg',
+          mg: 20, label: '20 мг', sku: 'ret-20', price: 129, oldPrice: 162, id: 'AG-RET-020', img: 'assets/img/retatrutide-20.jpg?v=20261222-3ml', wide: true,
           report: {
             url: 'assets/docs/retatrutide-20-report-141.pdf',
             lab: 'PepTegrity',
@@ -72,16 +72,16 @@
     'mots-c': {
       name: 'Mots-C',
       category: 'Мітохондріальний пептид · 16 амінокислот',
-      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода)',
+      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода 3 мл)',
       description: 'Mots-C — мітохондріальний пептид із 16 амінокислот, який кодується мітохондріальною ДНК. У дослідженнях на клітинах і тваринах його пов’язують із регуляцією метаболізму та чутливістю до інсуліну; великих завершених клінічних досліджень ефективності в людей немає.',
       molecule: [
         ['Що це', 'Mots-C — короткий пептид, що утворюється в мітохондріях і бере участь у метаболічній сигналізації. Це не гормон і не лікарський засіб.'],
         ['Що показують дослідження', 'Доклінічні роботи описують вплив на метаболізм і стресостійкість клітин. Людські дані обмежені, тому ми не робимо заяв про зниження ваги чи терапевтичний ефект.'],
-        ['Що в упаковці', 'Один флакон ліофілізованого порошку 40 мг і один флакон бактеріостатичної води 2,5 мл. Номер партії та QR-код — на коробці.']
+        ['Що в упаковці', 'Один флакон ліофілізованого порошку 40 мг і один флакон бактеріостатичної води 3 мл. Номер партії та QR-код — на коробці.']
       ],
       doses: [
         {
-          mg: 40, label: '40 мг', sku: 'mot-40', price: 139, oldPrice: 173, id: 'AG-MOT-040', img: 'assets/img/mots-c-40.jpg',
+          mg: 40, label: '40 мг', sku: 'mot-40', price: 139, oldPrice: 173, id: 'AG-MOT-040', img: 'assets/img/mots-c-40.jpg?v=20261222-3ml', wide: true,
           report: {
             url: 'assets/docs/mots-c-40-f5b5xl4x.pdf',
             lab: 'Verifi Labs',
@@ -107,15 +107,15 @@
     'bpc-tb': {
       name: 'BPC-157 + TB-500',
       category: 'Пептидний комплекс · BPC-157 + TB-500',
-      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода)',
+      sub: 'Ліофілізований порошок · упаковка: 2 флакони (порошок + вода 3 мл)',
       description: 'BPC-157 — синтетичний пептид із 15 амінокислот; TB-500 — фрагмент тимозину бета-4. У дослідженнях на тваринах комплекс вивчали в контексті відновлення тканин; великих завершених клінічних досліджень ефективності в людей немає.',
       molecule: [
         ['Дві молекули в одному комплексі', 'BPC-157 (15 амінокислот) і TB-500 — різні пептиди; у цій позиції вони по 15 мг. Це не одна молекула, а дослідницький комплекс.'],
         ['Дослідницький статус', 'Доклінічні роботи описують вплив на відновлення тканин у тварин. Людські дані обмежені; ми не заявляємо терапевтичний ефект.'],
-        ['Що в упаковці', 'Два флакони: ліофілізований комплекс 15+15 мг і бактеріостатична вода 2,5 мл. Номер партії та QR-код — на коробці.']
+        ['Що в упаковці', 'Два флакони: ліофілізований комплекс 15+15 мг і бактеріостатична вода 3 мл. Номер партії та QR-код — на коробці.']
       ],
       doses: [
-        { mg: 15, label: '15+15 мг', sku: 'bpc-tb-15', price: 119, oldPrice: 161, id: 'AG-BPC-TB-1515', img: 'assets/img/bpc-tb-1515.jpg?v=20261219-bpc', wide: true }
+        { mg: 15, label: '15+15 мг', sku: 'bpc-tb-15', price: 119, oldPrice: 161, id: 'AG-BPC-TB-1515', img: 'assets/img/bpc-tb-1515.jpg?v=20261222-3ml', wide: true }
       ],
       clinical: {
         title: 'Дослідницький статус',
@@ -134,6 +134,74 @@
     }
   };
 
+  /* Peptide pens — all five are status "soon" for now. */
+  function addPen(key, opts) {
+    DATA[key] = {
+      soon: true,
+      compare: false,
+      name: opts.name,
+      category: opts.category,
+      sub: 'Пептидна ручка · 1 ручка в упаковці · статус: скоро',
+      description: opts.description,
+      molecule: [
+        ['Що в упаковці', '1 пептидна ручка в упаковці. Номер партії та QR-код — на коробці. Сертифікат аналізу (COA) — онлайн за номером партії.'],
+        ['Формат', 'Пептидна ручка, 1 ручка в упаковці.'],
+        ['Коротко про молекулу', opts.summary],
+        ['Для оптових покупців', 'Ціна та наявність — за запитом. Резерв партії та партнерські умови — через менеджера.'],
+        ['Тільки для лабораторних досліджень', 'Не для людей або тварин. Не є лікарським засобом. Не містить інструкцій щодо дозування або застосування.']
+      ],
+      doses: [{
+        mg: opts.mg, label: opts.label, sku: opts.sku, price: opts.price, oldPrice: opts.oldPrice,
+        id: opts.id, img: opts.img + '?v=20261222-pens', pen: true, soon: true
+      }],
+      clinical: DATA[opts.clinical].clinical,
+      storage: ['Умови зберігання — на упаковці.'],
+      specPack: '1 пептидна ручка в упаковці',
+      specForm: 'Пептидна ручка',
+      specStatus: 'Скоро',
+      doseSuffix: ' у ручці',
+      keyPack: '1 ручка',
+      keyForm: 'Пептидна ручка',
+      keyStore: 'Умови — на упаковці',
+      buyNote: '1 пептидна ручка в упаковці. Статус: скоро. Партнерські умови — за запитом.'
+    };
+  }
+  addPen('pen-tir-10', {
+    name: 'Tirzepatide', mg: 10, label: '10 мг', sku: 'tir-pen-10', price: 89,
+    id: 'AG-TIR-010-PEN', img: 'assets/img/pen-tir-10.jpg', clinical: 'tirzepatide',
+    category: 'Пептидна ручка · подвійний агоніст GIP / GLP-1',
+    summary: 'Одна молекула, 39 амінокислот. Подвійний агоніст GIP / GLP-1.',
+    description: 'Тирзепатид — одна синтетична молекула з 39 амінокислот, а не суміш пептидів. Вона діє на рецептори GIP і GLP-1, тому її називають подвійним агоністом. У цьому форматі молекула постачається як пептидна ручка для лабораторних досліджень. Медичні або терапевтичні заяви щодо ручки не наводяться.'
+  });
+  addPen('pen-tir-40', {
+    name: 'Tirzepatide', mg: 40, label: '40 мг', sku: 'tir-pen-40', price: 199, oldPrice: 250,
+    id: 'AG-TIR-040-PEN', img: 'assets/img/pen-tir-40.jpg', clinical: 'tirzepatide',
+    category: 'Пептидна ручка · подвійний агоніст GIP / GLP-1',
+    summary: 'Одна молекула, 39 амінокислот. Подвійний агоніст GIP / GLP-1.',
+    description: 'Тирзепатид — одна синтетична молекула з 39 амінокислот, а не суміш пептидів. Вона діє на рецептори GIP і GLP-1, тому її називають подвійним агоністом. У цьому форматі молекула постачається як пептидна ручка для лабораторних досліджень. Медичні або терапевтичні заяви щодо ручки не наводяться.'
+  });
+  addPen('pen-ret-20', {
+    name: 'Retatrutide', mg: 20, label: '20 мг', sku: 'ret-pen-20', price: 100,
+    id: 'AG-RET-020-PEN', img: 'assets/img/pen-ret-20.jpg', clinical: 'retatrutide',
+    category: 'Пептидна ручка · потрійний агоніст GIP / GLP-1 / глюкагону',
+    summary: 'Одна молекула, три рецептори: GIP, GLP-1 і глюкагон.',
+    description: 'Ретатрутид — одна синтетична молекула, що активує три рецептори: GIP, GLP-1 і глюкагону. Це не комбінація трьох пептидів, а одна молекула з потрійною дією. У цьому форматі молекула постачається як пептидна ручка для лабораторних досліджень. Медичні або терапевтичні заяви щодо ручки не наводяться.'
+  });
+  addPen('pen-mots-40', {
+    name: 'Mots-C', mg: 40, label: '40 мг', sku: 'mot-pen-40', price: 129,
+    id: 'AG-MOT-040-PEN', img: 'assets/img/pen-mots-40.jpg', clinical: 'mots-c',
+    category: 'Пептидна ручка · мітохондріальний пептид',
+    summary: 'Мітохондріальний пептид, 16 амінокислот.',
+    description: 'Mots-C — мітохондріальний пептид із 16 амінокислот, який кодується мітохондріальною ДНК. У дослідженнях на клітинах і тваринах його пов’язують із регуляцією метаболізму; великих завершених клінічних досліджень ефективності в людей немає. У форматі пептидної ручки матеріал призначений для лабораторних досліджень.'
+  });
+  addPen('pen-bpc-tb', {
+    name: 'BPC-157 + TB-500', mg: 15, label: '15+15 мг', sku: 'bpc-tb-pen-15', price: 129,
+    id: 'AG-BPC-TB-1515-PEN', img: 'assets/img/pen-bpc-tb-1515.jpg', clinical: 'bpc-tb',
+    category: 'Пептидна ручка · комплекс BPC-157 + TB-500',
+    summary: 'Два пептиди в комплексі: BPC-157 і TB-500, по 15 мг.',
+    description: 'BPC-157 — синтетичний пептид із 15 амінокислот; TB-500 — фрагмент тимозину бета-4. У доклінічних дослідженнях комплекс вивчали в контексті відновлення тканин; великих завершених клінічних досліджень ефективності в людей немає. У форматі пептидної ручки матеріал призначений для лабораторних досліджень.'
+  });
+
   var params = new URLSearchParams(window.location.search);
   var slug = params.get('p') || 'tirzepatide';
   if (!DATA[slug]) slug = 'tirzepatide';
@@ -146,11 +214,37 @@
 
   function renderDose() {
     var label = active.label || (active.mg + ' мг');
+    var soon = Boolean(active.soon || d.soon);
+    var buyNote = document.getElementById('pBuyNote');
+    if (buyNote) buyNote.textContent = d.buyNote || 'За упаковку з 2 флаконів (вода 3 мл). Партнерські умови — за запитом.';
+    var keyPack = document.getElementById('pKeyPack');
+    if (keyPack) keyPack.textContent = d.keyPack || '2 флакони · вода 3 мл';
+    var keyForm = document.getElementById('pKeyForm');
+    if (keyForm) keyForm.textContent = d.keyForm || 'Ліофілізат';
+    var keyStore = document.getElementById('pKeyStore');
+    if (keyStore) keyStore.textContent = d.keyStore || '2–8 °C до відновлення';
+    var doseRow = document.getElementById('doseRow');
+    if (doseRow) doseRow.hidden = soon;
+    var soonChip = document.getElementById('pSoon');
+    if (soonChip) soonChip.hidden = !soon;
     document.getElementById('pName').textContent = d.name + ' ' + label;
     document.title = d.name + ' ' + label + ' (' + active.id + ') — AMINOGEN';
     document.getElementById('pId').textContent = active.id;
     document.getElementById('pPrice').innerHTML = (active.oldPrice ? '<span class="price-old">' + money(active.oldPrice) + '</span>' : '') + '<span class="price-new">' + money(active.price) + '</span>';
-    document.getElementById('pCart').href = 'shop/index.html?cart=' + active.sku + ':1';
+    var cartEl = document.getElementById('pCart');
+    if (cartEl) {
+      if (soon) {
+        cartEl.textContent = 'Скоро';
+        cartEl.removeAttribute('href');
+        cartEl.classList.add('is-disabled');
+        cartEl.setAttribute('aria-disabled', 'true');
+      } else {
+        cartEl.textContent = 'Додати в кошик';
+        cartEl.href = 'shop/index.html?cart=' + active.sku + ':1';
+        cartEl.classList.remove('is-disabled');
+        cartEl.removeAttribute('aria-disabled');
+      }
+    }
     document.getElementById('pGalleryCaption').textContent = d.name + ' ' + label;
     var gmain = document.getElementById('galleryMain');
     var gph = document.getElementById('galleryPlaceholder');
@@ -158,7 +252,10 @@
     var img = active.img;
     if (gmain) {
       var gmainWrap = gmain.closest('.gallery-main');
-      if (gmainWrap) gmainWrap.classList.toggle('is-wide', Boolean(active.wide));
+      if (gmainWrap) {
+        gmainWrap.classList.toggle('is-wide', Boolean(active.wide));
+        gmainWrap.classList.toggle('is-pen', Boolean(active.pen));
+      }
       if (img) {
         gmain.src = img;
         gmain.alt = d.name + ' ' + label;
@@ -193,7 +290,7 @@
     var specId = document.querySelector('[data-spec-id]');
     if (specId) specId.textContent = active.id;
     var specDose = document.querySelector('[data-spec-dose]');
-    if (specDose) specDose.textContent = label + ' у флаконі';
+    if (specDose) specDose.textContent = label + (d.doseSuffix || ' у флаконі');
 
     var report = active.report;
     var reportPanel = document.getElementById('pReport');
@@ -249,12 +346,14 @@
   document.getElementById('pClinicalNote').textContent = cl.note;
   document.getElementById('pSide').innerHTML = cl.side.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
 
+  var specStatus = d.specStatus ? '<tr><th scope="row">Статус</th><td>' + esc(d.specStatus) + '</td></tr>' : '';
   document.getElementById('pSpecBody').innerHTML =
     '<tr><th scope="row">Ідентифікатор продукту</th><td data-spec-id>' + active.id + '</td></tr>' +
     '<tr><th scope="row">Сполука</th><td>' + esc(d.name) + '</td></tr>' +
-    '<tr><th scope="row">Дозування</th><td data-spec-dose>' + (active.label || (active.mg + ' мг')) + ' у флаконі</td></tr>' +
-    '<tr><th scope="row">Упаковка</th><td>2 флакони: порошок + вода 2,5 мл</td></tr>' +
-    '<tr><th scope="row">Форма</th><td>Ліофілізований порошок для відновлення</td></tr>' +
+    '<tr><th scope="row">Дозування</th><td data-spec-dose>' + (active.label || (active.mg + ' мг')) + (d.doseSuffix || ' у флаконі') + '</td></tr>' +
+    '<tr><th scope="row">Упаковка</th><td>' + esc(d.specPack || '2 флакони: порошок + вода 3 мл') + '</td></tr>' +
+    '<tr><th scope="row">Форма</th><td>' + esc(d.specForm || 'Ліофілізований порошок для відновлення') + '</td></tr>' +
+    specStatus +
     '<tr><th scope="row">Чистота</th><td>HPLC-UV, для кожної партії (див. COA)</td></tr>' +
     '<tr><th scope="row">Ідентичність</th><td>LC-MS, для кожної партії</td></tr>' +
     '<tr><th scope="row">Лабораторія</th><td data-report-lab>Див. звіт</td></tr>';

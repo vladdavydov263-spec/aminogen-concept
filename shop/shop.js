@@ -3,11 +3,11 @@
   'use strict';
 
   var PRODUCTS = {
-    'tir-10': { name: 'Tirzepatide', dose: '10 mg', price: 89, oldPrice: 112, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
-    'tir-15': { name: 'Tirzepatide', dose: '15 mg', price: 119, oldPrice: 157, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
-    'ret-20': { name: 'Retatrutide', dose: '20 mg', price: 129, oldPrice: 162, img: '../assets/img/box-front.jpg', cat: 'metabolic' },
-    'mot-40': { name: 'Mots-C', dose: '40 mg', price: 139, oldPrice: 173, img: '../assets/img/box-front.jpg', cat: 'longevity' },
-    'bpc-tb-15': { name: 'BPC-157 + TB-500', dose: '15+15 mg', price: 119, oldPrice: 161, img: '../assets/img/box-front.jpg', cat: 'recovery' }
+    'tir-10': { name: 'Tirzepatide', dose: '10 mg', price: 89, oldPrice: 112, img: '../assets/img/packaging-tirzepatide-10.jpg?v=20261222-3ml', cat: 'metabolic' },
+    'tir-15': { name: 'Tirzepatide', dose: '15 mg', price: 119, oldPrice: 157, img: '../assets/img/packaging-tirzepatide-15.jpg?v=20261222-3ml', cat: 'metabolic' },
+    'ret-20': { name: 'Retatrutide', dose: '20 mg', price: 129, oldPrice: 162, img: '../assets/img/packaging-retatrutide-20.jpg?v=20261222-3ml', cat: 'metabolic' },
+    'mot-40': { name: 'Mots-C', dose: '40 mg', price: 139, oldPrice: 173, img: '../assets/img/packaging-mots-c-40.jpg?v=20261222-3ml', cat: 'longevity' },
+    'bpc-tb-15': { name: 'BPC-157 + TB-500', dose: '15+15 mg', price: 119, oldPrice: 161, img: '../assets/img/bpc-tb-1515.jpg?v=20261222-3ml', cat: 'recovery' }
   };
 
   /* ---------------- locale strings (cart UI) ---------------- */
