@@ -152,7 +152,7 @@
       ],
       doses: [{
         mg: opts.mg, label: opts.label, sku: opts.sku, price: opts.price, oldPrice: opts.oldPrice,
-        id: opts.id, img: opts.img + '?v=20261222-pens', pen: true, soon: true
+        id: opts.id, img: opts.img + '?v=20261222-pens-16x9', pen: true, soon: true
       }],
       clinical: DATA[opts.clinical].clinical,
       storage: ['Умови зберігання — на упаковці.'],
