@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Проставляет canonical, og:url, og:image, twitter-card и hreflang.
+"""Проставляет canonical, og:url, twitter-card (без картинки) и hreflang.
 Идемпотентно: повторный запуск ничего не дублирует."""
 import os, re, glob, sys
 
@@ -54,17 +54,11 @@ for f in sorted(glob.glob("**/*.html", recursive=True)):
     desc = meta_content(html, r'<meta name="description" content="(.*?)"')
     if not desc:
         desc = meta_content(html, r'<meta property="og:description" content="(.*?)"') or title
-    img = DOMAIN + "/og-cover-2026-brand.png?v=20261223-nauka"
     lines = [MARK,
              f'<link rel="canonical" href="{url}">',
              f'<meta property="og:url" content="{url}">',
              '<meta property="og:site_name" content="AMINOGEN">',
-             f'<meta property="og:image" content="{img}">',
-             '<meta property="og:image:width" content="1200">',
-             '<meta property="og:image:height" content="630">',
-             '<meta property="og:image:alt" content="AMINOGEN — Наука, якій довіряють.">',
-             '<meta name="twitter:card" content="summary_large_image">',
-             f'<meta name="twitter:image" content="{img}">']
+             '<meta name="twitter:card" content="summary">']
     if not re.search(r'<meta property="og:title"', html):
         lines.append(f'<meta property="og:title" content="{esc(title)}">')
     if not re.search(r'<meta property="og:description"', html):
