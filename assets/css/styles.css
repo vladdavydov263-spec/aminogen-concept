@@ -1451,7 +1451,7 @@ html, body { max-width: 100%; }
 }
 .home-hero h1 em {
   display: block; margin-top: 6px; font-style: italic; font-weight: 600;
-  font-size: clamp(1.6rem, 3.6vw, 2.875rem);
+  font-size: clamp(1.6rem, 3.6vw, 2.625rem);
   letter-spacing: -.025em; color: var(--accent);
 }
 .home-hero .hero-lede {
