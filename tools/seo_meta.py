@@ -54,7 +54,7 @@ for f in sorted(glob.glob("**/*.html", recursive=True)):
     desc = meta_content(html, r'<meta name="description" content="(.*?)"')
     if not desc:
         desc = meta_content(html, r'<meta property="og:description" content="(.*?)"') or title
-    img = DOMAIN + "/og-cover-2026-brand.png"
+    img = DOMAIN + "/og-cover-2026-brand.png?v=20261223-slogan"
     lines = [MARK,
              f'<link rel="canonical" href="{url}">',
              f'<meta property="og:url" content="{url}">',
@@ -62,7 +62,7 @@ for f in sorted(glob.glob("**/*.html", recursive=True)):
              f'<meta property="og:image" content="{img}">',
              '<meta property="og:image:width" content="1200">',
              '<meta property="og:image:height" content="630">',
-             '<meta property="og:image:alt" content="AMINOGEN — Lab USA Research Sciences, research-grade peptides">',
+             '<meta property="og:image:alt" content="AMINOGEN — Точність. Чистота. Доказ.">',
              '<meta name="twitter:card" content="summary_large_image">',
              f'<meta name="twitter:image" content="{img}">']
     if not re.search(r'<meta property="og:title"', html):
