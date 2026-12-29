@@ -1,0 +1,124 @@
+/* ============================================================
+   AMINOGEN — shared reviews + blog calls to action
+   ============================================================ */
+
+.media-cta { padding: 0 0 78px; }
+.docs .media-cta { padding: 56px 0 0; }
+.media-cta__inner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 38px 44px;
+  border-radius: 26px;
+  color: #fff;
+  background:
+    radial-gradient(520px 290px at 100% 0%, rgba(73, 148, 235, .52), transparent 66%),
+    radial-gradient(360px 240px at 0% 110%, rgba(28, 88, 153, .38), transparent 70%),
+    #071B30;
+  box-shadow: 0 24px 60px rgba(7, 27, 48, .16);
+}
+.media-cta__inner::after {
+  content: "";
+  position: absolute;
+  right: -74px;
+  bottom: -134px;
+  z-index: -1;
+  width: 320px;
+  height: 320px;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 50%;
+  box-shadow: 0 0 0 48px rgba(255, 255, 255, .035), 0 0 0 96px rgba(255, 255, 255, .025);
+  pointer-events: none;
+}
+.media-cta__copy { position: relative; z-index: 1; min-width: 0; }
+.media-cta .eyebrow { margin-bottom: 12px; color: #9BC7F7; }
+.media-cta h2 {
+  max-width: 20ch;
+  margin-bottom: 10px;
+  color: #fff;
+  font-size: clamp(1.72rem, 2.8vw, 2.55rem);
+  line-height: 1.1;
+  letter-spacing: -.035em;
+}
+.media-cta p { max-width: 58ch; color: #B9CCE2; font-size: .875rem; line-height: 1.68; }
+.media-cta__actions { position: relative; z-index: 1; display: flex; flex: none; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
+.media-cta__actions .btn { min-height: 48px; text-decoration: none; }
+.media-cta__actions .btn .ico { width: 16px; height: 16px; }
+.btn-line-light {
+  border-color: rgba(255, 255, 255, .3);
+  background: rgba(255, 255, 255, .045);
+  color: #fff;
+}
+.btn-line-light:hover { border-color: #fff; background: rgba(255, 255, 255, .13); color: #fff; }
+
+/* ---------- Telegram callout on the reviews page ---------- */
+.tg-callout {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 20px;
+  padding: 20px 22px;
+  border-radius: 18px;
+  color: #fff;
+  background:
+    radial-gradient(440px 260px at 100% 0%, rgba(71, 146, 233, .48), transparent 66%),
+    #071B30;
+  box-shadow: 0 16px 40px rgba(7, 27, 48, .14);
+}
+.tg-callout__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #2D7DE8;
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(45, 125, 232, .36);
+}
+.tg-callout__icon svg { width: 22px; height: 22px; }
+.tg-callout__copy { flex: 1; min-width: 0; }
+.tg-callout__kicker {
+  margin-bottom: 3px;
+  color: #91BFEF;
+  font-size: .625rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+.tg-callout strong {
+  display: block;
+  margin-bottom: 3px;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -.02em;
+}
+.tg-callout p { max-width: 66ch; margin: 0; color: #B7CBDF; font-size: .78125rem; line-height: 1.58; }
+.tg-callout .btn { flex: none; min-height: 42px; padding: 0 17px; color: var(--ink); text-decoration: none; }
+.tg-callout .btn .ico { width: 14px; height: 14px; }
+
+@media (max-width: 900px) {
+  .media-cta__inner { flex-direction: column; align-items: flex-start; gap: 24px; padding: 32px 32px; }
+  .media-cta__actions { justify-content: flex-start; }
+}
+@media (max-width: 680px) {
+  .media-cta { padding: 0 0 58px; }
+  .docs .media-cta { padding: 42px 0 0; }
+  .media-cta__inner { padding: 28px 24px; border-radius: 22px; }
+  .media-cta__actions { width: 100%; }
+  .tg-callout { flex-wrap: wrap; align-items: flex-start; gap: 14px; padding: 18px; }
+  .tg-callout__copy { flex-basis: calc(100% - 62px); }
+  .tg-callout .btn { width: 100%; }
+}
+@media (max-width: 480px) {
+  .media-cta__actions { flex-direction: column; }
+  .media-cta__actions .btn { width: 100%; justify-content: center; }
+}

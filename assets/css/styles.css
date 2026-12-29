@@ -1309,8 +1309,8 @@ html, body { max-width: 100%; }
 @media (min-width: 1200px) { .product-grid { grid-template-columns: repeat(4, 1fr); } }
 @media (min-width: 961px) and (max-width: 1199px) { .product-grid { grid-template-columns: repeat(2, 1fr); } }
 
-/* keep header within viewport on 1024/1200 tablets (long ES/DE CTAs) */
-@media (max-width: 1279px) {
+/* keep header within viewport when the extra Blog item is present (1280–1339px) */
+@media (max-width: 1339px) {
   .header-actions .btn.hide-sm { display: none; }
 }
 
@@ -1389,14 +1389,14 @@ html, body { max-width: 100%; }
    ============================================================ */
 .site-header .header-inner { height: 92px; gap: 20px; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; }
 .site-header .logo { grid-column: 1; justify-self: start; }
-.site-header .nav { grid-column: 2; justify-self: center; gap: 5px; }
+.site-header .nav { grid-column: 2; justify-self: center; gap: 2px; }
 .site-header .header-actions { grid-column: 3; justify-self: end; }
 .site-header .header-actions .lang-switch a { padding: 5px 6px; font-size: .6875rem; }
 .site-header .logo { color: var(--blue); flex: none; }
 .site-header .logo-arc { color: var(--sky-bright); }
 .site-header .logo-sub { color: var(--muted); }
 .nav { gap: 4px; }
-.nav > a { padding: 10px 12px; border-radius: 10px; }
+.nav > a { padding: 10px 8px; border-radius: 10px; }
 .nav > a::after { display: none; }
 .nav > a:hover { background: #F3F6FA; color: var(--ink); }
 .nav > a.is-active { background: #F1F4F8; color: var(--ink); font-weight: 600; }

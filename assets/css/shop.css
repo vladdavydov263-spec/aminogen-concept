@@ -326,7 +326,7 @@ body.shop main { flex: 1 0 auto; }
   .p-card .p-price { width: 100%; }
   .p-card .p-add { width: 100%; }
 }
-@media (max-width: 1100px) {
+@media (max-width: 1200px) {
   .shop-nav { display: none; }
   .shop-burger { display: flex; }
   .shop-nav.is-open {
