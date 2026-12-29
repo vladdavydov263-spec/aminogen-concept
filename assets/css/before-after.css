@@ -200,34 +200,6 @@
   text-align: center;
 }
 
-.ba-notice {
-  display: flex;
-  align-items: flex-start;
-  gap: 13px;
-  margin-bottom: 28px;
-  padding: 13px 17px 13px 15px;
-  border: 1px solid rgba(201, 162, 39, .38);
-  border-left: 3px solid #C9A227;
-  border-radius: 12px;
-  background: #FCF8EC;
-  color: #4F4A35;
-}
-.ba-notice__icon {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 24px;
-  height: 24px;
-  margin-top: 1px;
-  border-radius: 50%;
-  background: #F0E2B9;
-  color: #7D6116;
-}
-.ba-notice__icon svg { width: 14px; height: 14px; }
-.ba-notice p { margin: 0; font-size: .8125rem; line-height: 1.62; }
-.ba-notice strong { color: #6F5510; font-weight: 700; }
-.ba-notice a { color: #745A12; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
-
 /* CSS columns keep mixed portrait / square / landscape artwork whole. */
 .ba-grid { columns: 3; column-gap: 22px; }
 .ba-card {
@@ -493,7 +465,6 @@ html.ba-lightbox-open { overflow: hidden; }
   .ba-scroll-hint__keys { display: none; }
   .ba-grid { columns: 1; }
   .ba-card { margin-bottom: 26px; }
-  .ba-notice { padding: 12px 14px; }
   .ba-hero-art { max-width: none; padding: 27px 22px 18px; }
   .ba-hero-art__meta { font-size: .625rem; }
 }
