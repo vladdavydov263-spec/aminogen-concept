@@ -15,7 +15,7 @@ body.shop { background: #fff; }
 .promo-item .ico { width: 14px; height: 14px; color: #7FA9E8; }
 
 /* ---------- shop header ---------- */
-.shop-header { position: sticky; top: 0; z-index: 60; background: rgba(255,255,255,.94); backdrop-filter: saturate(180%) blur(14px); border-bottom: 1px solid var(--line); }
+.shop-header { position: sticky; top: 0; z-index: 60; background: #fff; border-bottom: 1px solid var(--line); }
 .shop-header .header-inner { height: 72px; }
 .shop-nav { display: flex; align-items: center; gap: 24px; }
 .shop-nav a { font-size: .875rem; font-weight: 500; color: var(--ink-2); white-space: nowrap; }

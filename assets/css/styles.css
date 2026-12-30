@@ -297,9 +297,8 @@ a.btn:hover svg { transform: translateX(2px); }
 /* ---------- header ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(255, 255, 255, .86);
-  backdrop-filter: saturate(180%) blur(14px);
-  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  /* Solid on purpose: backdrop-filter on a sticky element ghosts on iOS 26 Safari. */
+  background: #fff;
   border-bottom: 1px solid var(--line);
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; height: 82px; }

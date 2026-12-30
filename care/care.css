@@ -20,7 +20,7 @@ body.care main { flex: 1 0 auto; }
 .care-promo .ico { width: 14px; height: 14px; color: #8FD5C2; }
 
 /* ---------- header ---------- */
-.care-header { position: sticky; top: 0; z-index: 60; background: rgba(255,255,255,.94); backdrop-filter: saturate(180%) blur(14px); border-bottom: 1px solid var(--line); }
+.care-header { position: sticky; top: 0; z-index: 60; background: #fff; border-bottom: 1px solid var(--line); }
 .care-header .header-inner { height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
 .care-nav { display: flex; align-items: center; gap: 24px; }
 .care-nav a { font-size: .875rem; font-weight: 500; color: var(--ink-2); }
