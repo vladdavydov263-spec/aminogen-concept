@@ -4,29 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>AMINOGEN Care готується до запуску</title>
-<meta name="description" content="Ця сторінка описує концепцію програми. Запис, консультації та оплата ще недоступні.">
+<title>AMINOGEN Care — медичний супровід зниження ваги</title>
+<meta name="description" content="AMINOGEN Care — попередній запис у програму медичного супроводу зниження ваги. Пройдіть короткий квіз і обговоріть свій запит із командою в Telegram. Для дорослих 18+.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E6E5A'/%3E%3Cpath d='M7 21c4.8-9 13.2-9 18 0' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M16 22.5v4' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../assets/css/styles.css?v=20261223-nauka-2">
-<link rel="stylesheet" href="../assets/css/age-gate.css?v=20261219-premium">
-<script src="../assets/js/age-gate.js" defer></script>
-<link rel="stylesheet" href="care.css">
+<link rel="stylesheet" href="../assets/css/styles.css?v=20261230-care">
+<link rel="stylesheet" href="care.css?v=20261230-care">
+<link rel="stylesheet" href="landing.css?v=20261230-care">
+<script src="care-quiz.js?v=20261230-care" defer></script>
 <!-- seo:meta -->
 <link rel="canonical" href="https://aminogen.health/care/">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://aminogen.health/care/">
 <meta property="og:site_name" content="AMINOGEN">
+<meta property="og:title" content="AMINOGEN Care — медичний супровід зниження ваги">
+<meta property="og:description" content="Попередній запис у програму медичного супроводу зниження ваги. Короткий квіз і обговорення запиту в Telegram. Для дорослих 18+.">
 <meta name="twitter:card" content="summary">
-<meta property="og:title" content="AMINOGEN Care готується до запуску">
-<meta property="og:description" content="Ця сторінка описує концепцію програми. Запис, консультації та оплата ще недоступні.">
-<link rel="alternate" hreflang="uk" href="https://aminogen.health/care/">
-<link rel="alternate" hreflang="de" href="https://aminogen.health/de/care/">
-<link rel="alternate" hreflang="en" href="https://aminogen.health/en/care/">
-<link rel="alternate" hreflang="es" href="https://aminogen.health/es/care/">
-<link rel="alternate" hreflang="x-default" href="https://aminogen.health/care/">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261219-premium">
 <link rel="icon" href="/favicon.ico?v=20261219-premium" sizes="any">
 </head>
-<body class="care">
+<body class="care care-landing">
+
+<a class="skip" href="#main">Перейти до вмісту</a>
+
+<div class="care-promo">
+  <div class="wrap">
+    <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="M9 12l2 2 4-4"/></svg> AMINOGEN Care · попередній запис · 18+</span>
+    <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg> Онлайн · Україна</span>
+    <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg> Квіз — без оплати</span>
+  </div>
+</div>
 
 <header class="care-header">
   <div class="wrap header-inner">
@@ -41,25 +47,295 @@
       <span class="brand-tag">Care</span>
     </a>
 
-    <nav class="care-nav" id="nav" aria-label="Програма">
-      <a href="../shop/index.html">Магазин для досліджень</a>
+    <nav class="care-nav" aria-label="Про програму">
+      <a href="#how">Як це працює</a>
+      <a href="#stories">Історії</a>
+      <a href="#faq">Питання</a>
     </nav>
 
-    <div class="lang-switch" aria-label="Language"><a href="index.html" hreflang="uk" class="is-active">UA</a><a href="../en/care/index.html" hreflang="en">EN</a><a href="../de/care/index.html" hreflang="de">DE</a><a href="../es/care/index.html" hreflang="es">ES</a></div>
-      <div class="header-actions">
-        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
-      </div>
+    <div class="header-actions">
+      <a class="btn btn-primary" href="#quiz">Пройти квіз</a>
+    </div>
   </div>
 </header>
 
 <main id="main">
-  <section class="hero">
-    <div class="wrap">
-      <h1>AMINOGEN Care готується до запуску</h1>
-      <p class="lede">Ця сторінка описує концепцію програми. Запис, консультації та оплата ще недоступні.</p>
-      <a class="btn btn-ghost" href="../shop/index.html">Магазин для досліджень</a>
+
+  <section class="care-hero" aria-labelledby="care-title">
+    <div class="wrap care-hero-grid">
+      <div>
+        <p class="eyebrow"><span class="dot-live"></span>Медичний супровід зниження ваги · онлайн</p>
+        <h1 id="care-title">Зниження ваги — <em>під медичним наглядом.</em></h1>
+        <p class="lede">
+          AMINOGEN Care — програма медичного супроводу зниження ваги. Пройдіть короткий квіз,
+          щоб сформулювати свій запит і обговорити деталі з командою в Telegram.
+        </p>
+        <div class="care-cta">
+          <a class="btn btn-primary btn-lg" href="#quiz">Пройти квіз — 2 хвилини</a>
+          <a class="btn btn-ghost btn-lg" href="#how">Як це працює</a>
+        </div>
+        <ul class="care-notes">
+          <li><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 14 4v4.4c0 3.4-2.4 5.4-6 6.6-3.6-1.2-6-3.2-6-6.6V4z"/><path d="M5.4 8.2 7.3 10l3.4-3.6"/></svg> Без оплати та реєстрації</li>
+          <li><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8a5.5 5.5 0 1 0 11 0 5.5 5.5 0 0 0-11 0z"/><path d="M8 5v3.3l2.1 1.2"/></svg> 5 коротких запитань</li>
+          <li><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3h10v10H3zM6 6h4M6 9h3"/></svg> Не є медичною консультацією</li>
+        </ul>
+      </div>
+
+      <aside class="care-quiz" id="quiz" aria-label="Короткий квіз AMINOGEN Care">
+        <div class="cq-top">
+          <div class="cq-topline">
+            <span class="cq-kicker">Короткий квіз</span>
+            <span class="cq-count" id="cqCount">1 / 5</span>
+          </div>
+          <div class="cq-progress" role="progressbar" aria-label="Прогрес квізу" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1"><span></span></div>
+        </div>
+
+        <div class="cq-body">
+          <p class="cq-live cq-sr" aria-live="polite"></p>
+
+          <div class="cq-step" data-cq-step="adult" data-cq-key="adult" role="group" aria-labelledby="cq-q-adult">
+            <h2 class="cq-question" id="cq-q-adult" tabindex="-1">Вам уже виповнилося 18?</h2>
+            <p class="cq-hint">Програма AMINOGEN Care призначена лише для дорослих.</p>
+            <div class="cq-options cq-options--two">
+              <button class="cq-option" type="button" data-cq-value="yes" data-cq-label="18+"><span>Так, мені 18+</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="no" data-cq-label="менше 18"><span>Ні, ще немає 18</span></button>
+            </div>
+          </div>
+
+          <div class="cq-step" data-cq-step="goal" data-cq-key="goal" role="group" aria-labelledby="cq-q-goal" hidden>
+            <h2 class="cq-question" id="cq-q-goal" tabindex="-1">Що для вас головна мета?</h2>
+            <p class="cq-hint">Оберіть один варіант — його можна змінити, повернувшись назад.</p>
+            <div class="cq-options">
+              <button class="cq-option" type="button" data-cq-value="lose"><span>Знизити вагу</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="keep"><span>Утримати результат</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="wellbeing"><span>Покращити самопочуття</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="explore"><span>Ще досліджую варіанти</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            </div>
+          </div>
+
+          <div class="cq-step" data-cq-step="support" data-cq-key="support" role="group" aria-labelledby="cq-q-support" hidden>
+            <h2 class="cq-question" id="cq-q-support" tabindex="-1">Який супровід вам ближчий?</h2>
+            <p class="cq-hint">Це допоможе нам краще зрозуміти ваші очікування.</p>
+            <div class="cq-options">
+              <button class="cq-option" type="button" data-cq-value="doctor"><span>Хочу бути під наглядом лікаря</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="options"><span>Хочу зрозуміти варіанти</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="start"><span>Потрібна порада, з чого почати</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            </div>
+          </div>
+
+          <div class="cq-step" data-cq-step="concern" data-cq-key="concern" role="group" aria-labelledby="cq-q-concern" hidden>
+            <h2 class="cq-question" id="cq-q-concern" tabindex="-1">Що вам заважає найбільше?</h2>
+            <p class="cq-hint">Без правильних чи неправильних відповідей.</p>
+            <div class="cq-options">
+              <button class="cq-option" type="button" data-cq-value="info"><span>Багато суперечливої інформації</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="fear"><span>Боюся побічних ефектів</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="where"><span>Не знаю, до кого звернутися</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="tried"><span>Уже пробував(ла) різні підходи</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            </div>
+          </div>
+
+          <div class="cq-step" data-cq-step="topic" data-cq-key="topic" role="group" aria-labelledby="cq-q-topic" hidden>
+            <h2 class="cq-question" id="cq-q-topic" tabindex="-1">Що хочете обговорити?</h2>
+            <p class="cq-hint">Останнє запитання — далі буде ваш готовий запит до команди.</p>
+            <div class="cq-options">
+              <button class="cq-option" type="button" data-cq-value="program"><span>Як проходить програма</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="price"><span>Вартість і умови</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="fit"><span>Чи підходить вона мені</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+              <button class="cq-option" type="button" data-cq-value="curious"><span>Поки просто цікавлюся</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            </div>
+          </div>
+
+          <div class="cq-step cq-blocked" data-cq-step="blocked" hidden>
+            <span class="cq-blocked-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4.5M12 16.2v.1"/></svg></span>
+            <h2 class="cq-question" tabindex="-1">Продовжити не можна</h2>
+            <p class="cq-hint">AMINOGEN Care призначена для осіб від 18 років. Дякуємо за розуміння.</p>
+            <button class="cq-again" type="button" data-cq-reset>Повернутися до першого питання</button>
+          </div>
+
+          <div class="cq-result" role="group" aria-labelledby="cq-q-result" hidden>
+            <h2 class="cq-question" id="cq-q-result" tabindex="-1">Ваш запит сформовано.</h2>
+            <p class="cq-result-copy">Наступний крок — обговорити його з командою AMINOGEN. Натисніть кнопку: відкриється чат у Telegram із готовим повідомленням, яке можна змінити перед надсиланням.</p>
+            <dl class="cq-summary"></dl>
+            <a class="btn btn-primary btn-lg cq-telegram" href="https://t.me/aminogen_ua" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l6 2.2 2.2 6L21 3Z"/><path d="m9 12.7 5.8-5.4"/></svg> Відкрити Telegram і надіслати</a>
+            <button class="cq-again" type="button" data-cq-reset>Пройти квіз ще раз</button>
+            <p class="cq-result-fine">Це попередній запит, а не медична консультація. Відповіді не зберігаються на сайті.</p>
+          </div>
+        </div>
+
+        <div class="cq-foot">
+          <button class="cq-back" type="button" hidden><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4"/></svg> Назад</button>
+          <span class="cq-note">Квіз не є медичною консультацією</span>
+        </div>
+      </aside>
+      <noscript><p class="care-noscript">Для проходження квізу потрібен JavaScript. Ви можете <a href="https://t.me/aminogen_ua" target="_blank" rel="noopener">написати команді в Telegram</a>.</p></noscript>
     </div>
   </section>
+
+  <section class="care-section alt" style="padding:40px 0" aria-label="Принципи AMINOGEN Care">
+    <div class="wrap care-trust">
+      <div class="trust-card">
+        <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <strong>Лікар у центрі рішень</strong>
+        <span>Рішення про обстеження чи лікування ухвалює лікар після консультації, а не сторінка в інтернеті.</span>
+      </div>
+      <div class="trust-card">
+        <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg>
+        <strong>Без «чудо-обіцянок»</strong>
+        <span>Не гарантуємо конкретних кілограмів чи термінів. Результати індивідуальні.</span>
+      </div>
+      <div class="trust-card">
+        <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/></svg>
+        <strong>Спочатку — розмова</strong>
+        <span>Квіз допомагає сформулювати запит, а не поставити діагноз.</span>
+      </div>
+      <div class="trust-card">
+        <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="M9 12h6M12 9v6"/></svg>
+        <strong>Ви контролюєте дані</strong>
+        <span>Відповіді не зберігаються на сайті. Повідомлення в Telegram ви надсилаєте самостійно.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="care-section" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="care-head">
+        <div>
+          <p class="eyebrow">Як це працює</p>
+          <h2 id="how-title">Три спокійні кроки.</h2>
+        </div>
+        <p>Без реєстрації, оплати й медичних анкет. Квіз займає близько двох хвилин.</p>
+      </div>
+      <div class="care-steps">
+        <article class="care-step">
+          <span class="step-no">01</span>
+          <h3>Пройдіть короткий квіз</h3>
+          <p>Дайте відповіді на п’ять запитань про вашу мету, очікування та те, що хочете обговорити.</p>
+        </article>
+        <article class="care-step">
+          <span class="step-no">02</span>
+          <h3>Напишіть команді в Telegram</h3>
+          <p>Наприкінці квізу ми сформуємо повідомлення з вашими відповідями. Ви самі вирішуєте, чи надсилати його.</p>
+        </article>
+        <article class="care-step">
+          <span class="step-no">03</span>
+          <h3>Дізнайтеся про старт і умови</h3>
+          <p>Команда розповість, коли відкриється набір до AMINOGEN Care, який формат передбачено та що буде далі.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="care-section alt" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="care-head">
+        <div>
+          <p class="eyebrow">Історії клієнтів</p>
+          <h2 id="stories-title">Не обіцянки, а реальні історії.</h2>
+        </div>
+        <p>Кілька історій клієнтів AMINOGEN. Це їхній індивідуальний досвід, а не гарантія результату.</p>
+      </div>
+      <div class="care-story-grid">
+        <a class="care-story" href="../blog/nataliia-86-62.html">
+          <span class="care-story__media"><img src="../assets/img/before-after/case-01-sm.webp?v=20261229b" alt="Фото до і після: Наталія, 86 кг до, 62 кг після, мінус 24 кг." width="760" height="760" loading="lazy" decoding="async"></span>
+          <span class="care-story__body">
+            <span class="care-story__kicker">Історія клієнта</span>
+            <strong>Наталія</strong>
+            <span class="care-story__result">86 → 62 кг · −24 кг</span>
+            <span class="care-story__more">Читати історію <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          </span>
+        </a>
+        <a class="care-story" href="../blog/stanislav-133-110.html">
+          <span class="care-story__media"><img src="../assets/img/before-after/case-18-sm.webp?v=20261229b" alt="Хронологія: Станіслав, від 133 до 110 кг, мінус 23 кг." width="760" height="995" loading="lazy" decoding="async"></span>
+          <span class="care-story__body">
+            <span class="care-story__kicker">Історія клієнта</span>
+            <strong>Станіслав</strong>
+            <span class="care-story__result">133 → 110 кг · −23 кг</span>
+            <span class="care-story__more">Читати історію <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          </span>
+        </a>
+        <a class="care-story" href="../blog/yevheniia-92-68.html">
+          <span class="care-story__media"><img src="../assets/img/before-after/case-05-sm.webp?v=20261229b" alt="Фото до і після: Євгенія, 92 кг до, 68 кг після, мінус 24 кг." width="760" height="1146" loading="lazy" decoding="async"></span>
+          <span class="care-story__body">
+            <span class="care-story__kicker">Історія клієнта</span>
+            <strong>Євгенія</strong>
+            <span class="care-story__result">92 → 68 кг · −24 кг</span>
+            <span class="care-story__more">Читати історію <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          </span>
+        </a>
+      </div>
+      <p class="care-stories-fine">Історії клієнтів AMINOGEN. Вони не є гарантією результату участі в Care; результати індивідуальні. <a href="../before-after.html" style="color:var(--care);text-decoration:underline;text-underline-offset:2px">Дивитися всі 19 історій →</a></p>
+    </div>
+  </section>
+
+  <section class="care-safety" id="safety" aria-labelledby="safety-title">
+    <div class="wrap care-safety-inner">
+      <div class="ruo-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4.5M12 17.2v.1"/></svg>
+      </div>
+      <div>
+        <h2 id="safety-title">Важливо знати</h2>
+        <p>
+          AMINOGEN Care готується до запуску: склад, вартість і правила участі буде опубліковано до старту.
+          Ця сторінка не є медичною консультацією, діагнозом чи публічною офертою. Будь-яке обстеження
+          або лікування можливе лише за рішенням лікаря після консультації. Результати індивідуальні;
+          конкретний результат не гарантовано. Дослідницькі матеріали з магазину AMINOGEN не входять до Care.
+          Якщо вас турбують симптоми, зверніться до свого лікаря або служби екстреної допомоги.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="care-section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap about-split">
+      <div>
+        <p class="eyebrow">Питання</p>
+        <h2 id="faq-title" style="margin-bottom:16px">Що варто знати перед квізом.</h2>
+        <p class="lede">Якщо не знайшли відповідь, напишіть команді — відповідає людина.</p>
+        <a class="btn btn-ghost" href="https://t.me/aminogen_ua" target="_blank" rel="noopener" style="margin-top:18px">Написати в Telegram</a>
+      </div>
+      <div class="care-faq">
+        <details open>
+          <summary>AMINOGEN Care вже працює?</summary>
+          <p>Зараз триває попередній запис. Квіз допоможе сформулювати ваш запит; команда повідомить у Telegram, коли з’явиться розклад старту й умови участі.</p>
+        </details>
+        <details>
+          <summary>Квіз — це медична консультація?</summary>
+          <p>Ні. Відповіді не є діагнозом, призначенням чи обіцянкою лікування. Рішення про будь-які медичні дії ухвалює лікар після консультації.</p>
+        </details>
+        <details>
+          <summary>Які питання будуть у квізі?</summary>
+          <p>П’ять коротких запитань: підтвердження 18+, ваша мета, бажаний формат супроводу, основна складність і те, що хочете обговорити. Ми не питаємо діагнози, вагу чи інші медичні дані.</p>
+        </details>
+        <details>
+          <summary>Що буде з моїми відповідями?</summary>
+          <p>Вони залишаються у вашому браузері. На сайті немає їх збереження чи надсилання. Наприкінці ви самі натискаєте кнопку та надсилаєте готове повідомлення у Telegram — можете змінити його перед відправленням.</p>
+        </details>
+        <details>
+          <summary>Скільки коштує участь?</summary>
+          <p>Вартість і умови програми будуть оголошені до старту. Пройти квіз можна безкоштовно й без зобов’язань.</p>
+        </details>
+        <details>
+          <summary>Чи можна одразу написати в Telegram?</summary>
+          <p>Так. Якщо не хочете проходити квіз, напишіть команді: <a href="https://t.me/aminogen_ua" target="_blank" rel="noopener">@aminogen_ua</a>.</p>
+        </details>
+        <details>
+          <summary>Ви гарантуєте результат?</summary>
+          <p>Ні. Результати індивідуальні та залежать від багатьох чинників. Ми не обіцяємо конкретну кількість кілограмів чи терміни.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="care-final" aria-labelledby="final-title">
+    <div class="wrap">
+      <div class="care-final__inner">
+        <h2 id="final-title">Почніть із короткого квізу.</h2>
+        <p>Це не зобов’язує вас до участі. Ви лише сформулюєте запит, який зможете надіслати команді в Telegram.</p>
+        <a class="btn btn-light btn-lg" href="#quiz">Пройти квіз — 2 хвилини</a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site-footer">
@@ -67,20 +343,45 @@
     <div class="footer-brand">
       <span class="logo-word">AMINOGEN CARE</span>
       <p class="footer-tag">Медичний супровід зниження ваги</p>
-      <p class="footer-small">Ця сторінка описує концепцію програми. Запис, консультації та оплата ще недоступні.</p>
+      <p class="footer-small">
+        AMINOGEN Care — попередній запис у програму медичного супроводу зниження ваги.
+        Дата старту, склад і вартість будуть оголошені окремо.
+      </p>
+      <div class="footer-contact">
+        <span>Україна · онлайн</span>
+        <a href="https://t.me/aminogen_ua" target="_blank" rel="noopener">Telegram: @aminogen_ua</a>
+        <a href="mailto:info@aminogen.health">info@aminogen.health</a>
+      </div>
     </div>
-    <nav class="footer-col" aria-label="Компанія">
-      <p class="footer-title">Компанія</p>
+
+    <nav class="footer-col" aria-label="Програма">
+      <p class="footer-title">Програма</p>
+      <a href="#quiz">Пройти квіз</a>
+      <a href="#how">Як це працює</a>
+      <a href="#stories">Історії клієнтів</a>
+      <a href="#faq">Питання</a>
+    </nav>
+
+    <nav class="footer-col" aria-label="Документи">
+      <p class="footer-title">Документи</p>
+      <a href="../policies.html#privacy">Конфіденційність</a>
+      <a href="../policies.html#terms">Умови сайту</a>
+      <a href="../policies.html">Політика</a>
+    </nav>
+
+    <nav class="footer-col" aria-label="AMINOGEN">
+      <p class="footer-title">AMINOGEN</p>
+      <a href="../index.html">Головна</a>
       <a href="../about.html">Про нас</a>
       <a href="../shop/index.html">Магазин для досліджень</a>
-      <a href="../index.html">AMINOGEN</a>
+      <a href="../reviews.html">Відгуки клієнтів</a>
     </nav>
   </div>
   <div class="wrap footer-bottom">
-    <p>© 2026 AMINOGEN Care. Лікування за рецептом — лише після консультації з ліцензованим лікарем.</p>
+    <p>© 2026 AMINOGEN Care. Попередній запис. Матеріали не є медичною консультацією чи публічною офертою.</p>
+    <p class="footer-meta">Для дорослих 18+ · Україна</p>
   </div>
 </footer>
 
-<script src="../assets/js/main.js"></script>
 </body>
 </html>
